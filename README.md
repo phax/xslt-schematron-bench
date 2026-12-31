@@ -25,9 +25,9 @@ valmatik validates against the schema itself (`schema.sch`).
 
 ## Workloads
 
-`workloads.json` lists the 33 workloads.
+`workloads.json` lists the 46 workloads.
 
-* XSLT (`corpus/xslt`): 12 stylesheets over a generated invoice of 1,000 and 10,000 lines.
+* XSLT (`corpus/xslt`): 16 stylesheets over a generated invoice of 1,000 and 10,000 lines.
   The stylesheets are:
   * `identity`, `identity-rule`
   * `dispatch` (template rules by name)
@@ -35,8 +35,16 @@ valmatik validates against the schema itself (`schema.sch`).
   * `iterate` (`xsl:iterate`)
   * `recursion` (recursive functions)
   * `serialize-xml`, `serialize-html`, `serialize-json` (output methods)
+  * `text-report-v1`, `text-report-v3` (a plain text report with fixed columns and a block per category, in XSLT 1.0 and in XSLT 3.0)
+  * `html-page-v1`, `html-page-v3` (an HTML page with a table per category, in XSLT 1.0 and in XSLT 3.0)
 
-  The stylesheets, the inputs and the expected outputs come from the benchmark of phoxtrot, where every output is checked against a value computed in Java.
+  The first twelve stylesheets, the inputs and their expected outputs come from the benchmark of phoxtrot, where every output is checked against a value computed in Java.
+  The expected outputs of the four others were written with Saxon-HE (`bench.py expect saxon --workload ...`) and are the same with phoxtrot, Dagný and go-xslt.
+* DocBook (`corpus/docbook`): DocBook 5 to HTML with the DocBook XSL stylesheets 1.79.2 (XSLT 1.0) and with DocBook xslTNG 2.7.1 (XSLT 3.0), both unchanged, over six test documents of xslTNG (19 KB to 54 KB) and over one document with a large CALS table (1.2 MB).
+  Small wrapper stylesheets set the parameters that make the output independent of the processor and of the time (consistent IDs, no Dublin Core and generator metadata) and the HTML version of DocBook XSL, whose default is implementation-defined.
+* HL7 (`corpus/hl7`): seven C-CDA example documents (62 KB to 249 KB) to XHTML with the HL7 CDA stylesheet 4.1.0-beta.2 (XSLT 1.0), unchanged; the wrapper switches indentation off, since where indentation puts white space is up to the serialiser.
+
+  The expected outputs of DocBook and HL7 were written with Saxon-HE; phoxtrot gives the same.
 * Schematron (`corpus/schematron`):
   * three rule sets: CEN EN 16931 UBL and CII 1.3.17 (preprocessed, 982 and 810 assertions) and Peppol BIS Billing 3.1.0 (2026.11, 166 assertions);
   * their official example documents (19, 16 and 10);
@@ -60,7 +68,7 @@ Compiling the program is done once and timed separately.
 Each result is checked:
 
 * XSLT: the output equals the expected one up to the choices the specifications leave to the processor.
-  XML is compared in canonical form (C14N 2.0: attribute order, empty-element tags), JSON as parsed values, HTML5 up to the line end after the doctype and the form of the meta charset.
+  XML is compared in canonical form (C14N 2.0: attribute order, empty-element tags), JSON as parsed values, HTML up to the white space in and after the document type declaration, the form of the meta element with the encoding, a space before `/>` and hexadecimal or decimal character references.
 * Schematron: the multiset of finding IDs equals the expected one.
 
 A result that differs is `WRONG`, a failure `ERROR` (both with the reason in the report).
@@ -85,7 +93,7 @@ Requirements:
 
 ```
 python3 bench.py build                 # build all drivers
-python3 bench.py run                   # everything, about 1 hour; results/<date>/
+python3 bench.py run                   # everything, about 1.5 hours; results/<date>/
 python3 bench.py run --quick --impl phoxtrot --workload 'xslt/keys'   # a smoke test
 python3 bench.py run --mode warm --label after-fix                    # results/<date>-after-fix/
 python3 bench.py report results/<dir>  # write report.md and report.html again

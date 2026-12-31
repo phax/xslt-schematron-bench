@@ -43,6 +43,9 @@ import com.helger.xsbench.driver.IEngine;
  */
 public final class PhoxtrotDriver implements IEngine
 {
+  /** Local files, with external entities (the DocBook XSL stylesheets declare theirs in files) */
+  private static final FileResourceResolver RESOLVER = new FileResourceResolver (true);
+
   public String getName ()
   {
     return "phoxtrot";
@@ -67,11 +70,13 @@ public final class PhoxtrotDriver implements IEngine
 
   public ICompiledProgram compile (final EKind eKind, final Path aProgram) throws Exception
   {
-    // The location of the stylesheet is the base of its imports and of the documents it reads
+    // The location of the stylesheet is the base of its imports and of the documents it reads; the
+    // DocBook XSL stylesheets read entity declarations from external files
     final XsltCompileOptions aOptions = new XsltCompileOptions ().setBaseUri (aProgram.toAbsolutePath ()
                                                                                       .toUri ()
                                                                                       .toString ())
-                                                                 .setResolver (FileResourceResolver.INSTANCE);
+                                                                 .setLoadExternalEntities (true)
+                                                                 .setResolver (RESOLVER);
     final XsltExecutable aExecutable = XsltCompiler.compile (Files.readString (aProgram, StandardCharsets.UTF_8),
                                                              aOptions);
     return (aInput, sSystemID) -> {
@@ -79,7 +84,7 @@ public final class PhoxtrotDriver implements IEngine
       // No instruction limit: the default limit would stop the large inputs
       final XsltTransformRequest aRequest = new XsltTransformRequest ().setGlobalContextItem (aDoc)
                                                                        .setMaxSteps (Long.MAX_VALUE)
-                                                                       .setResolver (FileResourceResolver.INSTANCE);
+                                                                       .setResolver (RESOLVER);
       final StringWriter aSW = new StringWriter ();
       aExecutable.transform (aRequest, aSW);
       return aSW.toString ();

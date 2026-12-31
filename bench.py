@@ -20,7 +20,7 @@ Commands:
   run [options]            measure, check the results and write a results directory with report
   report RESULTS_DIR       write report.md and report.html of a results directory again
   merge DIR... [options]   combine results directories of separate runs into one with report
-  expect IMPL              write the expected Schematron IDs from the results of one implementation
+  expect IMPL [--workload] write the expected results with one implementation
 
 Every measurement runs in a process of its own, one after the other. See README.md.
 """
@@ -127,6 +127,10 @@ def read_ids(impl, text):
 
 EMPTY_ELEMENT = re.compile(r"<([A-Za-z_][-A-Za-z0-9_.:]*)((?:\s[^<>]*)?)></\1>")
 HTML5_DOCTYPE = re.compile(r"^<!DOCTYPE html>\r?\n?", re.IGNORECASE)
+DOCTYPE = re.compile(r"<!DOCTYPE\s([^>]*)>\s*")
+META_CHARSET = re.compile(r'<meta (?:http-equiv="Content-Type" content="text/html; ?charset=([^"]+)"|charset="([^"]+)")\s*/?>',
+                          re.IGNORECASE)
+HEX_CHAR_REF = re.compile(r"&#x([0-9A-Fa-f]+);")
 
 
 def _canonical_xml(text):
@@ -140,15 +144,23 @@ def _canonical_xml(text):
 def normalise_output(text):
     """The serialisation variants that count as the same result: for XML the canonical form (the
     order of attributes is implementation-dependent in XDM; empty elements, the XML
-    declaration and the quotes of attributes are the serialiser's choice); for HTML5 the doctype with
-    or without a line end and the meta charset form (the rules of the processor comparison of
-    phoxtrot)."""
+    declaration and the quotes of attributes are the serialiser's choice); for HTML the white space in
+    and after the document type declaration, the form of the meta element with the encoding, a space
+    before "/>" and hexadecimal or decimal character references."""
     if text.startswith("<?xml"):
         canonical = _canonical_xml(text)
         return canonical if canonical is not None else EMPTY_ELEMENT.sub(r"<\1\2/>", text)
+    if text.startswith("<!DOCTYPE "):
+        # White space inside the document type declaration and after it is the serialiser's choice
+        text = DOCTYPE.sub(lambda m: "<!DOCTYPE " + " ".join(m.group(1).split()) + ">", text, count=1)
     if HTML5_DOCTYPE.search(text):
-        return HTML5_DOCTYPE.sub("<!DOCTYPE html>", text, count=1).replace(
-            '<meta charset="UTF-8">', '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">')
+        text = HTML5_DOCTYPE.sub("<!DOCTYPE html>", text, count=1)
+    if text.startswith("<!DOCTYPE ") or text.lower().startswith("<html"):
+        # The form of the meta element with the encoding, a space before "/>", and character
+        # references in hexadecimal or decimal are the serialiser's choice
+        text = META_CHARSET.sub(lambda m: '<meta charset="' + (m.group(1) or m.group(2)).upper() + '">', text)
+        text = text.replace(" />", "/>")
+        text = HEX_CHAR_REF.sub(lambda m: "&#" + str(int(m.group(1), 16)) + ";", text)
     return text
 
 
@@ -758,16 +770,23 @@ def render_html(data, summary, baseline, baseline_dir):
 
 
 def expect(args):
-    """Writes the expected IDs of every Schematron workload, by running the given implementation
-    once in cold mode."""
+    """Writes the expected results by running the given implementation once in cold mode: the IDs
+    of the Schematron workloads (all of them, or those --workload selects), and the output of the
+    XSLT workloads that --workload selects (never all of them: most come from the phoxtrot
+    benchmark, which checks them against values computed in Java)."""
     _, impls = get_implementations()
     impl = next((i for i in impls if i["name"] == args.impl), None)
     if not impl:
         sys.exit("Unknown implementation " + args.impl)
+    workloads = get_workloads()
+    if args.workload:
+        workloads = [w for w in workloads if any(re.search(p, w["id"]) for p in args.workload)]
+    else:
+        workloads = [w for w in workloads if w["kind"] == "schematron"]
+    if not workloads:
+        sys.exit("No workload selected")
     work_root = Path(tempfile.mkdtemp(prefix="xsbench-expect-"))
-    for workload in get_workloads():
-        if workload["kind"] != "schematron":
-            continue
+    for workload in workloads:
         work_dir = work_root / workload["id"].replace("/", "_")
         work_dir.mkdir(parents=True)
         input_list = _write_input_list(work_dir, workload)
@@ -776,10 +795,13 @@ def expect(args):
         if code != 0:
             sys.exit(workload["id"] + ": " + _first_error_line(stderr))
         for index, expected in enumerate(workload["expected"]):
-            ids = sorted(read_ids(impl, (work_dir / "out" / (str(index) + ".out")).read_text(encoding="utf-8")))
+            output = (work_dir / "out" / (str(index) + ".out")).read_text(encoding="utf-8")
             target = ROOT / expected
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text("".join(i + "\n" for i in ids), encoding="utf-8")
+            if workload["kind"] == "schematron":
+                target.write_text("".join(i + "\n" for i in sorted(read_ids(impl, output))), encoding="utf-8")
+            else:
+                target.write_text(output, encoding="utf-8")
         print(workload["id"] + ": written")
     shutil.rmtree(work_root, ignore_errors=True)
 
@@ -871,6 +893,8 @@ def main():
     p_merge.add_argument("--baseline", help="results directory to compare with (default: the best of the latest earlier day)")
     p_expect = sub.add_parser("expect", help="write the expected Schematron IDs with one implementation")
     p_expect.add_argument("impl")
+    p_expect.add_argument("--workload", action="append",
+                          help="regular expression on the workload ID (repeatable; default: all Schematron workloads)")
     p_expect.add_argument("--timeout", type=int, default=900)
     args = parser.parse_args()
     if args.command == "build":

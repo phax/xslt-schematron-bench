@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Do NOT edit this HTML directly: it was generated via an XSLT transformation from a CDA Release 2 or 3 XML document. -->
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Referral Note (September 21, 2013, 05:00AM -0800)</title><!-- General CSS --><style type="text/css" media="all">
+                    *{
+                        font-family: Verdana, Tahoma, sans-serif;
+                        font-size: 9pt;
+                    }
+                    body{
+                        padding: 2px;
+                        color: #003366;
+                        background-color: white;
+                        font-size: 9pt;
+                    }
+                    #documentheader,
+                    #documentbody,
+                    #documentfooter{
+                        width: 100%;
+                    }
+                    #documentheader{
+                        border-bottom: 1px solid grey;
+                        margin-bottom: 1em;
+                    }
+                    #documentfooter{
+                        border-top: 1px solid grey;
+                        margin-top: 1em;
+                    }
+                    a{
+                        color: #003366;
+                        background-color: white;
+                    }
+                    h1{
+                        font-size: 12pt;
+                        font-weight: bold;
+                    }
+                    h1.title{
+                        text-align: center;
+                    }
+                    h2{
+                        font-size: 11pt;
+                        font-weight: bold;
+                    }
+                    h3{
+                        font-size: 10pt;
+                        font-weight: bold;
+                    }
+                    h4{
+                        font-size: 9pt;
+                        font-weight: bold;
+                    }
+                    h5{
+                        font-size: 9pt;
+                        font-weight: bold;
+                    }
+                    h6{
+                        font-size: 9pt;
+                        font-weight: bold;
+                    }
+                    hr{
+                        width: 100%;
+                    }
+                    span {
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                        display: inline; /* IE8 hack: would go to next line otherwise */
+                    }
+                    table{
+                        line-height: 10pt;
+                        width: 100%;
+                    }
+                    thead tr, th{
+                        background-color: LightGrey;
+                    }
+                    tbody tr{
+                        background-color: #f2f2f2;
+                    }
+                    td{
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                        padding: 0.1cm 0.2cm;
+                        vertical-align: top;
+                    }
+                    .table_simple{
+                        width: auto;
+                        color: inherit;
+                        background-color: inherit;
+                    }
+                    .table_simple td{
+                        padding: 0;
+                    }
+                    .table_simple td.td_label{
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                        font-weight: inherit;
+                        font-style: italic;
+                        padding-right: 0.2cm;
+                    }
+                    .header_table{
+                        border: 1pt solid #00008b;
+                    }
+                    .narr_table{
+                        width: 100%;
+                        margin: 0.3em 0;
+                    }
+                    .narr_tr{
+                        //background-color: #ffffcc;
+                    }
+                    .narr_th{
+                        background-color: LightGrey;
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                    }
+                    .narr_footnote{
+                        font-size: 8pt;
+                        font-style: italic;
+                    }
+                    .td_label{
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                        font-weight: bold;
+                        background-color: LightGrey;
+                    }
+                    .td_label_width{
+                        width: 20%;
+                    }
+                    .span_label{
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                        font-weight: bold;
+                    }
+                    .span_value{
+                        font-size: 9pt; /* IE8 hack: doesn't understand inheritance */
+                        font-weight: normal;
+                    }
+                    .revision_insert{
+                        text-decoration: underline overline;
+                    }
+                    .revision_insert_final{
+                    }
+                    .revision_delete{
+                        text-decoration: line-through;
+                    }
+                    .revision_delete_final{
+                        display: none;
+                    }
+                    .span_button {
+                        display: table-cell;
+                        cursor: pointer;
+                        border: 2pt inset #585858;
+                        border-radius: 15px;
+                        -moz-border-radius: 15px;
+                        padding: 0.1cm 0.2cm;
+                        background-color: #f2f2f2;
+                        font-weight: bold;
+                        vertical-align: baseline;
+                        width: 150px;
+                    }
+                    .warning-sign {
+                        border: 1px solid red;
+                        background-color: yellow;
+                        margin: 1em 0.5em;
+                    }
+                    div.separator {
+                        height: 1em;
+                    }
+                    div.caption {
+                        font-weight: bold;
+                        text-align: center;
+                    }
+                </style><!-- Stylecode CSS --><style type="text/css" media="all">
+                    .Bold{
+                        font-weight: bold;
+                    }
+                    .Italics{
+                        font-style: italic;
+                    }
+                    .Underline{
+                        text-decoration: underline;
+                    }
+                    .Emphasis{
+                        font-weight: bold;
+                        font-style: italic;
+                    }
+                    .Lrule{
+                        border-left-width: 2px;
+                        border-left-style: solid;
+                    }
+                    .Rrule{
+                        border-right-width: 2px;
+                        border-right-style: solid;
+                    }
+                    .Toprule{
+                        border-top-width: 2px;
+                        border-top-style: solid;
+                    }
+                    .Botrule{
+                        border-bottom-width: 2px;
+                        border-bottom-style: solid;
+                    }
+                    .Arabic{
+                        list-style: arabic;
+                    }
+                    .LittleRoman{
+                        list-style: lower-roman;
+                    }
+                    .BigRoman{
+                        list-style: upper-roman;
+                    }
+                    .LittleAlpha{
+                        list-style: lower-alpha;
+                    }
+                    .BigAlpha{
+                        list-style: upper-alpha
+                    }
+                    .Disc{
+                        list-style: disc;
+                    }
+                    .Circle{
+                        list-style: circle;
+                    }
+                    .Square{
+                        list-style: square;
+                    }</style><!-- Section Button Toggle CSS --><style type="text/css" media="screen">
+                    div.button.expandCollapse {
+                        float: left;
+                        margin-right: 10px;
+                        cursor: pointer;
+                    }
+                </style><!-- Revision Toggle CSS --><style type="text/css" media="print">
+                    button, 
+                    div.button,
+                    #buttontable {
+                        display: none;
+                    }
+                    div.section-content {
+                        display: block !important;
+                    }
+                    .print_visible {
+                        display: block;
+                        float: none;
+                        margin-right: 0;
+                    }
+                </style><!-- Table of Contents CSS --><style type="text/css" media="screen">
+                    #nav, #nav ul {
+                        padding: 0;
+                        margin: 0;
+                        list-style: none;
+                    }
+                    
+                    #nav li {
+                        float: left;
+                        width: 300px;
+                    }
+                    #nav ul {
+                        position: absolute;
+                        width: 300px;
+                        left: -1000px;
+                    }
+                    #nav li ul li ul {
+                        display: none;
+                    }
+                    
+                    #nav li ul li:hover > ul {
+                        display: block;
+                        position: absolute;
+                        left: 50px !important;
+                    }
+                    #nav li ul li:hover > ul > li > a {
+                        border: 1px solid #585858;
+                    }
+                    
+                    #nav li:hover ul, #nav li.ie_does_hover ul {
+                        left: auto;
+                        background-position: 0 0;
+                    }
+                    
+                    #nav * a {
+                        display: block;
+                        padding: 2px 8px;
+                        text-decoration: none;
+                        font-weight: bold;
+                        font-size: 11px;
+                    }
+                    
+                    #nav ul * a {
+                        font-weight: bold;
+                        color: #585858;
+                        background-color: #f2f2f2;
+                        cursor: pointer;
+                    }
+                    
+                    #nav ul ul a:link, #nav ul ul a:visited {
+                        font-weight: normal;
+                        color: #585858;
+                        background-color: #f2f2f2;
+                        cursor: pointer;
+                    }
+                    
+                    #nav * li a:hover, #nav * li a:active,
+                    #nav * li * li a:hover, #nav * li * li a:active {
+                        /*font-weight: normal;*/
+                        color: white;
+                        background-color: #585858;
+                        cursor: pointer;
+                    }
+                    
+                    #nav * li {
+                        border-left: 2px solid white;
+                    }
+                    
+                    #nav * ul li {
+                        border-top: 2px solid white;
+                        border-left: 0;
+                    }
+                    
+                    /* IE only hack */
+                    * html ul li, * html ul ul li{
+                        border-bottom: 2px solid white;
+                    }
+                    
+                    * html ul ul li{
+                        border-top: 0;
+                    }
+                    /* End IE only hack */
+                </style><!-- Javascript for Revisions switch --><script type="text/javascript">var gStringCollapse = "Collapse"; var gStringExpand = "Expand";
+                        function expandAllSections() {
+                            var toggleButtons = document.getElementsByClassName("expandCollapse");
+                            if (toggleButtons != null) {
+                                var i = 0;
+                                while (i != toggleButtons.length) {
+                                    expandSection(toggleButtons[i]);
+                                    i++;
+                                }
+                            }
+                            toggle('sectionsToggleExpand');
+                            toggle('sectionsToggleCollapse');
+                        }
+                        function expandSection(sectionTitleButton) {
+                            sectionTitleButton.title = gStringCollapse;
+                            sectionTitleButton.innerText = '▼';
+                            sectionTitleButton.onclick = function (){collapseSection(this);};
+                            var sectionContent = sectionTitleButton.parentElement.parentElement.children[1]
+                            if (sectionContent != null) {
+                                sectionContent.style.display = '';
+                            }
+                        }
+                        function collapseAllSections() {
+                            var toggleButtons = document.getElementsByClassName("expandCollapse");
+                            if (toggleButtons != null) {
+                                var i = 0;
+                                while (i != toggleButtons.length) {
+                                    collapseSection(toggleButtons[i]);
+                                    i++;
+                                }
+                            }
+                            toggle('sectionsToggleExpand');
+                            toggle('sectionsToggleCollapse');
+                        }
+                        function collapseSection(sectionTitleButton) {
+                            sectionTitleButton.title = gStringExpand;
+                            sectionTitleButton.innerText = '▶';
+                            sectionTitleButton.onclick = function (){expandSection(this);};
+                            var sectionContent = sectionTitleButton.parentElement.parentElement.children[1]
+                            if (sectionContent != null) {
+                                sectionContent.style.display = 'none';
+                            }
+                        }
+                        function showReviewMarks() {
+                            var allHTMLTags=document.getElementsByTagName("*");
+                            for (i in allHTMLTags) {
+                                //Get all tags with the specified class name.
+                                if (allHTMLTags[i].className=='revision_insert_final') {
+                                    allHTMLTags[i].className = 'revision_insert';
+                                }
+                                if (allHTMLTags[i].className=='revision_delete_final') {
+                                    allHTMLTags[i].className = 'revision_delete';
+                                }
+                            }
+                            toggle('revisionToggleOn');
+                            toggle('revisionToggleOff');
+                        }
+                        function hideReviewMarks() {
+                            var allHTMLTags=document.getElementsByTagName("*");
+                            for (i in allHTMLTags) {
+                                //Get all tags with the specified class name.
+                                if (allHTMLTags[i].className=='revision_insert') {
+                                    allHTMLTags[i].className = 'revision_insert_final';
+                                }
+                                if (allHTMLTags[i].className=='revision_delete') {
+                                    allHTMLTags[i].className = 'revision_delete_final';
+                                }
+                            }
+                            toggle('revisionToggleOn');
+                            toggle('revisionToggleOff');
+                        }
+                        function toggle(obj) {
+                            var el = document.getElementById(obj);
+                            el.style.display = (el.style.display != 'none' ? 'none' : '' );
+                        }
+                        </script><!-- Javascript for Table of Contents menu --><script type="text/javascript">
+                        sfHover = function() {
+                            var sfEls = document.getElementById("nav").getElementsByTagName("li");
+                            for (i in sfEls) {
+                                sfEls[i].onmouseover=function() {
+                                    this.className+=" ie_does_hover";
+                                }
+                                sfEls[i].onmouseout=function() {
+                                    this.className=this.className.replace(new RegExp(" ie_does_hover"), "");
+                                }
+                            }
+                        }
+                        if (window.attachEvent) window.attachEvent("onload", sfHover);
+                    </script></head><body><div id="documentheader"><a id="_toc"> </a><h1 class="title">Referral Note (September 21, 2013, 05:00AM -0800)</h1><table class="header_table"><tbody><tr><td class="td_label">Patient</td><td><span class="span_value">Legal: Eve  BETTERHALF</span><span style="float: right; margin-left: 1em;"><span><span class="span_label">Date of Birth: </span><span class="span_value">May  1, 1975<span title="At document creation time"> (38yr)</span></span></span><span class="span_label">Gender: </span><span class="span_value">Female</span></span><span style="float: right;" class="print_visible"><span class="span_label">Patient-ID: </span><span class="span_value"><span>444222222 (SSN)</span></span></span></td></tr><tr><td class="td_label">Guardian</td><td><span class="span_value">Boris  Bo  BETTERHALF - Power of Attorney</span></td></tr><tr><td class="td_label">Author</td><td><span class="span_value">Patricia  Patty  PRIMARY M.D.</span>, <span class="span_label">Authored On: </span><span class="span_value">March  11, 2013</span></td></tr></tbody></table><div id="buttontable"><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td style="width: 35%; background-color: white;"><ul id="nav"><li style="list-style: none;"><div class="span_button">Table of Contents ∇</div><ul><li><a href="#section_1">ADVANCE DIRECTIVES</a></li><li><a href="#section_2">ALLERGIES AND ADVERSE REACTIONS</a></li><li><a href="#section_3">ASSESSMENT</a></li><li><a href="#section_4">CHIEF COMPLAINT(S) AND REASON FOR VISIT</a></li><li><a href="#section_5">FAMILY HISTORY</a></li><li><a href="#section_6">FUNCTIONAL STATUS</a></li><li><a href="#section_7">HISTORY OF PRESENT ILLNESS</a></li><li><a href="#section_8">MEDICATIONS</a></li><li><a href="#section_9">MEDICAL EQUIPMENT</a></li><li><a href="#section_10">MENTAL STATUS</a></li><li><a href="#section_11">NUTRITION SECTION</a></li><li><a href="#section_12">Physical Examination ▶</a><ul><li style="padding-left: 2em;"><a href="#section_12.1">SKIN, PHYSICAL FINDING</a></li></ul></li><li><a href="#section_13">TREATMENT PLAN</a></li><li><a href="#section_14">PROBLEMS</a></li><li><a href="#section_15">Procedures</a></li><li><a href="#section_16">REASON FOR REFERRAL</a></li><li><a href="#section_17">RESULTS</a></li><li><a href="#section_18">VITAL SIGNS</a></li></ul></li></ul></td><td style="background-color: white;"><div id="sectionsToggleExpand" style="display: none;" class="span_button" onclick="expandAllSections();">Expand All</div><div id="sectionsToggleCollapse" class="span_button" onclick="collapseAllSections();">Collapse All</div></td></tr></tbody></table></div></div><div id="documentbody"><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_1" title="Advance directives">ADVANCE DIRECTIVES</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Directive</th>
+									<th class="narr_th">Description</th>
+									<th class="narr_th">Verification</th>
+									<th class="narr_th">Supporting Document(s)</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>Resuscitation status</td>
+									<td>
+										<span id="AD1">Do not resuscitate</span>
+									</td>
+									<td>Dr. Patricia Primary, Feb 19, 2011</td>
+									<td>
+										<a class="linkHtml" href="AdvanceDirective.b50b7910.pdf">Advance directive</a>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_2" title="48765-2">ALLERGIES AND ADVERSE REACTIONS</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Substance</th>
+									<th class="narr_th">Reaction</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>
+										<span id="substance1">Penicillin</span>
+									</td>
+									<td>
+										<span id="reaction1">Nausea</span>
+									</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>
+										<span id="substance2">Codeine</span>
+									</td>
+									<td>
+										<span id="reaction2">Wheezing</span>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_3" title="Evaluation note">ASSESSMENT</h3></div><div class="section-content"><div class="section-body"><div>
+						<ol><li>Uncontrolled brittle Type II diabetic.</li><li>Obesity.</li><li>Shortness of breath, mild wheezing.</li><li>Pressure ulder on left knee.</li></ol>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_4" title="CHIEF COMPLAINT AND REASON FOR VISIT">CHIEF COMPLAINT(S) AND REASON FOR VISIT</h3></div><div class="section-content"><div class="section-body"><div>Diabetic Management and wound care follow up.</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_5" title="10157-6">FAMILY HISTORY</h3></div><div class="section-content"><div class="section-body"><div>
+						<p>Father (deceased)</p>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Diagnosis</th>
+									<th class="narr_th">Age At Onset</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>Myocardial Infarction (cause of death)</td>
+									<td>57</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>Diabetes</td>
+									<td>40</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_6" title="Functional status assessment note">FUNCTIONAL STATUS</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Functional Category</th>
+									<th class="narr_th">Effective Dates</th>
+									<th class="narr_th">Results of Evaluation</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr" id="FUNC1">
+									<td>Functional Assessment</td>
+									<td>March 11, 2013</td>
+									<td>Independent Walking</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>ADL/IADL: Bathing</td>
+									<td>March 11,2013</td>
+									<td>Independent</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_7" title="HISTORY OF PRESENT ILLNESS">HISTORY OF PRESENT ILLNESS</h3></div><div class="section-content"><div class="section-body"><div>
+						<p> This is a 38-year-old white woman with years of uncontrolled diabetes who developed a pressure ulcer on her left knee and is
+              here for agressive wound care management.</p>
+						<p>On admission she also presented with mild wheezing and dyspnea. Chest x-rays negative for infiltrates. Patient has a history of
+              asthma and is morbidly obese. </p>
+						<p>The patient is admitted at this time for for agressive wound care management, diabetic management, and asthma evaluation.
+            </p>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_8" title="HISTORY OF MEDICATION USE">MEDICATIONS</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Medication</th>
+									<th class="narr_th">Directions</th>
+									<th class="narr_th">Start Date</th>
+									<th class="narr_th">Status</th>
+									<th class="narr_th">Indications</th>
+									<th class="narr_th">Monitored by</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>Proventil 0.09 MG/ACTUAT inhalant solution</td>
+									<td>2 puffs q6 hours PRN wheezing</td>
+									<td>Jan 3, 2013</td>
+									<td>Active</td>
+									<td>Asthma</td>
+									<td>Penny Puffer, MD</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>Atenolol 25 MG Oral Tablet</td>
+									<td>1 every 12 hours Orally</td>
+									<td>Mar 18, 2013</td>
+									<td>Active</td>
+									<td>Hypertension</td>
+									<td/>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_9" title="46264-8">MEDICAL EQUIPMENT</h3></div><div class="section-content"><div class="section-body"><div>
+						<span class="Bold">Medical Equipment</span>
+						<ul><li>Implanted Devices: Cardiac PaceMaker July 3, 2012</li><li>Implanted Devices: Upper GI Prosthesis, January 3, 2013</li><li>Cane, February 2, 2003</li></ul>
+						<span id="Eqpt1">Biliary Stent, May 5, 2013</span>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_10" title="Mental status Narrative">MENTAL STATUS</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Mental Status Findings</th>
+									<th class="narr_th">Effective Dates</th>
+									<th class="narr_th">Condition Status</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>Mental Function</td>
+									<td>March 11, 2013</td>
+									<td>Impaired</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>Mental Function</td>
+									<td>March 11, 2013</td>
+									<td>Agressive Behavior</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>Mental Function</td>
+									<td>March 11, 2013</td>
+									<td>Difficulty understanding own emotions</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>Mental Function</td>
+									<td>March 11, 2013</td>
+									<td>Difficulty communicating Thoughts </td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_11" title="Diet and Nutrition">NUTRITION SECTION</h3></div><div class="section-content"><div class="section-body"><div>
+						<p>Nutritional Status: well nourished</p>
+						<p>Diet: Low sodium diet, excessive carbohydrate </p>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_12" title="Physical Findings">Physical Examination</h3></div><div class="section-content"><div class="section-body"><div> Key Findings: 1. Type II diabetes, uncontrolled. 2. Slow healing Open wound on left knee. 3. Early signs of peripheral neuropathy. </div><div style="margin-left: 2em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_12.1" title="Physical findings of Skin">SKIN, PHYSICAL FINDING</h3></div><div class="section-content"><div class="section-body"><div>
+								<ol><li>Stage 3 Pressure Ulcer anterior aspect of knee<br/>
+										<span>Measuring 1"W X 2"L</span>
+										<span>Wound Characteristic: Offensive wound odor</span>
+										<span>Three Stage 3 pressure ulcers.</span>
+										<span>Worst pressure ulcer with necrotic eschar.</span>
+									</li></ol>
+							</div></div></div></div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_13" title="Plan of care note">TREATMENT PLAN</h3></div><div class="section-content"><div class="section-body"><div>
+						<span class="Bold"> Hand-off Communication:</span>
+						<span>Nurse Florence, RN to Nancy Nightingale, RN</span>
+						<br/>
+						<br/>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Planned Care</th>
+									<th class="narr_th">Start Date</th>
+									<th class="narr_th">Patient Provider Rating</th>
+									<th class="narr_th">Provider Provider Rating</th>
+									<th class="narr_th">Provider</th>
+									<th class="narr_th">Patient Support/Caregiver</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>Encounter for Check-up</td>
+									<td>September 15, 2013</td>
+									<td>1st, Normal Priority</td>
+									<td>3rd, Normal Priority</td>
+									<td>Dr. James Case</td>
+									<td/>
+								</tr>
+								<tr class="narr_tr">
+									<td>Treatment: Wound Care</td>
+									<td>September 15, 2013</td>
+									<td>1st, Normal Priority</td>
+									<td>3rd, Normal Priority</td>
+									<td/>
+									<td>Caregiver: Mother</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>Nutrition Recommendation: Education</td>
+									<td>September 15, 2013</td>
+									<td/>
+									<td/>
+									<td/>
+									<td/>
+								</tr>
+								<tr class="narr_tr">
+									<td>Immunization: Influenza virus vaccine, IM</td>
+									<td>November 15, 2013</td>
+									<td>1st, Normal Priority</td>
+									<td>3rd, Normal Priority</td>
+									<td>Dr. Henry Seven</td>
+									<td/>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_14" title="PROBLEM LIST">PROBLEMS</h3></div><div class="section-content"><div class="section-body"><div>
+						<p>Active Concerns</p>
+						<ul><li>Problem #1<ul><li>Type II diabetes mellitus with ulcer (onset July 3, 2000)[authored Aug 14, 2013]</li></ul>
+							</li><li>Problem #2<ul><li>Mixed Asthma (onset Apr 14, 2007) [authored Apr 14, 2007]</li><li>Acute Asthma (onset Apr 17, 2007) [authored Apr 17, 2007]</li></ul>
+							</li></ul>
+						<p>Resolved Concerns</p>
+						<ul><li>Problem #3<ul><li>Pneumonia - Left lower lobe (onset Mar 10, 1998; resolution Mar 16, 1998) [authored Mar 16, 1998]</li></ul>
+							</li></ul>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_15" title="History of Procedures">Procedures</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Procedure</th>
+									<th class="narr_th">Date</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>
+										<span id="Proc1">Colonic polypectomy</span>
+									</td>
+									<td>1998</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_16" title="Reason for Referral ">REASON FOR REFERRAL</h3></div><div class="section-content"><div class="section-body"><div>
+						<span>Patient referral for consultation for full care. Referral Nurse: Nurse Florence,RN</span>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_17" title="RESULTS">RESULTS</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th">Result Type</th>
+									<th class="narr_th">Result Value</th>
+									<th class="narr_th">Relevant Reference Range</th>
+									<th class="narr_th">Interpretation</th>
+									<th class="narr_th">Date</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<td>
+										<span id="result1">Hemoglobin</span>
+									</td>
+									<td>
+										<span id="resultvalue1">13.2 g/dL</span>
+									</td>
+									<td>
+										<span id="referencerange1">Normal range for women is 12.0 to 15.5 grams per deciliter</span>
+									</td>
+									<td>Normal</td>
+									<td>March 11, 2013</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>
+										<span id="result2">Leukocytes</span>
+									</td>
+									<td>
+										<span id="resultvalue2">6.7 10*9/L</span>
+									</td>
+									<td>
+										<span id="referencerange2">Normal white blood cell count range 3.5-10.5 billion cells/L</span>
+									</td>
+									<td>Normal</td>
+									<td>March 11, 2013</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>
+										<span id="result3">Platelets</span>
+									</td>
+									<td>
+										<span id="resultvalue3">123 10*9/L</span>
+									</td>
+									<td>
+										<span id="referencerange3">Normal white blood cell count range 3.5-10.5 billion cells/L</span>
+									</td>
+									<td>Low</td>
+									<td>March 11, 2013</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>
+										<span id="result4">Hematocrit</span>
+									</td>
+									<td>
+										<span id="resultvalue4">35.3 %</span>
+									</td>
+									<td>
+										<span id="referencerange4">Normal hematocrit range for female: 34.9-44.5 percent</span>
+									</td>
+									<td>Normal</td>
+									<td>March 11, 2013</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>
+										<span id="result5">Erythrocytes</span>
+									</td>
+									<td>
+										<span id="resultvalue5">4.21 10*12/L</span>
+									</td>
+									<td>
+										<span id="referencerange5">Normal red blood cell count range 3.90-5.03 trillion cells/L</span>
+									</td>
+									<td>Normal</td>
+									<td>March 11, 2013</td>
+								</tr>
+								<tr class="narr_tr">
+									<td>
+										<span id="result6">Urea nitrogen, Serum</span>
+									</td>
+									<td>Pending</td>
+									<td>Pending</td>
+									<td>Pending</td>
+									<td>March 11, 2013</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div><div style="margin-left: 0em;" class="section"><div class="section-title"><div class="button expandCollapse" onclick="collapseSection(this)" title="Collapse">▼</div><h3 id="section_18" title="Vital signs">VITAL SIGNS</h3></div><div class="section-content"><div class="section-body"><div>
+						<table class="narr_table" cellspacing="1" cellpadding="1" width="100%" border="1">
+							<thead>
+								<tr class="narr_tr">
+									<th class="narr_th" align="right">Date / Time: </th>
+									<th class="narr_th">Sept 10, 2012</th>
+									<th class="narr_th">Sept 1, 2011</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="narr_tr">
+									<th class="narr_th" align="left">Height</th>
+									<td>
+										<span id="vit1">177 cm</span>
+									</td>
+									<td>
+										<span id="vit2">177 cm</span>
+									</td>
+								</tr>
+								<tr class="narr_tr">
+									<th class="narr_th" align="left">Weight</th>
+									<td>
+										<span id="vit3">86 kg</span>
+									</td>
+									<td>
+										<span id="vit4">88 kg</span>
+									</td>
+								</tr>
+								<tr class="narr_tr">
+									<th class="narr_th" align="left">Blood Pressure</th>
+									<td>
+										<span id="vit5">132/88</span>
+									</td>
+									<td>
+										<span id="vit6">128/80</span>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div></div></div></div></div><div id="documentfooter"><table class="header_table"><tbody><tr><td class="td_label td_label_width">Document</td><td style="width: 30%;"><table class="table_simple"><tbody><tr><td class="td_label">ID</td><td><span>6f1bd58b-c58f-40b7-b314-caf1294ed98b</span></td></tr><tr><td class="td_label">Version</td><td>1</td></tr><tr><td class="td_label">Set‑ID</td><td><span>sTT988 (2.16.840.1.113883.19.5.99999.19)</span></td></tr></tbody></table></td><td class="td_label td_label_width">Created On</td><td>September  21, 2013, 05:00AM -0800</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Custodian</td><td style="width: 30%;">Good Health HIE</td><td class="td_label td_label_width">Contact Details</td><td>Workplace: 1009 Healthcare Drive <br/>Portland, OR 99123<br/>US<br/>Tel Workplace: +1(555)-1009</td></tr></tbody></table><div class="separator"> </div><table class="header_table"><tbody><tr><td class="td_label td_label_width">Patient</td><td style="width: 30%;">Legal: Eve  BETTERHALF, search: Eve  EVERYWOMAN</td><td class="td_label td_label_width">Contact Details</td><td style="width: 30%;">Home Primary: 2222 Home Street<br/>Beaverton, OR 97867<br/>US<br/>Tel Home Primary: +1(555)555-2003</td></tr><tr><td class="td_label td_label_width">Date of Birth</td><td style="width: 30%;">May  1, 1975 (38yr)</td><td class="td_label td_label_width">Gender</td><td>Female</td></tr><tr><td class="td_label td_label_width">Race</td><td style="width: 30%;">White, Native Hawaiian or Other Pacific Islander</td><td class="td_label td_label_width">Ethnicity</td><td>Not Hispanic or Latino</td></tr><tr><td class="td_label td_label_width">Patient-IDs</td><td><span>444222222 (SSN)</span></td><td class="td_label td_label_width">Language Communication</td><td colspan="3"><div>eng, Expressed spoken, Good, preferred: yes</div></td></tr><tr><td class="td_label td_label_width">Guardian</td><td style="width: 30%;">Boris  Bo  BETTERHALF - Power of Attorney</td><td class="td_label td_label_width">Contact Details</td><td>Home Primary: 2222 Home Street<br/>Beaverton, OR 97867<br/>US<br/>Tel Mobile: +1(555)555-2008</td></tr><tr><td class="td_label td_label_width">Provider Organization</td><td style="width: 30%;"><div>The DoctorsTogether Physician Group</div><table class="table_simple"><tbody><tr><td class="td_label">ID</td><td><span>219BX (NPI)</span></td></tr></tbody></table></td><td class="td_label td_label_width">Contact Details (Organization)</td><td style="width: 30%;">1007 Health Drive<br/>Portland, OR 99123<br/>US<br/>Tel Workplace:  +1(555)555-5000</td></tr></tbody></table><div class="separator"> </div><div class="separator"> </div><table class="header_table"><tbody><tr><td class="td_label td_label_width">Author</td><td style="width: 30%;">Patricia  Patty  PRIMARY M.D. - Code: Allopathic &amp; Osteopathic Physicians; Family Medicine, Adult Medicine</td><td class="td_label td_label_width">Contact Details</td><td>1004 Healthcare Drive <br/>Portland, OR 99123<br/>US<br/>Tel Workplace: +1(555)-1004</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Callback contact - assigned entity Allopathic &amp; Osteopathic Physicians</td><td style="width: 30%;">Henry  SEVEN DO, Allopathic &amp; Osteopathic Physicians, ID: <span>99999999 (NPI)</span>at March  29, 2005, 10:44:11PM -0500</td><td class="td_label td_label_width">Contact Details</td><td>1002 Healthcare Drive <br/>Ann Arbor, MI 97857<br/>US<br/>Tel Workplace: 555-555-1002</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Indirect target - caregiver mother</td><td style="width: 30%;">Primary caregiver, Mrs. Martha  JONES, mother</td><td class="td_label td_label_width">Contact Details</td><td>17 Daws Rd.<br/>Ann Arbor, MI 97857<br/>US<br/>Tel Workplace:  1+(555)555-1212</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Data Enterer</td><td style="width: 30%;">Ellen  ENTER</td><td class="td_label td_label_width">Contact Details</td><td>1007 Healthcare Drive<br/>Portland, OR 99123<br/>US<br/>Tel Workplace: +1(555)-1050</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Informant</td><td style="width: 30%;">Harold  HIPPOCRATES D.O.</td><td class="td_label td_label_width">Contact Details</td><td>1007 Healthcare Drive<br/>Portland, OR 99123<br/>US<br/>Tel Workplace: +1(555)-1003</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Information Recipient</td><td colspan="3">Nancy  NIGHTINGALE RN</td></tr><tr><td class="td_label td_label_width">Organization</td><td style="width: 30%;"><div>Community Health and Hospitals</div></td><td class="td_label td_label_width">Contact Details (Organization)</td><td style="width: 30%;">Workplace: Cardiac Stepdown Unit, 4B <br/>1002 Healthcare Drive <br/>Ann Arbor, MI 97857<br/>US<br/>Tel Workplace: +1(555)-555-1002</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Authenticator</td><td style="width: 30%;">Patricia  Patty  PRIMARY M.D. signed at September  15, 2012, 10:30AM -0800</td><td class="td_label td_label_width">Contact Details</td><td>1004 Healthcare Drive <br/>Portland, OR 99123<br/>US<br/>Tel Workplace: +1(555)-1004</td></tr></tbody></table><table class="header_table"><tbody><tr><td class="td_label td_label_width">Legal Authenticator</td><td style="width: 30%;">Patricia  Patty  PRIMARY M.D. signed at September  15, 2013, 10:36:15PM -0800</td><td class="td_label td_label_width">Contact Details</td><td>1004 Healthcare Drive <br/>Portland, OR 99123<br/>US<br/>Tel Workplace: +1(555)-1004</td></tr></tbody></table></div></body></html>

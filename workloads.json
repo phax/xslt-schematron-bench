@@ -290,6 +290,194 @@
       ]
     },
     {
+      "id": "xslt/text-report-v1/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/text-report-v1/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/text-report-v1/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/text-report-v1/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/text-report-v1/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/text-report-v1/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/text-report-v3/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/text-report-v3/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/text-report-v3/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/text-report-v3/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/text-report-v3/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/text-report-v3/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/html-page-v1/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/html-page-v1/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/html-page-v1/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/html-page-v1/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/html-page-v1/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/html-page-v1/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/html-page-v3/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/html-page-v3/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/html-page-v3/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/html-page-v3/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/html-page-v3/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/html-page-v3/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "docbook/docbook-xsl/documents",
+      "kind": "xslt",
+      "group": "docbook",
+      "program": "corpus/docbook/docbook-xsl-html.xsl",
+      "inputs": [
+        "corpus/docbook/documents/book.001.xml",
+        "corpus/docbook/documents/book.002.xml",
+        "corpus/docbook/documents/article.001.xml",
+        "corpus/docbook/documents/ptoc.001.xml",
+        "corpus/docbook/documents/refentry.006.xml",
+        "corpus/docbook/documents/bibliography.002.xml"
+      ],
+      "expected": [
+        "corpus/docbook/expected/docbook-xsl/book.001.out",
+        "corpus/docbook/expected/docbook-xsl/book.002.out",
+        "corpus/docbook/expected/docbook-xsl/article.001.out",
+        "corpus/docbook/expected/docbook-xsl/ptoc.001.out",
+        "corpus/docbook/expected/docbook-xsl/refentry.006.out",
+        "corpus/docbook/expected/docbook-xsl/bibliography.002.out"
+      ]
+    },
+    {
+      "id": "docbook/docbook-xsl/large-table",
+      "kind": "xslt",
+      "group": "docbook",
+      "program": "corpus/docbook/docbook-xsl-html.xsl",
+      "inputs": [
+        "corpus/docbook/documents/table-cals.049.xml"
+      ],
+      "expected": [
+        "corpus/docbook/expected/docbook-xsl/table-cals.049.out"
+      ]
+    },
+    {
+      "id": "docbook/xslTNG/documents",
+      "kind": "xslt",
+      "group": "docbook",
+      "program": "corpus/docbook/xslTNG-html.xsl",
+      "inputs": [
+        "corpus/docbook/documents/book.001.xml",
+        "corpus/docbook/documents/book.002.xml",
+        "corpus/docbook/documents/article.001.xml",
+        "corpus/docbook/documents/ptoc.001.xml",
+        "corpus/docbook/documents/refentry.006.xml",
+        "corpus/docbook/documents/bibliography.002.xml"
+      ],
+      "expected": [
+        "corpus/docbook/expected/xslTNG/book.001.out",
+        "corpus/docbook/expected/xslTNG/book.002.out",
+        "corpus/docbook/expected/xslTNG/article.001.out",
+        "corpus/docbook/expected/xslTNG/ptoc.001.out",
+        "corpus/docbook/expected/xslTNG/refentry.006.out",
+        "corpus/docbook/expected/xslTNG/bibliography.002.out"
+      ]
+    },
+    {
+      "id": "docbook/xslTNG/large-table",
+      "kind": "xslt",
+      "group": "docbook",
+      "program": "corpus/docbook/xslTNG-html.xsl",
+      "inputs": [
+        "corpus/docbook/documents/table-cals.049.xml"
+      ],
+      "expected": [
+        "corpus/docbook/expected/xslTNG/table-cals.049.out"
+      ]
+    },
+    {
+      "id": "hl7/cda/documents",
+      "kind": "xslt",
+      "group": "hl7",
+      "program": "corpus/hl7/cda-html.xsl",
+      "inputs": [
+        "corpus/hl7/documents/Transfer_Summary.xml",
+        "corpus/hl7/documents/Referral_Note.xml",
+        "corpus/hl7/documents/Consultation_Note.xml",
+        "corpus/hl7/documents/History_and_Physical.xml",
+        "corpus/hl7/documents/Progress_Note.xml",
+        "corpus/hl7/documents/Discharge_Summary.xml",
+        "corpus/hl7/documents/Care_Plan.xml"
+      ],
+      "expected": [
+        "corpus/hl7/expected/Transfer_Summary.out",
+        "corpus/hl7/expected/Referral_Note.out",
+        "corpus/hl7/expected/Consultation_Note.out",
+        "corpus/hl7/expected/History_and_Physical.out",
+        "corpus/hl7/expected/Progress_Note.out",
+        "corpus/hl7/expected/Discharge_Summary.out",
+        "corpus/hl7/expected/Care_Plan.out"
+      ]
+    },
+    {
       "id": "schematron/en16931-ubl/examples",
       "kind": "schematron",
       "group": "schematron",

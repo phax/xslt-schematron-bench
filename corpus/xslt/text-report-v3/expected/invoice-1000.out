@@ -1,0 +1,1017 @@
+INVOICE INV-2026-1 of 6 November 2026
+Supplier: Bench Supplies Ltd (AT)
+Currency: EUR
+
+Category A
+       1  HDR-8058  valve 1                10     82.64      826.40  19%   26d  FRAGILE URGENT
+       2  YHL-2535  valve 51               12    141.47    1,697.64  19%   22d  DELIVERY CARE BACK PARTIAL URGENT
+       5  LVK-8421  gear 58                11     93.50    1,028.50  19%   11d  WITH
+       6  HJO-7501  nut 54                  4     42.36      169.44   0%   59d  WITH ORDER
+       9  GWY-3156  cable 36                1    140.72      140.72   7%   57d  URGENT
+      11  BFQ-9524  bolt 36                19    126.09    2,395.71  19%   42d  URGENT CARE WITH URGENT
+      13  MKS-9766  sensor 24               2    129.32      258.64  19%    9d  DELIVERY HANDLE PARTIAL DELIVERY DELIVERY DELIVERY
+      15  WMF-5771  panel 87               11     31.42      345.62  19%    4d  WITH
+      16  WQU-8773  switch 69               1    123.22      123.22  19%   26d  DELIVERY FAST ORDER
+      18  MVC-4292  widget 1                8     23.56      188.48  19%   31d  WITH BACK BACK
+      19  HFI-3194  gear 83                 9     37.18      334.62   7%   22d  ORDER DELIVERY
+      20  PSL-5494  screw 79               13    156.78    2,038.14  19%    7d  FAST FAST FRAGILE CARE
+      21  IUX-2370  nut 20                  3    109.85      329.55  19%    2d  URGENT DELIVERY ORDER
+      28  OPG-5476  bolt 43                 7     71.81      502.67   7%   60d  BACK FAST HANDLE DELIVERY
+      30  GCY-1826  screw 65               13    141.55    1,840.15   7%   37d  CARE CARE
+      31  ROU-9966  switch 60              12     58.75      705.00  19%   21d  URGENT FAST PARTIAL PARTIAL
+      34  NTE-4995  gear 74                 9     95.38      858.42   7%   44d  ORDER
+      36  MZF-0088  cable 98               17     30.86      524.62  19%   11d  WITH FAST DELIVERY FRAGILE
+      37  UKB-7520  gear 35                20     55.03    1,100.60   0%   48d  HANDLE
+      39  AVY-4575  panel 15                2      1.56        3.12   7%   24d  BACK WITH DELIVERY
+      42  SNG-2741  bolt 43                12     35.69      428.28  19%   38d  URGENT DELIVERY WITH HANDLE BACK DELIVERY
+      43  JBY-6950  sensor 81               3     51.57      154.71  19%   50d  ORDER DELIVERY FRAGILE URGENT WITH WITH
+      45  JOG-1581  sensor 77              10     17.89      178.90  19%   50d  FAST PARTIAL ORDER FRAGILE ORDER
+      47  LUR-4824  gear 84                 7    191.15    1,338.05  19%   15d  FRAGILE WITH DELIVERY PARTIAL DELIVERY
+      48  LTB-8064  sensor 20              13    193.07    2,509.91  19%   37d  FRAGILE
+      52  WWK-6032  pipe 34                17    108.51    1,844.67  19%   29d  FAST CARE URGENT
+      53  iux-2370  gadget 54               7    142.08      994.56   7%   30d  CARE
+      61  ROU-9966  bolt 20                18      3.46       62.28  19%   25d  DELIVERY FRAGILE ORDER WITH
+      64  TAA-4600  valve 91                7    105.24      736.68   7%   47d  FAST FAST WITH ORDER WITH
+      66  TAA-4600  nut 68                  7    157.51    1,102.57  19%   59d  PARTIAL ORDER
+      67  KLJ-5617  widget 41              11     49.29      542.19   0%   -6d  BACK
+      68  YMC-1261  widget 10              14    145.26    2,033.64  19%   38d  BACK ORDER URGENT WITH FAST
+      69  VNH-8242  widget 87              13    161.92    2,104.96  19%   19d  BACK
+      72  UZB-8042  switch 78               1    182.08      182.08  19%   56d  URGENT FAST URGENT
+      74  RQE-7477  valve 36                6     85.60      513.60   7%   28d  ORDER DELIVERY FRAGILE
+      78  DQZ-1479  nut 70                  2    183.76      367.52  19%   20d  CARE
+      79  IPZ-2243  gadget 43               3    131.95      395.85  19%    3d  FRAGILE BACK CARE FAST FRAGILE FAST
+      80  YQO-7969  valve 38                7     79.14      553.98  19%   49d  ORDER PARTIAL
+      81  HQF-6200  gear 64                 1    195.52      195.52   7%   11d  BACK
+      82  UHB-3069  bolt 62                 0     66.21        0.00   0%    4d  URGENT DELIVERY PARTIAL ORDER
+      83  KBE-1140  gear 63                19    197.11    3,745.09  19%   31d  WITH WITH CARE PARTIAL
+      84  QNT-7385  screw 18               12     64.03      768.36  19%   40d  PARTIAL ORDER WITH
+      87  PKP-7534  switch 50              11    155.96    1,715.56  19%   27d  URGENT PARTIAL BACK
+      89  FRV-2227  gear 58                 9    132.06    1,188.54  19%   50d  BACK FRAGILE BACK
+      91  QTK-2031  panel 43                2    192.97      385.94  19%   42d  WITH
+      94  GRX-1155  widget 51              13      7.13       92.69   0%    7d  BACK ORDER FRAGILE
+      95  ZHF-2276  panel 70               19    199.46    3,789.74  19%   40d  FAST PARTIAL PARTIAL
+      96  KGJ-1535  switch 18               6     30.38      182.28  19%   44d  DELIVERY WITH URGENT HANDLE BACK
+      97  HWI-7272  switch 35              20     51.17    1,023.40  19%   51d  BACK FRAGILE FAST
+     100  LUR-4824  pipe 20                13     76.58      995.54   7%    8d  CARE
+     101  MKI-0027  bolt 51                12    168.75    2,025.00  19%   54d  FRAGILE URGENT WITH URGENT FAST HANDLE
+     103  UYK-8222  valve 45               10     57.18      571.80   7%    2d  WITH BACK CARE
+     104  HBM-1105  sensor 55               7    119.30      835.10   0%   24d  DELIVERY FRAGILE
+     105  UCB-9193  gadget 56              18    101.23    1,822.14   7%   26d  PARTIAL FAST FRAGILE CARE CARE
+     106  wyc-6847  cable 59               12    195.32    2,343.84  19%   46d  WITH FRAGILE BACK FAST HANDLE
+     107  HBA-2005  switch 33               6    168.52    1,011.12  19%    3d  PARTIAL FRAGILE PARTIAL HANDLE URGENT URGENT
+     108  AIL-7621  gear 45                 6    171.32    1,027.92   7%   21d  PARTIAL FAST ORDER
+     110  SRE-6147  gear 53                10     66.45      664.50   0%    5d  URGENT FRAGILE BACK FAST
+     112  HJE-5866  screw 20               20    156.21    3,124.20  19%   10d  CARE
+     113  XOP-2237  panel 94               11    153.49    1,688.39   7%   41d  BACK ORDER FRAGILE URGENT BACK
+     114  SRC-0707  panel 84                5     96.95      484.75  19%   46d  BACK
+     117  DIY-1383  pipe 84                16     37.93      606.88   7%   28d  BACK HANDLE
+     120  EYC-1738  gear 65                13    191.82    2,493.66  19%   41d  CARE PARTIAL FAST
+     122  LXD-4945  pipe 8                 11    192.66    2,119.26   7%   18d  FAST WITH DELIVERY FRAGILE WITH PARTIAL
+     125  RED-6056  pipe 72                15     32.60      489.00  19%    9d  PARTIAL
+     126  CXI-1141  sensor 31               3     91.37      274.11   0%   11d  BACK
+     129  OTN-4309  switch 49              19     33.71      640.49   7%   40d  HANDLE BACK FRAGILE DELIVERY ORDER FRAGILE
+     134  LXD-4945  gadget 4               12    136.84    1,642.08  19%  -46d  PARTIAL
+     137  VHE-6256  widget 90              13      4.00       52.00  19%   14d  FRAGILE PARTIAL PARTIAL
+     139  MIK-1972  switch 7               12     17.07      204.84   0%   56d  FRAGILE CARE DELIVERY BACK PARTIAL CARE
+     140  FVW-2226  nut 17                  9     91.56      824.04  19%   42d  ORDER FAST DELIVERY PARTIAL CARE
+     141  AVB-6852  panel 40               12    109.47    1,313.64  19%   29d  DELIVERY
+     143  CEF-2948  sensor 35               5     64.64      323.20   0%   30d  URGENT HANDLE DELIVERY ORDER
+     144  GJH-9681  gear 46                 9     78.18      703.62  19%   18d  CARE
+     145  ZAU-3666  gadget 10              13    196.21    2,550.73   7%   40d  FAST DELIVERY
+     150  OPG-5476  switch 81              20    121.52    2,430.40  19%   27d  URGENT DELIVERY CARE CARE BACK
+     151  OOI-8047  panel 88               11      8.41       92.51  19%   31d  FAST ORDER FAST BACK URGENT
+     152  BVQ-7860  gear 29                 3     37.29      111.87   0%    7d  WITH DELIVERY ORDER ORDER
+     153  GBG-5893  cable 14                7    130.43      913.01   7%   27d  DELIVERY
+     154  HUP-1783  switch 89              20    149.33    2,986.60   7%   19d  CARE
+     155  XDJ-6879  panel 32               13     36.42      473.46  19%   34d  WITH DELIVERY WITH FRAGILE
+     161  VHE-6256  panel 53               17     89.85    1,527.45   0%   44d  DELIVERY
+     162  BSR-9292  pipe 36                 2    164.78      329.56  19%   13d  DELIVERY
+     163  HBJ-7741  gadget 3                3    164.49      493.47   7%   57d  FRAGILE FAST PARTIAL FRAGILE WITH
+     164  YHL-2535  widget 99               0     64.00        0.00   7%   30d  URGENT HANDLE
+     167  MIU-2546  nut 52                  4    124.25      497.00   7%   50d  BACK
+     168  WNC-4193  sensor 46               6    127.24      763.44   0%   53d  DELIVERY FAST
+     169  NKZ-5061  panel 48               15    155.89    2,338.35  19%   36d  BACK BACK BACK FAST BACK PARTIAL
+     172  EYO-3887  gadget 89              18    136.42    2,455.56  19%   50d  ORDER WITH
+     174  MRO-6589  switch 97              20    178.77    3,575.40   7%   60d  CARE CARE WITH WITH
+     177  MVC-4292  gadget 91              12    112.60    1,351.20  19%    4d  PARTIAL HANDLE WITH
+     180  HZU-4930  widget 74               6     30.83      184.98   7%   42d  HANDLE CARE CARE FRAGILE CARE
+     181  BZM-4505  cable 10               18     10.02      180.36  19%   57d  FRAGILE FAST BACK
+     183  NYM-9087  switch 72              10    181.94    1,819.40  19%    2d  WITH FAST WITH
+     184  SMJ-1550  screw 87               20    150.52    3,010.40  19%   15d  ORDER FRAGILE
+     186  ITO-4799  cable 30               20    145.45    2,909.00  19%   47d  FAST PARTIAL ORDER
+     187  LTB-8064  sensor 60               3    139.01      417.03  19%   38d  CARE FRAGILE BACK
+     188  MIK-1972  valve 13                6      6.33       37.98  19%   16d  WITH PARTIAL BACK PARTIAL FAST FAST
+     190  BSR-9292  valve 74                4    136.73      546.92   0%   31d  BACK ORDER FRAGILE
+     192  AWX-7098  panel 97               11     87.94      967.34  19%    4d  BACK BACK BACK DELIVERY PARTIAL FAST
+     193  IQJ-7503  widget 56               5     25.38      126.90  19%   54d  FAST FRAGILE CARE WITH BACK
+     194  YFE-5831  cable 17               10    177.82    1,778.20  19%   44d  HANDLE BACK
+     195  URZ-2059  switch 85              17     74.56    1,267.52  19%    8d  HANDLE DELIVERY
+     197  JJZ-5973  bolt 23                19    194.73    3,699.87   7%   41d  HANDLE URGENT HANDLE DELIVERY WITH
+     198  KFL-2934  gear 4                  1    132.00      132.00  19%    9d  ORDER PARTIAL BACK URGENT DELIVERY ORDER
+     202  VGX-5298  bolt 45                11    182.42    2,006.62   7%   50d  FAST FRAGILE ORDER DELIVERY
+     206  LTB-8064  sensor 53              18     34.16      614.88   0%   54d  DELIVERY DELIVERY DELIVERY
+     207  JAT-2376  valve 52               18    172.45    3,104.10  19%   48d  URGENT CARE FAST BACK FRAGILE
+     210  JCI-0354  widget 87              14     29.01      406.14   0%   25d  BACK FAST DELIVERY FRAGILE WITH
+     214  UCB-9193  switch 63              15    111.88    1,678.20   0%   38d  HANDLE PARTIAL
+     215  OAB-3408  widget 16              18    102.65    1,847.70  19%   49d  ORDER FRAGILE URGENT
+     218  BFQ-9524  valve 48               12     43.47      521.64  19%   59d  ORDER HANDLE BACK HANDLE WITH
+     220  RQE-7477  nut 16                  4    172.45      689.80   7%   36d  HANDLE HANDLE BACK HANDLE
+     222  SAJ-8913  nut 70                  7    186.00    1,302.00   7%   44d  HANDLE
+     223  UAT-1470  sensor 6                9    127.49    1,147.41   7%    2d  FRAGILE CARE
+     224  SAJ-8913  panel 54               17    137.38    2,335.46  19%   22d  HANDLE URGENT URGENT FRAGILE BACK
+     225  WHH-1820  pipe 74                 9     79.29      713.61   7%   18d  WITH FAST
+     226  PKP-7534  bolt 9                  6     21.28      127.68  19%   22d  WITH
+     227  LYI-6838  sensor 96              17    117.18    1,992.06  19%   51d  ORDER WITH HANDLE
+     228  FVJ-4313  valve 29               17    115.80    1,968.60  19%   60d  WITH BACK
+     230  YYK-5445  switch 7               11     67.96      747.56  19%   15d  BACK FRAGILE
+     232  NTE-4995  switch 73              18     85.66    1,541.88  19%   49d  FAST BACK CARE
+     237  HQW-0283  nut 76                 13    137.85    1,792.05   7%   37d  ORDER ORDER WITH FAST ORDER WITH
+     239  SBA-2981  sensor 65              12     39.00      468.00   7%   12d  DELIVERY URGENT FAST ORDER HANDLE FRAGILE
+     241  FNE-5002  sensor 19              20    153.96    3,079.20  19%   52d  WITH FRAGILE BACK
+     245  WMF-5771  gear 29                16     15.59      249.44  19%   57d  FRAGILE DELIVERY
+     246  KLJ-5617  valve 7                 0    149.81        0.00  19%    4d  DELIVERY PARTIAL CARE CARE ORDER DELIVERY
+     247  OTT-1072  panel 5                 7     15.57      108.99  19%   56d  DELIVERY HANDLE
+     248  TSG-2003  widget 4                4     73.71      294.84  19%   11d  URGENT URGENT DELIVERY ORDER WITH WITH
+     250  RBT-3445  screw 91                9     82.26      740.34   7%   55d  ORDER
+     251  LUR-4824  panel 72               16     50.59      809.44   7%   14d  FAST PARTIAL DELIVERY FAST BACK
+     253  AVB-6852  cable 49               19    190.72    3,623.68  19%   27d  WITH ORDER
+     254  HBJ-7741  pipe 49                13    122.98    1,598.74   7%   23d  HANDLE
+     255  AAX-1161  widget 91               7     52.66      368.62   7%   51d  HANDLE FAST HANDLE
+     260  HHL-5937  panel 14                4     80.73      322.92   7%   12d  URGENT FAST
+     261  JGR-2529  panel 19               15    126.35    1,895.25   7%   23d  PARTIAL URGENT FAST PARTIAL BACK PARTIAL
+     262  SAJ-8913  pipe 72                 3     24.22       72.66   0%   34d  PARTIAL HANDLE BACK
+     270  SCH-5304  panel 21               12    122.46    1,469.52  19%   59d  HANDLE HANDLE PARTIAL WITH
+     271  OTN-4309  panel 58                2    173.78      347.56   0%   60d  FRAGILE FAST FAST
+     272  KKK-9510  cable 84                6     30.40      182.40  19%   15d  BACK
+     273  MTZ-5526  valve 44                7    177.28    1,240.96   0%   26d  ORDER ORDER CARE BACK FAST WITH
+     274  AVY-4575  pipe 24                11     35.77      393.47   7%   17d  HANDLE FAST HANDLE
+     275  JBY-6950  screw 66                3     28.65       85.95  19%   33d  DELIVERY FAST BACK BACK CARE
+     276  ELJ-2529  widget 23               8    136.09    1,088.72   0%   17d  PARTIAL BACK URGENT
+     277  VFR-3253  widget 37               6    175.22    1,051.32  19%   39d  PARTIAL HANDLE URGENT
+     278  IMD-4788  gadget 59              18    176.74    3,181.32  19%    1d  ORDER ORDER URGENT CARE
+     279  DIY-1383  gear 11                13      5.40       70.20   7%   31d  FAST CARE FAST WITH DELIVERY
+     280  PTK-9847  switch 49               3    147.69      443.07   7%   12d  BACK FAST FRAGILE DELIVERY
+     281  WHH-1820  screw 9                 1      4.30        4.30   0%   23d  ORDER DELIVERY CARE
+     287  HWI-7272  cable 33                0    142.80        0.00  19%    1d  PARTIAL HANDLE FAST
+     288  RPF-9165  gadget 84              12    139.52    1,674.24   7%   50d  URGENT URGENT FAST
+     289  IEJ-9300  switch 48               6     90.51      543.06   7%   28d  FRAGILE
+     290  BDV-2730  bolt 6                 18    114.01    2,052.18  19%   41d  FRAGILE FAST BACK CARE CARE CARE
+     293  WQU-8773  widget 78               7     50.57      353.99  19%   56d  HANDLE FAST PARTIAL CARE
+     294  HOV-2353  switch 15              14    179.53    2,513.42  19%   14d  URGENT FRAGILE PARTIAL FRAGILE WITH FRAGILE
+     295  FRQ-4952  pipe 42                16     60.91      974.56   7%   41d  HANDLE PARTIAL
+     297  AWX-7098  gadget 83               9     26.69      240.21  19%    8d  HANDLE WITH
+     299  QFM-9574  switch 38              11     20.89      229.79  19%    3d  FAST FRAGILE FAST
+     301  OUG-9267  sensor 30              20     99.04    1,980.80   0%   54d  CARE CARE
+     303  FJJ-7913  gadget 18              20     36.53      730.60   0%    6d  HANDLE CARE URGENT PARTIAL FRAGILE ORDER
+     304  LFX-9922  switch 72              17     40.52      688.84  19%   18d  BACK BACK CARE WITH
+     305  TIM-1218  widget 13              10      5.89       58.90   0%   20d  URGENT WITH PARTIAL
+     306  QAH-0107  sensor 70              20    182.59    3,651.80  19%   28d  PARTIAL ORDER ORDER HANDLE URGENT
+     309  HLX-7284  nut 6                   8    152.75    1,222.00  19%    3d  BACK
+     311  GRX-1155  valve 97                8    163.37    1,306.96   7%   57d  URGENT PARTIAL PARTIAL DELIVERY URGENT URGENT
+     313  DPI-4110  bolt 36                10     21.90      219.00  19%   50d  PARTIAL DELIVERY URGENT DELIVERY HANDLE
+     315  QMT-7281  cable 20                8    108.30      866.40  19%   37d  CARE BACK CARE WITH
+     316  VFR-3253  valve 31                8    160.33    1,282.64  19%   59d  PARTIAL WITH WITH FRAGILE
+     318  fjz-4124  sensor 57               6    122.96      737.76  19%   17d  FAST BACK URGENT CARE BACK CARE
+     320  QNT-7385  gadget 6               12    125.32    1,503.84  19%   18d  CARE URGENT FAST
+     321  HKH-4182  panel 82                7    123.72      866.04  19%   53d  DELIVERY CARE ORDER FRAGILE
+     322  UPF-5405  nut 21                 18      9.43      169.74  19%   31d  HANDLE HANDLE DELIVERY WITH
+     323  HUV-9033  valve 58               18    109.98    1,979.64  19%   32d  FRAGILE WITH
+     325  AYX-3317  panel 84                8      9.26       74.08  19%    8d  DELIVERY HANDLE HANDLE
+     327  OPG-5476  screw 32               17     64.46    1,095.82  19%   32d  DELIVERY
+     330  SPL-8828  bolt 24                 2     31.95       63.90  19%   18d  WITH FRAGILE HANDLE CARE
+     335  AGN-0855  switch 3               13     57.26      744.38  19%  -13d  PARTIAL ORDER WITH PARTIAL
+     336  KGG-2758  nut 6                   6     90.06      540.36  19%   32d  WITH FAST CARE
+     337  XPO-7031  nut 38                 10      2.74       27.40   7%   28d  FAST BACK BACK BACK
+     338  SMM-3750  panel 69               13     45.17      587.21  19%   54d  URGENT FRAGILE PARTIAL PARTIAL FRAGILE CARE
+     339  UQL-7997  widget 74               7    191.80    1,342.60   7%    1d  HANDLE HANDLE FRAGILE BACK PARTIAL
+     340  EWN-0037  sensor 52              16    150.23    2,403.68  19%   26d  DELIVERY
+     341  RIR-1650  switch 69               1     53.66       53.66   7%   55d  FRAGILE HANDLE BACK HANDLE
+     343  KBE-1140  sensor 74               6    180.28    1,081.68   7%   49d  CARE FAST CARE DELIVERY PARTIAL URGENT
+     344  LYW-9224  sensor 67              16     46.41      742.56  19%   14d  ORDER URGENT URGENT
+     348  YRQ-8076  valve 21                1    168.89      168.89  19%   24d  DELIVERY BACK
+     355  HJE-5866  bolt 90                 7    155.95    1,091.65   0%   58d  DELIVERY CARE
+     356  UXU-3502  nut 20                  7     30.78      215.46  19%   17d  BACK CARE
+     357  DLO-8061  cable 84               18    185.03    3,330.54  19%   21d  FRAGILE PARTIAL
+     358  XKP-5656  cable 49                3    107.08      321.24  19%   32d  BACK
+     359  VRM-1587  nut 42                  8     57.89      463.12  19%   33d  WITH
+     364  PGJ-9350  sensor 88              17    140.34    2,385.78  19%   25d  FRAGILE BACK DELIVERY DELIVERY
+     367  EFI-1335  cable 81               13    157.72    2,050.36  19%   30d  FRAGILE FAST FRAGILE
+     368  WVJ-7686  cable 37               19     51.09      970.71  19%   52d  URGENT ORDER
+     369  NYM-9087  sensor 53               0     91.20        0.00  19%   40d  PARTIAL FRAGILE
+     370  UZB-8042  switch 47               7     15.31      107.17   7%    2d  URGENT DELIVERY ORDER PARTIAL FAST
+     371  adu-7875  screw 8                 8    165.10    1,320.80  19%   55d  DELIVERY DELIVERY CARE ORDER PARTIAL
+     372  YZJ-3978  gadget 38              17    141.44    2,404.48   7%   39d  PARTIAL HANDLE PARTIAL
+     374  JJZ-5973  widget 18               5    197.28      986.40   7%   15d  CARE
+     375  SGE-3724  nut 37                 20     54.50    1,090.00   7%   10d  HANDLE ORDER DELIVERY ORDER
+     377  VXU-5253  widget 41               5     97.25      486.25   7%   34d  BACK FRAGILE FAST CARE WITH HANDLE
+     379  XTY-0603  gear 5                 20      7.47      149.40  19%   44d  HANDLE BACK PARTIAL WITH
+     384  AAX-1161  screw 3                12    170.40    2,044.80  19%   56d  ORDER HANDLE ORDER
+     386  GWY-3156  switch 8               19     18.37      349.03  19%   13d  WITH HANDLE
+     388  RGR-8056  gear 44                 7    109.90      769.30  19%   36d  WITH FAST FAST FAST
+     389  NPF-9658  gear 90                 8     83.81      670.48  19%   47d  PARTIAL FRAGILE URGENT ORDER CARE
+     390  OTT-1072  panel 44                5     14.93       74.65  19%   10d  PARTIAL HANDLE
+     393  QDB-5245  nut 20                 11    144.81    1,592.91   7%   40d  FRAGILE CARE FAST PARTIAL BACK ORDER
+     395  PKP-7534  panel 66               19     76.00    1,444.00  19%    3d  PARTIAL WITH WITH WITH FRAGILE
+     396  ZVC-1652  widget 30              19    126.16    2,397.04  19%    5d  WITH CARE
+     400  ZMS-3475  valve 60                3      1.59        4.77   0%   15d  CARE CARE
+     401  POY-2978  bolt 9                  5    106.74      533.70  19%   14d  CARE PARTIAL WITH FRAGILE URGENT
+     403  POY-2978  screw 47               11    155.77    1,713.47   7%    2d  FAST DELIVERY WITH PARTIAL HANDLE
+     405  NRB-7817  switch 43               5     62.27      311.35   7%   36d  URGENT DELIVERY
+     408  YHL-2535  bolt 34                20     79.98    1,599.60  19%   46d  ORDER ORDER WITH FRAGILE
+     409  QZY-8100  cable 26                1    190.02      190.02   7%   45d  ORDER
+     410  OBH-1293  screw 11                0    176.61        0.00  19%   51d  HANDLE ORDER PARTIAL
+     411  EYC-1738  valve 50                1     73.85       73.85   7%   54d  ORDER URGENT DELIVERY URGENT
+     412  HLO-2899  gear 67                18    143.67    2,586.06  19%   26d  WITH ORDER URGENT CARE
+     413  JHL-3860  widget 74               4    168.03      672.12  19%   18d  HANDLE WITH BACK HANDLE HANDLE
+     415  SVM-7852  sensor 67              12     32.93      395.16   7%    3d  PARTIAL FAST
+     416  MVC-4292  widget 99               3    144.29      432.87   0%   21d  ORDER BACK
+     418  DKU-1689  gear 29                 9    188.15    1,693.35  19%   21d  DELIVERY ORDER FRAGILE
+     419  UZB-8042  switch 66               9     85.61      770.49   7%   42d  DELIVERY ORDER
+     421  RAW-1795  bolt 47                15     20.76      311.40  19%    1d  FRAGILE URGENT CARE URGENT FAST
+     424  ucb-9193  panel 18               19    109.17    2,074.23   7%   42d  WITH FAST FRAGILE BACK WITH BACK
+     427  DIM-8942  panel 29                2     89.84      179.68   7%    1d  PARTIAL URGENT WITH DELIVERY URGENT BACK
+     428  EUR-0436  gadget 72              18      6.06      109.08   7%    8d  WITH HANDLE
+     429  WHM-7486  bolt 73                18     87.83    1,580.94  19%   43d  PARTIAL
+     432  DIY-1383  pipe 90                 6    184.46    1,106.76  19%   37d  BACK FAST FRAGILE HANDLE
+     433  EUR-0436  screw 88                1    185.88      185.88  19%    7d  HANDLE PARTIAL BACK HANDLE URGENT FAST
+     434  UPF-5405  widget 93              17    106.26    1,806.42   0%   23d  HANDLE BACK URGENT
+     435  OTT-1072  widget 82              10    128.57    1,285.70   7%    7d  BACK FRAGILE PARTIAL BACK DELIVERY
+     437  GKF-0474  gear 92                20     99.79    1,995.80   0%    4d  WITH ORDER WITH
+     444  VSF-0109  nut 14                 12    184.10    2,209.20   7%   45d  URGENT
+     446  ROU-9966  widget 22              14     42.08      589.12   7%   38d  WITH FRAGILE FAST
+     449  IMD-4788  widget 18               7    195.46    1,368.22   7%   18d  FRAGILE DELIVERY FRAGILE
+     450  VTG-0984  nut 21                  2     66.26      132.52  19%   58d  HANDLE
+     451  IEB-1219  bolt 31                 0    114.65        0.00   7%   18d  FAST ORDER WITH
+     452  XLT-6272  screw 60               11    119.61    1,315.71   7%   41d  URGENT FAST FRAGILE WITH CARE
+     453  WHH-1820  panel 17               16    155.77    2,492.32   7%   20d  DELIVERY URGENT
+     456  LZA-0395  switch 41               9    182.79    1,645.11  19%   13d  BACK PARTIAL DELIVERY HANDLE DELIVERY BACK
+     457  ZDI-9881  bolt 7                 16     70.56    1,128.96  19%   44d  CARE FAST
+     458  RYM-3038  gadget 14               5      2.38       11.90   7%    5d  DELIVERY WITH FRAGILE
+     460  DKU-1689  nut 75                 14     33.83      473.62  19%    8d  FRAGILE CARE WITH WITH
+     461  MIU-2546  gadget 28               3     29.31       87.93   7%   47d  HANDLE PARTIAL
+     463  VNN-6625  pipe 61                 3    154.07      462.21   0%   41d  URGENT HANDLE URGENT CARE FAST URGENT
+     464  JLI-1585  panel 81               12     59.82      717.84  19%   39d  DELIVERY DELIVERY URGENT
+     465  DQZ-1479  cable 15                4     31.91      127.64   7%    1d  HANDLE PARTIAL FRAGILE URGENT
+     467  WNC-4193  gear 46                12     57.09      685.08   0%   23d  ORDER ORDER PARTIAL WITH
+     468  PGJ-9350  pipe 11                 1     25.82       25.82  19%   55d  HANDLE WITH
+     470  DPI-4110  switch 40               5    183.48      917.40   7%   50d  CARE ORDER
+     471  POY-2978  bolt 29                11    135.21    1,487.31  19%   45d  CARE DELIVERY DELIVERY
+     472  OAB-3408  cable 64                4     94.26      377.04   7%   50d  FAST HANDLE FAST HANDLE URGENT
+     473  LTB-8064  nut 24                 13    113.22    1,471.86  19%   47d  URGENT
+     475  WWK-6032  nut 73                 10     48.08      480.80  19%   55d  URGENT URGENT ORDER CARE FAST
+     478  BXB-4925  gadget 73              15     74.48    1,117.20   7%    5d  FRAGILE CARE ORDER CARE
+     479  GMG-4502  panel 7                 8     44.03      352.24   7%    3d  FRAGILE FAST FAST URGENT DELIVERY
+     480  AAX-1161  widget 69              19     81.20    1,542.80   0%   21d  WITH WITH URGENT
+     482  PPU-2693  nut 75                  6      5.28       31.68   7%    9d  URGENT BACK PARTIAL FRAGILE CARE
+     489  HLX-7284  screw 73                3    195.05      585.15  19%    9d  BACK CARE DELIVERY CARE HANDLE
+     492  ZMS-3475  cable 8                 0     90.77        0.00   7%   31d  FAST WITH
+     493  NQD-7413  widget 16              11     98.61    1,084.71  19%    5d  WITH PARTIAL
+     494  YQO-7969  screw 39               14     86.35    1,208.90  19%   30d  FRAGILE CARE ORDER PARTIAL BACK HANDLE
+     495  ROU-9966  switch 26               6     15.35       92.10   7%   23d  CARE HANDLE
+     496  WUQ-6462  valve 39                5     26.58      132.90   7%   28d  FAST
+     498  NPI-8558  widget 45              10    120.10    1,201.00   7%   57d  DELIVERY
+     499  SCH-5304  widget 61               3     21.57       64.71  19%   37d  DELIVERY WITH FAST WITH
+     501  QXU-5032  nut 12                 11    166.03    1,826.33  19%   16d  FRAGILE BACK PARTIAL ORDER ORDER WITH
+     505  VSF-0109  bolt 94                15     60.11      901.65  19%   20d  CARE FAST CARE PARTIAL WITH PARTIAL
+     506  QNT-7385  widget 23               5     66.79      333.95  19%   48d  URGENT HANDLE
+     508  ZDI-9881  widget 70               5     51.24      256.20  19%    8d  DELIVERY FRAGILE BACK
+     510  NRB-7817  cable 60                3     15.39       46.17   7%   21d  CARE BACK
+     511  PJD-9606  sensor 26              16     48.99      783.84  19%   34d  URGENT DELIVERY
+     513  TSG-2003  sensor 68               4    111.98      447.92   0%   16d  WITH
+     514  UXU-3502  widget 69              12     73.25      879.00   7%   17d  HANDLE FAST HANDLE
+     517  RDN-6308  sensor 52              10    142.48    1,424.80   7%   23d  URGENT HANDLE WITH ORDER
+     521  LYW-9224  valve 95               15    154.58    2,318.70   7%   51d  WITH
+     522  QTK-2031  screw 61                1    120.35      120.35  19%   27d  HANDLE CARE ORDER DELIVERY FAST
+     524  MKS-9766  gear 67                 5     39.52      197.60   7%   52d  WITH URGENT URGENT
+     525  PAA-6061  cable 56                4    100.36      401.44  19%   26d  HANDLE WITH
+     530  rdn-6308  screw 32                2     15.41       30.82   0%   15d  BACK FAST URGENT URGENT DELIVERY DELIVERY
+     531  AIL-7621  sensor 75               9     68.31      614.79  19%   27d  CARE URGENT FRAGILE HANDLE CARE
+     533  WBQ-4910  cable 79                0    153.82        0.00  19%   58d  DELIVERY HANDLE
+     534  HHU-1570  sensor 4               12     78.80      945.60   7%   39d  DELIVERY PARTIAL URGENT BACK
+     537  BZM-4505  bolt 85                18      2.72       48.96   7%   60d  URGENT PARTIAL
+     538  ELM-2369  screw 76               19     16.00      304.00   7%   53d  FRAGILE WITH FRAGILE FAST FRAGILE URGENT
+     540  AAX-6738  widget 30              11     61.55      677.05   7%   45d  FAST DELIVERY FRAGILE FRAGILE DELIVERY CARE
+     541  LIB-8229  cable 73                2     80.17      160.34  19%    4d  URGENT DELIVERY CARE HANDLE
+     543  DBI-3875  gadget 89              17     16.22      275.74  19%   15d  PARTIAL CARE BACK
+     544  NPI-8558  valve 22               13    161.18    2,095.34   0%   33d  ORDER BACK BACK
+     546  PGJ-9350  nut 92                  2     48.11       96.22  19%   26d  DELIVERY BACK
+     547  JEZ-0096  sensor 6               13    162.93    2,118.09  19%    4d  WITH HANDLE
+     548  QIW-4558  gear 53                18     64.66    1,163.88   7%   43d  FRAGILE FAST
+     552  CXI-1141  panel 80                1    132.91      132.91  19%    8d  PARTIAL CARE ORDER PARTIAL WITH
+     553  BVQ-7860  widget 34              16     58.23      931.68   0%    6d  WITH FRAGILE ORDER CARE
+     554  JEX-2910  pipe 65                17      8.80      149.60   7%   14d  BACK PARTIAL URGENT ORDER
+     555  CJE-3242  bolt 88                 1     57.32       57.32  19%   28d  URGENT HANDLE FAST
+     556  XVX-0663  gear 7                 18    130.75    2,353.50  19%   44d  FRAGILE PARTIAL PARTIAL FAST CARE
+     558  KMA-3170  screw 17               20    149.14    2,982.80  19%   37d  BACK WITH CARE
+     562  QAH-0107  cable 71               10    199.23    1,992.30   7%    3d  PARTIAL ORDER FAST FAST WITH
+     565  TPX-8760  gadget 26               4    186.79      747.16   7%   50d  BACK CARE DELIVERY
+     566  ZRQ-0768  cable 43               17    120.85    2,054.45   7%    9d  WITH WITH HANDLE WITH URGENT
+     567  DBI-3875  cable 73                4     82.27      329.08  19%   56d  URGENT HANDLE URGENT
+     568  HBM-1105  sensor 46              15     41.30      619.50   7%   45d  ORDER BACK BACK DELIVERY PARTIAL CARE
+     574  LUR-4824  cable 17                0     52.08        0.00   0%    7d  CARE FAST BACK ORDER BACK FRAGILE
+     575  LMN-0853  widget 3               12    141.51    1,698.12  19%   27d  FAST WITH ORDER FAST FAST BACK
+     576  WHH-1820  pipe 16                15     25.26      378.90   7%   42d  URGENT BACK CARE
+     578  XXI-7310  bolt 5                 20     94.71    1,894.20  19%   11d  FAST
+     585  NDN-6522  bolt 36                 1    115.22      115.22  19%   52d  URGENT PARTIAL HANDLE WITH WITH FRAGILE
+     589  DPI-4110  screw 81               20    139.34    2,786.80   7%   32d  PARTIAL WITH CARE HANDLE
+     590  VHE-6256  widget 71              14     85.36    1,195.04  19%   33d  PARTIAL URGENT DELIVERY URGENT PARTIAL
+     593  IUX-2370  pipe 11                13     28.16      366.08  19%   29d  PARTIAL FAST FAST PARTIAL ORDER
+     596  OWL-9457  screw 7                17    176.23    2,995.91  19%   44d  BACK DELIVERY
+     598  GRX-1155  panel 15               12    174.83    2,097.96   7%   59d  WITH FAST ORDER ORDER ORDER WITH
+     599  LXV-8499  valve 59               12     16.22      194.64  19%   17d  BACK BACK URGENT HANDLE WITH
+     601  ADL-5730  sensor 54               8    125.80    1,006.40   7%   27d  PARTIAL DELIVERY DELIVERY
+     603  JMC-8043  screw 67               19     21.11      401.09   7%  -13d  ORDER
+     604  FRQ-4952  valve 59               13     19.60      254.80  19%   14d  CARE
+     606  FVN-0114  screw 18               12    189.19    2,270.28   7%   13d  DELIVERY FAST CARE
+     608  SGE-3724  widget 73              14    194.81    2,727.34  19%   30d  WITH ORDER HANDLE FAST ORDER WITH
+     609  DKU-1689  cable 38               10     90.90      909.00  19%   37d  HANDLE FAST CARE PARTIAL FRAGILE HANDLE
+     610  MIL-4870  gear 85                 9    183.27    1,649.43   0%   30d  CARE DELIVERY DELIVERY WITH HANDLE DELIVERY
+     611  HMU-2610  pipe 47                 4     99.54      398.16  19%   45d  FAST HANDLE PARTIAL WITH FAST
+     612  URZ-5104  switch 51              12    172.41    2,068.92   7%    7d  FAST DELIVERY ORDER CARE PARTIAL
+     613  ADU-7875  gadget 60              16      7.75      124.00  19%   53d  ORDER PARTIAL BACK DELIVERY CARE
+     614  AYX-3317  sensor 33               1     13.34       13.34   7%   34d  CARE DELIVERY
+     615  GKX-5293  bolt 77                 0     66.95        0.00   7%    3d  BACK FRAGILE HANDLE FRAGILE ORDER URGENT
+     616  AGX-0817  cable 86                3     43.23      129.69  19%    1d  HANDLE FAST CARE HANDLE HANDLE
+     617  UPF-5405  panel 10               14    111.04    1,554.56   7%   16d  CARE HANDLE WITH FRAGILE CARE FRAGILE
+     619  ALG-1000  bolt 48                10     77.56      775.60  19%   40d  BACK FRAGILE DELIVERY
+     621  YUN-5273  sensor 63              20    184.85    3,697.00  19%   52d  ORDER FAST PARTIAL HANDLE
+     622  BKY-6524  valve 94               11     30.60      336.60  19%   18d  CARE CARE HANDLE URGENT
+     627  HHL-5937  gear 68                12     63.69      764.28   7%   13d  HANDLE URGENT HANDLE FAST
+     631  OED-2252  pipe 43                 8     48.84      390.72  19%   37d  CARE DELIVERY ORDER
+     632  TFU-8554  cable 83               15     46.59      698.85   7%   45d  ORDER DELIVERY WITH ORDER FRAGILE
+     633  ZHG-1755  panel 48               14     81.46    1,140.44   7%   20d  URGENT BACK FRAGILE HANDLE
+     634  RIR-1650  widget 18              20     45.29      905.80  19%   58d  HANDLE
+     640  HBO-4601  cable 13                9     34.08      306.72   0%    7d  FRAGILE HANDLE URGENT
+     642  CEF-2948  screw 40                2    125.44      250.88  19%   20d  HANDLE HANDLE
+     643  OTT-1072  sensor 59               4    115.12      460.48  19%   55d  ORDER PARTIAL URGENT DELIVERY FRAGILE WITH
+     644  ELJ-2529  sensor 5                5    159.58      797.90   7%   24d  URGENT
+     645  FVW-2226  nut 95                 15    131.67    1,975.05  19%   36d  HANDLE FAST ORDER
+     647  KFL-2934  bolt 71                11    108.60    1,194.60  19%   24d  FRAGILE ORDER DELIVERY URGENT
+     648  LNK-2760  gear 53                 8     14.66      117.28  19%   40d  WITH URGENT
+     650  PKP-7534  sensor 69              14     17.57      245.98  19%   15d  PARTIAL CARE PARTIAL FAST WITH BACK
+     653  RGR-8056  valve 37               11     91.86    1,010.46   0%   50d  HANDLE HANDLE FAST
+     654  EEQ-8468  cable 57                5     53.15      265.75   7%   23d  BACK WITH PARTIAL
+     655  OTN-4309  bolt 36                11     43.77      481.47  19%   51d  BACK FAST DELIVERY FRAGILE BACK
+     657  YSC-7196  nut 59                  3      5.72       17.16  19%   25d  FAST ORDER WITH HANDLE HANDLE ORDER
+     658  GCY-1826  valve 15               14    182.37    2,553.18  19%   44d  FAST URGENT FRAGILE
+     659  RYJ-1609  valve 76                8     25.98      207.84  19%   25d  CARE FRAGILE PARTIAL BACK
+     661  PPD-9068  switch 13               3    173.93      521.79   7%   20d  PARTIAL PARTIAL ORDER BACK
+     662  KGG-2758  valve 33                3    102.03      306.09  19%   33d  FAST BACK HANDLE FRAGILE FRAGILE
+     664  ADL-5730  valve 82                6    108.41      650.46  19%   38d  FRAGILE FAST CARE CARE
+     668  YRU-8317  gear 80                 2     82.96      165.92   0%   55d  PARTIAL DELIVERY
+     670  HJE-5866  widget 57              18     44.59      802.62   7%   -3d  FRAGILE PARTIAL DELIVERY FRAGILE
+     671  BDV-2730  nut 29                  6     18.36      110.16  19%   20d  BACK
+     673  FVJ-4313  gear 7                  5     88.23      441.15   0%   37d  PARTIAL ORDER
+     674  IEU-0686  gadget 44              16    103.98    1,663.68  19%   29d  BACK ORDER ORDER
+     676  QNT-7385  widget 2                3     33.87      101.61  19%    8d  ORDER
+     679  BXY-1761  nut 96                  6     92.09      552.54  19%   13d  CARE
+     681  MIK-1972  gear 90                 1     33.92       33.92  19%   18d  WITH FRAGILE BACK CARE URGENT
+     682  WUQ-6462  gear 23                14     95.39    1,335.46  19%   24d  FAST PARTIAL BACK CARE ORDER ORDER
+     687  TPF-4928  gear 16                13     16.81      218.53  19%    5d  ORDER FRAGILE URGENT URGENT
+     691  POY-2978  bolt 50                14    161.26    2,257.64   0%   26d  WITH FAST URGENT URGENT URGENT
+     694  MIK-1972  valve 44               16      5.10       81.60  19%   30d  FRAGILE CARE PARTIAL
+     695  RBT-3445  panel 31                3     80.01      240.03  19%   45d  WITH URGENT CARE FAST
+     697  LZA-0395  switch 80               0    139.28        0.00  19%   49d  ORDER
+     700  JZZ-8666  cable 94               17    154.69    2,629.73   7%    3d  URGENT CARE BACK ORDER FAST PARTIAL
+     708  RQE-7477  cable 42                6     79.62      477.72   7%    5d  FRAGILE FRAGILE ORDER FRAGILE DELIVERY
+     709  AGN-0855  widget 79              14    167.10    2,339.40  19%   21d  FAST BACK
+     710  LOX-3972  widget 37              16     50.83      813.28  19%   58d  CARE FRAGILE WITH URGENT WITH ORDER
+     712  MKI-0027  nut 26                 20     16.73      334.60  19%   24d  FAST FAST
+     714  YTR-8897  gadget 86               8     93.77      750.16  19%    9d  FRAGILE FRAGILE ORDER URGENT
+     716  IPP-1442  panel 12                4    164.61      658.44  19%   28d  ORDER ORDER CARE
+     718  VED-2054  panel 46                1    104.77      104.77  19%   25d  CARE URGENT ORDER PARTIAL BACK BACK
+     719  KTW-4707  valve 10                1     10.53       10.53  19%    2d  URGENT DELIVERY HANDLE
+     720  BRP-9735  widget 23              12    142.43    1,709.16   7%   15d  FAST FRAGILE WITH FAST
+     722  BXB-4925  pipe 31                12    145.60    1,747.20  19%   55d  BACK
+     723  HKH-4182  pipe 32                 5    124.59      622.95  19%   41d  CARE DELIVERY
+     725  XOP-2237  gadget 91              20     54.75    1,095.00   7%   22d  HANDLE URGENT FRAGILE FAST HANDLE
+     726  PGX-3770  sensor 26              11     76.71      843.81  19%   40d  CARE
+     733  LXD-4945  widget 7               19     17.02      323.38  19%   54d  CARE BACK
+     734  WQF-9641  gear 79                 2     58.42      116.84  19%   21d  FRAGILE URGENT BACK
+     739  DKU-1689  switch 24              20    190.69    3,813.80  19%   27d  FAST
+     740  WHM-7486  bolt 96                12      1.41       16.92  19%   56d  HANDLE FRAGILE CARE FRAGILE ORDER
+     741  SUW-5062  valve 81               19     90.63    1,721.97  19%   23d  WITH FAST FRAGILE PARTIAL
+     742  fjj-7913  bolt 22                20    194.23    3,884.60   7%   44d  PARTIAL PARTIAL
+     745  XXI-7310  widget 61               7    127.01      889.07   7%   21d  DELIVERY FRAGILE
+     746  VTG-0984  sensor 99              10     71.49      714.90  19%   21d  FRAGILE PARTIAL
+     749  BYB-3761  valve 8                13      1.33       17.29  19%    7d  CARE FRAGILE ORDER HANDLE WITH
+     750  NLY-3102  widget 69               9     47.12      424.08  19%   58d  FAST FAST
+     751  BYB-3761  nut 90                  3    171.95      515.85   7%   57d  WITH DELIVERY BACK FRAGILE FRAGILE
+     753  VHX-9056  sensor 27               9    199.04    1,791.36  19%   15d  CARE BACK FRAGILE FAST FRAGILE
+     754  HBJ-7741  pipe 17                19    125.67    2,387.73   7%   59d  FAST FRAGILE
+     755  BVD-7111  bolt 88                 7     86.64      606.48   0%   58d  URGENT ORDER
+     757  GTP-5667  gadget 20               3    148.11      444.33  19%   46d  PARTIAL BACK BACK
+     760  ZKQ-4282  gadget 61               8     72.56      580.48   7%   18d  WITH WITH CARE
+     762  UHB-3069  cable 3                10    115.13    1,151.30   7%   46d  HANDLE HANDLE PARTIAL
+     764  YRQ-8076  pipe 90                12    134.24    1,610.88  19%   39d  ORDER PARTIAL FRAGILE
+     768  TFU-8554  sensor 63              15    196.54    2,948.10   7%   19d  FRAGILE PARTIAL ORDER
+     769  ZRH-9497  pipe 52                16    149.71    2,395.36  19%   25d  ORDER URGENT ORDER FAST FRAGILE ORDER
+     772  JEI-5799  cable 63                2     45.27       90.54  19%    3d  CARE PARTIAL URGENT BACK
+     775  QXU-5032  gear 32                11     82.48      907.28  19%   26d  URGENT DELIVERY
+     777  BXB-4925  gear 34                14    123.07    1,722.98  19%   48d  PARTIAL FRAGILE
+     779  ZHF-2276  gadget 6                0    168.52        0.00  19%    1d  ORDER PARTIAL ORDER HANDLE DELIVERY WITH
+     780  MRO-6589  gadget 28              14    122.99    1,721.86   7%   60d  BACK DELIVERY FRAGILE URGENT CARE HANDLE
+     781  ALG-1000  cable 86                9    185.18    1,666.62  19%   18d  CARE
+     782  HQW-0283  panel 57               17     94.48    1,606.16   0%   56d  WITH
+     783  OTN-4309  valve 40                2    164.43      328.86   0%   23d  BACK
+     784  NLY-3102  screw 93               16    170.49    2,727.84   7%   17d  HANDLE FAST BACK
+     785  YSC-7196  pipe 43                15     30.18      452.70  19%   13d  ORDER
+     786  ERJ-6160  switch 64               4     68.41      273.64  19%   59d  FRAGILE
+     787  EYO-3887  pipe 96                14     11.49      160.86  19%   10d  HANDLE CARE WITH
+     791  LMB-9509  switch 9                5     59.71      298.55  19%   58d  URGENT HANDLE HANDLE CARE PARTIAL ORDER
+     792  ADL-5730  sensor 39               7     84.47      591.29  19%   35d  ORDER
+     793  XMC-4878  cable 81               15     61.95      929.25  19%   56d  PARTIAL ORDER WITH FAST ORDER FAST
+     799  TMG-7781  nut 58                 12     45.87      550.44  19%   23d  URGENT URGENT FRAGILE
+     800  QZI-2309  panel 21               13     12.49      162.37  19%   25d  HANDLE
+     801  QFM-9574  switch 26               1     91.40       91.40  19%    3d  URGENT CARE DELIVERY
+     805  RXX-6993  valve 34               18     14.77      265.86  19%   17d  URGENT CARE BACK
+     806  XLT-6272  switch 37               9    190.13    1,711.17  19%   30d  FRAGILE ORDER DELIVERY
+     812  MUF-5555  gadget 36              11    125.07    1,375.77  19%    1d  PARTIAL WITH
+     815  JQS-0642  panel 42               20    108.96    2,179.20  19%   26d  BACK HANDLE CARE FAST CARE
+     816  ZJZ-6409  widget 26              19    125.84    2,390.96  19%   45d  URGENT
+     817  WUQ-6462  sensor 29               1    161.20      161.20   7%   25d  CARE DELIVERY WITH HANDLE
+     821  IEB-1219  valve 39               13     24.18      314.34   7%   19d  DELIVERY ORDER
+     822  LIC-5708  gadget 86               1     19.86       19.86   7%    6d  FRAGILE WITH CARE PARTIAL WITH FAST
+     823  JJZ-5973  panel 77               18     72.92    1,312.56   0%   23d  HANDLE FAST WITH BACK FAST FAST
+     825  BVD-7111  pipe 28                12    104.91    1,258.92  19%   17d  FAST FAST
+     826  WQF-9641  widget 62              15    120.59    1,808.85  19%   42d  CARE
+     831  MKI-0027  widget 89              17      2.44       41.48   7%   46d  BACK HANDLE DELIVERY FAST DELIVERY WITH
+     833  LTP-3092  valve 26               20    163.22    3,264.40  19%   28d  FAST PARTIAL CARE DELIVERY WITH
+     835  ZHG-1755  cable 74               15    132.79    1,991.85  19%   21d  WITH
+     836  MZF-0088  gadget 47               9    119.12    1,072.08  19%   25d  ORDER FAST
+     837  XWD-0211  sensor 22              18    148.15    2,666.70   7%   56d  PARTIAL CARE
+     838  FJJ-7913  cable 94               13    153.04    1,989.52  19%   13d  FRAGILE URGENT
+     839  MVC-4292  gear 19                19     58.61    1,113.59  19%   60d  ORDER ORDER HANDLE FAST HANDLE
+     840  SMJ-1550  pipe 1                  3     52.46      157.38   7%   26d  WITH BACK CARE FAST DELIVERY WITH
+     844  BVQ-7860  widget 42              17     57.86      983.62  19%   47d  ORDER BACK CARE PARTIAL
+     846  XYI-2335  panel 55               13    103.88    1,350.44   0%   15d  FAST PARTIAL
+     847  LMB-9509  cable 6                12    120.67    1,448.04   7%   31d  HANDLE WITH ORDER FAST DELIVERY URGENT
+     848  vph-9643  switch 90               6    184.48    1,106.88   7%    7d  BACK
+     849  SMM-3750  screw 11                8    164.04    1,312.32   7%   24d  URGENT
+     855  HUV-9033  gear 30                13    155.79    2,025.27  19%   38d  PARTIAL PARTIAL
+     859  YRQ-8076  valve 74               19     36.76      698.44   7%   43d  ORDER ORDER WITH PARTIAL
+     863  VSF-0109  widget 52               2     42.08       84.16   7%   24d  DELIVERY URGENT WITH
+     865  ELM-2369  pipe 29                13    198.03    2,574.39   7%   15d  WITH CARE
+     866  QPY-4504  panel 41               14     87.20    1,220.80   7%   10d  BACK FRAGILE FAST PARTIAL
+     868  LUR-4824  widget 65              19     70.36    1,336.84  19%   53d  FAST CARE ORDER HANDLE
+     869  ITO-4799  panel 11                2     79.37      158.74   7%   54d  HANDLE DELIVERY PARTIAL BACK BACK DELIVERY
+     870  WHM-7486  nut 76                  3    199.77      599.31   0%   40d  HANDLE PARTIAL PARTIAL DELIVERY PARTIAL ORDER
+     873  VMK-0832  gadget 57               5     32.73      163.65   0%   41d  CARE ORDER
+     875  RED-6056  valve 18               20     73.11    1,462.20   7%    2d  WITH PARTIAL HANDLE CARE ORDER PARTIAL
+     878  FVN-0114  switch 88              20    197.39    3,947.80  19%   58d  FAST CARE
+     880  VRM-1587  nut 44                 20     16.53      330.60  19%   37d  WITH CARE HANDLE DELIVERY
+     882  ALX-1563  nut 13                 19     48.73      925.87   7%   29d  PARTIAL HANDLE FAST ORDER
+     884  ZKQ-4282  cable 37               12    146.73    1,760.76  19%   18d  CARE PARTIAL WITH
+     885  FNF-6001  switch 56              10     74.21      742.10  19%   38d  FRAGILE DELIVERY BACK HANDLE
+     886  YTR-8897  cable 40               20     39.75      795.00  19%   43d  PARTIAL URGENT ORDER
+     888  SGE-3724  cable 85               10    190.29    1,902.90   7%    5d  WITH BACK URGENT ORDER BACK
+     889  EYK-4197  widget 94              12    103.35    1,240.20  19%   51d  CARE FAST
+     891  ELJ-2529  cable 58               12     89.23    1,070.76  19%   43d  FAST BACK WITH
+     893  TIM-1218  sensor 28               4    143.19      572.76   7%    1d  ORDER PARTIAL BACK FRAGILE BACK
+     898  KPT-0671  panel 48               18     50.23      904.14  19%   58d  ORDER URGENT
+     899  YOS-0943  gear 4                 19    147.04    2,793.76   0%   47d  PARTIAL DELIVERY HANDLE CARE ORDER
+     903  DPI-4110  switch 48              16     49.50      792.00  19%   28d  FRAGILE
+     906  JBY-6950  valve 49               19    170.53    3,240.07   0%   31d  HANDLE ORDER
+     907  VSF-0109  bolt 68                18    118.31    2,129.58  19%   38d  ORDER
+     908  VRM-1587  nut 11                  7      5.73       40.11   0%    1d  HANDLE HANDLE HANDLE ORDER
+     912  VJC-1309  panel 32               18     61.64    1,109.52   7%   55d  ORDER
+     913  PFN-4574  screw 82               13    155.59    2,022.67   7%   37d  CARE CARE
+     914  KGJ-1535  cable 52               19    114.69    2,179.11   0%   48d  HANDLE FRAGILE URGENT DELIVERY FRAGILE
+     915  UXQ-5534  widget 8               16     62.44      999.04   7%   53d  DELIVERY ORDER URGENT BACK
+     917  SBA-2981  sensor 62              14     64.27      899.78   7%   38d  FRAGILE FAST FRAGILE
+     918  WWK-6032  screw 23               18    132.66    2,387.88  19%   16d  FAST URGENT
+     919  TBD-5775  pipe 63                 2    175.15      350.30  19%   27d  HANDLE FAST
+     926  EUR-0436  valve 62               17     66.42    1,129.14  19%    8d  PARTIAL CARE ORDER PARTIAL
+     927  TLY-9554  bolt 25                 3     23.16       69.48  19%   19d  WITH URGENT BACK FRAGILE
+     928  NQD-7413  screw 27               15     34.64      519.60   7%   30d  FAST PARTIAL BACK CARE URGENT
+     931  KGJ-1535  cable 30                7     38.67      270.69  19%   12d  FAST
+     932  ADL-5730  screw 64                9    147.11    1,323.99  19%   36d  FRAGILE URGENT DELIVERY HANDLE PARTIAL PARTIAL
+     933  ZHF-2276  screw 48               14     28.42      397.88   7%   20d  DELIVERY FRAGILE WITH DELIVERY BACK
+     936  OED-2252  nut 57                 19     61.72    1,172.68  19%   25d  PARTIAL URGENT FRAGILE ORDER URGENT HANDLE
+     938  ADU-7875  gear 1                 12    129.75    1,557.00   7%  -54d  ORDER HANDLE
+     940  CMA-4468  pipe 43                 7     33.96      237.72   7%   42d  PARTIAL HANDLE FRAGILE WITH FRAGILE
+     945  SVM-7852  bolt 29                10    104.06    1,040.60  19%   54d  FRAGILE
+     949  XJV-4060  widget 3               14    187.54    2,625.56   7%   19d  BACK
+     952  YQO-7969  pipe 51                 5     74.38      371.90  19%    2d  ORDER WITH BACK FAST
+     956  CVY-7777  switch 94               5     47.89      239.45  19%   25d  HANDLE URGENT PARTIAL HANDLE FRAGILE DELIVERY
+     957  WQU-8773  gear 86                 8    190.70    1,525.60  19%   60d  DELIVERY FRAGILE HANDLE HANDLE FRAGILE BACK
+     958  BXY-1761  cable 95                6     90.04      540.24  19%   51d  FAST CARE DELIVERY CARE
+     959  RAW-1795  gear 56                17     57.37      975.29  19%   32d  BACK DELIVERY PARTIAL CARE
+     960  OUG-9267  sensor 70              11    165.22    1,817.42   7%   41d  BACK FRAGILE WITH BACK FAST PARTIAL
+     962  BSR-9292  gadget 95               7    107.28      750.96   0%    6d  PARTIAL DELIVERY
+     963  LMJ-5973  switch 14              13    176.35    2,292.55   0%   57d  HANDLE CARE
+     967  DBI-3875  sensor 54               8    197.66    1,581.28   7%   48d  DELIVERY CARE
+     970  GGQ-6832  sensor 79               2     13.07       26.14  19%   14d  BACK DELIVERY CARE
+     972  KLJ-5617  nut 12                 14    161.77    2,264.78   7%   28d  FAST HANDLE
+     975  URZ-2059  widget 47               9    177.26    1,595.34  19%   20d  DELIVERY HANDLE FAST
+     979  AAX-1161  screw 22               18     23.30      419.40  19%   49d  FAST URGENT
+     981  PPD-9068  gadget 94              17     66.51    1,130.67  19%   39d  ORDER
+     982  PFN-4574  nut 6                   9     55.92      503.28  19%   34d  ORDER PARTIAL
+     983  HBA-2005  screw 17               11    195.79    2,153.69   7%   27d  FAST ORDER FRAGILE ORDER DELIVERY
+     984  EPK-4847  valve 53                0     28.12        0.00  19%   31d  URGENT DELIVERY BACK CARE WITH
+     985  BSR-9292  bolt 47                 1     23.30       23.30  19%   32d  FRAGILE ORDER FAST DELIVERY WITH FAST
+     986  SVM-7852  widget 40              13    182.13    2,367.69  19%   55d  BACK FAST CARE
+     987  LYW-9224  gear 4                  6    195.52    1,173.12   7%   50d  WITH CARE BACK ORDER
+     989  UAT-1470  gadget 5               15     70.07    1,051.05  19%   49d  FAST URGENT URGENT URGENT DELIVERY ORDER
+     993  CXI-1141  panel 50               18     82.26    1,480.68  19%   26d  FAST BACK
+     994  FNF-6001  bolt 91                 3     81.80      245.40   0%   45d  FRAGILE URGENT CARE FRAGILE PARTIAL PARTIAL
+     997  YOS-0943  valve 85               18    182.34    3,282.12   7%   60d  PARTIAL FRAGILE BACK WITH FRAGILE
+    1000  LYI-6838  nut 49                  4    163.20      652.80  19%   37d  BACK FRAGILE ORDER HANDLE WITH
+  Lines: 514, quantity: 5384, net: 523,708.34
+
+Category B
+       3  JLI-1585  cable 38                9     94.72      852.48  19%   34d  BACK DELIVERY CARE FRAGILE
+       4  GWY-3156  screw 58               17     61.21    1,040.57  19%   43d  URGENT PARTIAL FRAGILE FAST PARTIAL
+       7  HQF-6200  gadget 30              11     36.12      397.32   7%   43d  CARE FAST WITH
+       8  LIC-5708  gadget 2                3    157.81      473.43   7%   22d  PARTIAL DELIVERY FRAGILE
+      10  YUN-5273  screw 66                3    132.33      396.99   0%   36d  PARTIAL URGENT FRAGILE
+      22  JEZ-0096  switch 90              18    102.03    1,836.54  19%   23d  ORDER ORDER FRAGILE URGENT
+      24  AAX-1161  gadget 5                1    178.37      178.37   7%   27d  CARE
+      29  OGM-8525  widget 15              16     24.79      396.64  19%   27d  URGENT URGENT URGENT WITH
+      32  SUW-5062  bolt 74                13    154.56    2,009.28   0%    7d  FAST URGENT
+      33  HUV-9033  widget 57              11    131.24    1,443.64  19%   42d  DELIVERY DELIVERY WITH
+      35  MIU-2546  widget 61              17     40.32      685.44  19%   25d  ORDER DELIVERY PARTIAL
+      38  ADL-5730  gear 28                18     49.12      884.16  19%   19d  FRAGILE ORDER BACK
+      41  LNK-2760  switch 41               0    190.84        0.00   7%    3d  FAST
+      44  ZVC-1652  panel 20               19    150.94    2,867.86   7%   51d  WITH CARE FRAGILE FAST
+      49  CEF-2948  switch 1               20    156.11    3,122.20   0%   56d  HANDLE DELIVERY
+      50  AAX-6738  pipe 49                10     79.20      792.00  19%   51d  CARE FAST URGENT
+      54  TZZ-0296  panel 59                7    179.15    1,254.05   7%   25d  URGENT BACK DELIVERY ORDER BACK FRAGILE
+      57  OTN-4309  valve 44               12    185.92    2,231.04  19%    1d  DELIVERY BACK ORDER PARTIAL
+      58  WHM-7486  valve 95                2     14.84       29.68  19%   13d  DELIVERY WITH HANDLE
+      60  JAT-2376  sensor 91              14     29.96      419.44   7%   36d  FRAGILE WITH URGENT URGENT WITH
+      62  JLI-1585  valve 44               15     70.41    1,056.15  19%   37d  ORDER URGENT CARE
+      63  JQN-4429  pipe 3                 13    133.25    1,732.25   0%   58d  HANDLE
+      65  DIY-1383  panel 91                4      8.86       35.44  19%   41d  DELIVERY FRAGILE FAST WITH BACK FRAGILE
+      70  KKK-9510  nut 22                 14     61.06      854.84  19%   42d  PARTIAL PARTIAL FRAGILE DELIVERY
+      71  NTO-5139  cable 26                5     19.36       96.80  19%   16d  ORDER
+      75  TMG-7781  sensor 33               2     92.61      185.22  19%   57d  WITH
+      76  AYX-3317  nut 83                  9     57.35      516.15  19%   42d  FRAGILE FAST FAST CARE
+      77  CPJ-3762  widget 95               1     75.99       75.99   0%   12d  BACK PARTIAL ORDER ORDER
+      86  FRQ-4952  panel 2                11     73.68      810.48   7%   11d  CARE BACK
+      90  VHE-6256  gadget 86              18     91.40    1,645.20  19%   33d  CARE
+      92  ERJ-6160  gear 79                 4     19.20       76.80   0%   55d  URGENT WITH DELIVERY BACK WITH
+      93  ITO-4799  cable 17               12    176.62    2,119.44  19%   22d  FRAGILE WITH FAST BACK PARTIAL FAST
+      99  BZM-4505  valve 63               10    182.17    1,821.70  19%   58d  WITH DELIVERY WITH
+     111  NLY-3102  valve 7                11    180.85    1,989.35   7%   21d  URGENT PARTIAL DELIVERY CARE WITH PARTIAL
+     115  LUR-4824  gadget 78               7     14.67      102.69  19%   34d  ORDER WITH WITH HANDLE HANDLE
+     116  HKH-4182  switch 73               7    186.82    1,307.74  19%   53d  HANDLE HANDLE
+     118  ABC-7583  nut 83                 14     37.95      531.30  19%    3d  HANDLE
+     119  CWW-0432  bolt 20                 5    135.17      675.85  19%   50d  URGENT
+     121  OBH-1293  widget 62               2    143.30      286.60   0%   52d  BACK FRAGILE WITH FAST HANDLE
+     123  CES-0861  nut 79                  0    130.19        0.00   7%   44d  CARE ORDER CARE PARTIAL FRAGILE FAST
+     128  EFI-1335  cable 94               19    162.67    3,090.73  19%   46d  URGENT ORDER
+     130  YTR-8897  screw 40               15     73.21    1,098.15  19%   48d  URGENT CARE ORDER PARTIAL FAST WITH
+     131  XJV-4060  panel 39                4     84.80      339.20  19%   16d  WITH URGENT BACK FAST
+     132  MWE-2521  valve 14               11    119.42    1,313.62   7%   44d  BACK HANDLE ORDER DELIVERY CARE
+     133  UPA-2024  cable 3                 2    174.47      348.94  19%   36d  CARE DELIVERY HANDLE HANDLE DELIVERY HANDLE
+     135  CWW-0432  widget 18               4    136.12      544.48  19%    6d  DELIVERY DELIVERY
+     136  VXM-6190  nut 9                   7     83.93      587.51   0%   10d  DELIVERY CARE FAST FAST FRAGILE FRAGILE
+     147  OKM-0871  pipe 58                10    191.35    1,913.50   7%   37d  WITH BACK WITH FAST
+     148  YQV-2214  bolt 20                12    122.17    1,466.04   7%   14d  DELIVERY BACK URGENT PARTIAL
+     149  OGU-0325  gadget 56              20     15.12      302.40   0%   51d  PARTIAL URGENT
+     157  GBG-5893  sensor 97               6     33.34      200.04   7%   39d  PARTIAL
+     160  MCF-4606  switch 69               2     53.33      106.66   7%   18d  FAST URGENT DELIVERY CARE
+     165  LYW-9224  gear 26                13     50.83      660.79   7%   48d  PARTIAL FAST PARTIAL
+     170  MIU-2546  screw 39                3     25.48       76.44  19%   52d  BACK FAST FRAGILE
+     173  IJT-7494  panel 38               20     17.63      352.60   7%   12d  FRAGILE DELIVERY ORDER PARTIAL URGENT FAST
+     175  PGX-3770  gear 91                 1     78.85       78.85  19%    6d  BACK WITH FAST HANDLE URGENT FAST
+     178  MAO-3531  panel 2                 2    134.29      268.58  19%   27d  FAST
+     182  ADU-7875  gadget 47               9     95.00      855.00  19%   49d  PARTIAL
+     191  GKX-5293  pipe 40                20     49.85      997.00   7%   34d  FAST WITH FRAGILE
+     196  JGR-2529  bolt 17                 8     25.62      204.96  19%   29d  URGENT
+     200  YNP-5752  gadget 42              16    130.44    2,087.04   0%   10d  ORDER BACK FAST
+     201  YHL-2535  valve 2                17     71.95    1,223.15  19%  -41d  CARE DELIVERY ORDER PARTIAL URGENT
+     203  YSC-7196  switch 85              11     41.24      453.64  19%   56d  FRAGILE PARTIAL PARTIAL
+     205  RXX-6993  nut 31                  0    146.18        0.00  19%   24d  FAST FAST
+     208  FJZ-4124  nut 39                 14     31.38      439.32  19%   25d  PARTIAL CARE FRAGILE WITH
+     209  DJM-8283  gear 70                 5    137.30      686.50  19%   14d  WITH HANDLE DELIVERY WITH CARE DELIVERY
+     212  mlv-7423  cable 69               10    134.74    1,347.40   7%   39d  FRAGILE PARTIAL FRAGILE URGENT URGENT
+     213  RDN-6308  pipe 62                15    168.91    2,533.65  19%   23d  ORDER HANDLE PARTIAL
+     216  SMM-3750  sensor 46              17    183.98    3,127.66   7%    2d  CARE FAST DELIVERY FRAGILE FAST FRAGILE
+     217  NPG-6975  pipe 9                  3     31.91       95.73  19%   23d  CARE
+     221  CRH-5500  widget 27              12    164.22    1,970.64  19%   55d  DELIVERY WITH BACK DELIVERY HANDLE CARE
+     229  HSS-1192  valve 88                8    139.98    1,119.84  19%   41d  HANDLE
+     231  UXQ-5534  pipe 36                14     67.39      943.46   7%   45d  ORDER URGENT WITH ORDER
+     233  HWI-7272  sensor 27               6    166.11      996.66   7%    6d  URGENT
+     236  NQD-7413  widget 42              17     51.77      880.09  19%   35d  HANDLE ORDER ORDER PARTIAL
+     238  CRH-5500  bolt 76                 3    174.85      524.55  19%    1d  WITH URGENT FAST ORDER
+     242  IJT-7494  gadget 27              10     91.60      916.00  19%   18d  PARTIAL HANDLE PARTIAL FAST FAST
+     252  SGE-3724  gear 56                16     25.29      404.64   7%    6d  FRAGILE HANDLE
+     257  EEQ-8468  nut 16                 20     25.04      500.80  19%    7d  DELIVERY WITH PARTIAL FRAGILE FRAGILE URGENT
+     258  BRI-5891  pipe 10                20    154.11    3,082.20  19%   22d  FAST
+     259  EWN-0037  switch 40              16    177.97    2,847.52  19%   12d  DELIVERY ORDER
+     263  MIK-1972  widget 73               5    101.12      505.60  19%   14d  URGENT WITH
+     264  BVQ-7860  switch 76              17     87.20    1,482.40  19%    6d  BACK BACK DELIVERY
+     265  adl-5730  valve 45               17    135.54    2,304.18   7%   45d  HANDLE FRAGILE FAST WITH BACK URGENT
+     267  PJD-9606  nut 72                  7     95.46      668.22  19%   24d  FRAGILE CARE WITH FAST
+     269  MIL-4870  pipe 72                 4    136.05      544.20   7%   44d  FAST PARTIAL
+     282  LVK-8421  sensor 12              18    188.74    3,397.32  19%    7d  DELIVERY PARTIAL ORDER FAST ORDER FAST
+     284  YTR-8897  sensor 80              13     83.39    1,084.07  19%   24d  BACK WITH CARE WITH FRAGILE WITH
+     285  AQF-6242  widget 66               1     98.69       98.69  19%   38d  FAST ORDER URGENT CARE DELIVERY
+     286  VFR-3253  gear 56                16     89.62    1,433.92   7%   52d  BACK PARTIAL DELIVERY PARTIAL
+     291  WHH-1820  pipe 75                10    100.27    1,002.70   0%   41d  FRAGILE HANDLE
+     296  ISO-1492  nut 6                   2     34.16       68.32  19%   36d  WITH
+     298  YYK-5445  valve 54                6     46.53      279.18  19%   45d  CARE CARE FAST URGENT CARE PARTIAL
+     300  SMJ-1550  widget 96               9     18.43      165.87  19%   56d  PARTIAL
+     308  BZM-4505  switch 31              18    183.91    3,310.38  19%   54d  HANDLE CARE
+     312  WYT-2249  valve 30               11     58.85      647.35   7%   54d  URGENT PARTIAL
+     314  YRG-7374  screw 32               12     84.42    1,013.04   0%    4d  FAST BACK HANDLE HANDLE DELIVERY HANDLE
+     329  RSC-7089  cable 16               12     45.44      545.28   7%   27d  PARTIAL CARE WITH
+     331  LWC-0612  bolt 21                11     35.96      395.56  19%   55d  ORDER FRAGILE
+     332  UHB-3069  sensor 20              12    149.21    1,790.52   7%    2d  CARE URGENT FRAGILE URGENT
+     334  YJV-9247  screw 73               17    134.35    2,283.95  19%   50d  ORDER WITH DELIVERY HANDLE
+     342  AGN-0855  switch 92              17     67.75    1,151.75   7%   12d  FRAGILE
+     346  OOU-5691  sensor 25               6    108.91      653.46   0%    9d  WITH ORDER FAST HANDLE
+     347  HHU-1570  switch 33              11     57.13      628.43  19%   35d  CARE HANDLE
+     349  SRC-0707  sensor 14              18    163.32    2,939.76  19%    2d  URGENT FAST
+     350  HBO-4601  gear 47                10    150.18    1,501.80   0%   57d  PARTIAL
+     351  AFB-1132  valve 52                7     16.52      115.64  19%   23d  WITH
+     352  QDB-5245  nut 7                  14     37.73      528.22   0%    6d  FRAGILE BACK BACK
+     360  QNT-7385  bolt 57                 5     72.60      363.00   7%   12d  ORDER URGENT BACK CARE HANDLE ORDER
+     361  VMK-0832  cable 70                1     29.00       29.00  19%   27d  WITH PARTIAL DELIVERY
+     363  MDV-6831  pipe 85                12     99.88    1,198.56  19%    1d  FRAGILE
+     365  RYM-3038  switch 2               14     90.59    1,268.26  19%   17d  BACK FRAGILE DELIVERY
+     376  RYM-3038  bolt 84                 5    116.72      583.60  19%   52d  ORDER HANDLE URGENT DELIVERY FRAGILE
+     378  MCF-4606  cable 58               12    147.62    1,771.44  19%   31d  CARE ORDER CARE CARE HANDLE PARTIAL
+     381  XVX-0663  sensor 19               2      3.86        7.72  19%    3d  CARE URGENT
+     382  FZZ-0857  bolt 75                15    100.25    1,503.75  19%   26d  DELIVERY ORDER FRAGILE WITH WITH PARTIAL
+     383  OGO-3653  widget 29               6    145.11      870.66   7%   11d  FAST ORDER URGENT FRAGILE URGENT
+     385  DLP-3250  sensor 49               7      8.19       57.33  19%    6d  URGENT FRAGILE ORDER
+     387  HQW-0283  widget 50               5     91.33      456.65  19%   27d  BACK BACK
+     398  DFY-1273  screw 88                7    112.81      789.67  19%   14d  PARTIAL ORDER
+     399  OGU-0325  screw 67                5     68.27      341.35  19%   42d  DELIVERY PARTIAL
+     402  HDR-8058  cable 91               20     85.35    1,707.00   7%  -20d  URGENT
+     404  SAJ-8913  nut 54                 13     37.74      490.62  19%   50d  URGENT PARTIAL BACK FRAGILE BACK
+     407  FLA-8562  nut 83                 10    116.39    1,163.90  19%   21d  ORDER HANDLE BACK DELIVERY PARTIAL
+     414  JPC-0636  switch 84               2     17.72       35.44  19%    9d  CARE BACK FAST HANDLE
+     417  OUG-9267  gadget 17               7     88.94      622.58  19%    2d  HANDLE BACK
+     420  JQS-0642  sensor 81               7     16.26      113.82  19%   38d  DELIVERY WITH PARTIAL PARTIAL
+     422  FZU-2221  screw 7                18      4.45       80.10   7%   42d  WITH CARE
+     423  ADL-5730  panel 20                5    192.96      964.80  19%   26d  WITH DELIVERY
+     425  WQU-8773  nut 91                 18    139.29    2,507.22  19%   25d  FAST WITH WITH ORDER CARE ORDER
+     426  PKP-7534  switch 50               5     31.73      158.65  19%   30d  WITH ORDER BACK PARTIAL
+     430  ROU-9966  widget 50              11     38.96      428.56   7%    5d  BACK
+     436  AGX-0817  screw 45               14    162.80    2,279.20  19%   15d  BACK FAST DELIVERY ORDER
+     438  RQE-7477  sensor 72              10      2.98       29.80  19%   19d  BACK PARTIAL DELIVERY BACK FAST
+     439  YSC-7196  pipe 87                 7     62.71      438.97   7%   50d  FAST FAST CARE URGENT PARTIAL
+     440  SMM-3750  cable 76                4    153.92      615.68  19%   51d  WITH BACK DELIVERY HANDLE BACK
+     443  LWC-0612  panel 45               15    130.29    1,954.35  19%   10d  URGENT
+     445  DIM-8942  panel 71                6     13.78       82.68   7%   20d  CARE
+     447  LWC-0612  switch 88               5    107.93      539.65   0%    8d  FRAGILE BACK BACK BACK
+     454  YZJ-3978  bolt 22                16     63.84    1,021.44  19%   60d  CARE ORDER BACK URGENT
+     455  AVB-6852  gear 76                14    197.74    2,768.36   0%    6d  ORDER PARTIAL ORDER CARE HANDLE FRAGILE
+     462  ZSU-7438  switch 29              20     19.81      396.20  19%   32d  HANDLE HANDLE BACK FAST DELIVERY ORDER
+     466  OKM-0871  switch 81              13    188.99    2,456.87  19%   53d  HANDLE
+     469  EEQ-8468  cable 69               16     75.18    1,202.88  19%  -53d  BACK
+     484  BFQ-9524  switch 89              16    145.17    2,322.72  19%   37d  WITH
+     485  EUR-0436  nut 68                  4     90.37      361.48   0%    7d  FRAGILE PARTIAL FRAGILE HANDLE
+     486  WUQ-6462  nut 52                 13     52.59      683.67  19%   14d  WITH URGENT HANDLE
+     487  UCB-9193  sensor 55               7     44.21      309.47   7%   53d  WITH
+     490  XJV-4060  gadget 90              20    123.50    2,470.00  19%   28d  BACK DELIVERY PARTIAL WITH URGENT
+     502  VSF-0109  panel 83                7    148.40    1,038.80   7%   23d  URGENT CARE
+     507  UQL-7997  gear 80                19    143.66    2,729.54  19%   41d  ORDER BACK
+     509  RYJ-1609  cable 17               15    134.59    2,018.85   7%   33d  WITH BACK
+     512  MIU-2546  gadget 5                7     75.54      528.78  19%    8d  HANDLE FRAGILE ORDER
+     515  PJD-9606  widget 97              17    101.25    1,721.25   7%   15d  BACK DELIVERY FRAGILE
+     516  FZU-2221  gadget 71               1     29.73       29.73  19%   24d  BACK
+     518  HKN-9043  sensor 22              14     78.61    1,100.54  19%   41d  DELIVERY PARTIAL DELIVERY
+     519  VPH-9643  gadget 95              11     75.77      833.47  19%   30d  WITH FAST
+     523  UDX-8037  sensor 81              16     87.02    1,392.32   0%   26d  HANDLE
+     526  PGX-3770  valve 15               12    167.05    2,004.60  19%   15d  DELIVERY FAST DELIVERY
+     527  TLY-9554  panel 98                8    107.42      859.36   7%   43d  ORDER FRAGILE ORDER
+     536  VMH-3964  cable 20               10     86.28      862.80   7%  -31d  PARTIAL FAST URGENT WITH FAST
+     539  IQJ-7503  cable 33                9     67.03      603.27   7%    2d  BACK URGENT FAST
+     542  FNE-5002  screw 86               13     58.20      756.60  19%    5d  FRAGILE PARTIAL
+     545  ZSU-7438  widget 12              17    118.38    2,012.46   7%   39d  BACK FAST FAST
+     557  UPB-5589  bolt 79                 9    127.85    1,150.65   7%   60d  WITH
+     559  NPF-9658  pipe 83                 5     15.54       77.70  19%    2d  FRAGILE FRAGILE URGENT URGENT URGENT
+     560  RSC-7089  widget 29              19    177.24    3,367.56   7%   46d  WITH DELIVERY CARE HANDLE URGENT FRAGILE
+     561  ZHF-2276  panel 29                9    158.47    1,426.23   7%   26d  BACK
+     563  AWX-7098  bolt 8                 19    111.34    2,115.46   7%   42d  HANDLE HANDLE URGENT URGENT BACK HANDLE
+     564  EWN-0037  bolt 3                  9     78.68      708.12   7%   55d  FAST FRAGILE FAST
+     569  NEQ-2197  gadget 64               1     85.55       85.55  19%   45d  ORDER FAST FAST
+     570  POY-2978  pipe 55                 6    164.56      987.36   7%   41d  CARE BACK FRAGILE DELIVERY DELIVERY
+     571  VMH-3964  gear 48                16    165.14    2,642.24   0%   31d  BACK
+     573  VED-2054  gadget 52              16    168.97    2,703.52   7%   40d  WITH WITH ORDER CARE
+     577  TST-6773  panel 14                4     87.95      351.80  19%   53d  WITH BACK FRAGILE CARE URGENT PARTIAL
+     579  EYK-4197  switch 83               2     24.24       48.48  19%   60d  DELIVERY WITH WITH ORDER PARTIAL
+     580  FZU-2221  pipe 7                 16    177.78    2,844.48   7%    8d  PARTIAL URGENT FRAGILE FAST HANDLE FRAGILE
+     582  HBM-1105  bolt 93                16     33.50      536.00  19%   10d  ORDER BACK WITH
+     583  ogo-3653  panel 92                7    126.10      882.70   0%   42d  ORDER
+     586  WVJ-7686  pipe 39                 3    103.79      311.37  19%   18d  HANDLE CARE ORDER WITH CARE WITH
+     587  LIB-8229  screw 40                8     32.47      259.76  19%   33d  DELIVERY FRAGILE URGENT FAST BACK FRAGILE
+     591  IPP-1442  switch 6                5     26.90      134.50  19%   30d  URGENT CARE BACK
+     592  KZB-2694  sensor 1               17    193.60    3,291.20  19%   26d  ORDER
+     595  MRH-6153  sensor 77               3      6.80       20.40  19%   58d  URGENT PARTIAL URGENT WITH
+     600  DIM-8942  screw 44                9    181.35    1,632.15  19%    5d  HANDLE
+     607  HLX-7284  gadget 30              12     23.28      279.36   0%   55d  FRAGILE URGENT FAST
+     623  YNP-5752  switch 33               3     37.20      111.60  19%   57d  WITH ORDER PARTIAL FAST BACK BACK
+     625  ADU-7875  switch 64              14    115.12    1,611.68  19%   25d  BACK URGENT
+     626  YMC-1261  screw 48                3     43.66      130.98  19%   36d  PARTIAL URGENT ORDER
+     628  HFO-0933  nut 33                  3     71.98      215.94   7%   19d  WITH URGENT FRAGILE FRAGILE PARTIAL
+     630  NRL-7498  panel 4                 3      1.37        4.11  19%   27d  DELIVERY BACK BACK
+     635  IQJ-7503  switch 2                8    186.78    1,494.24   7%   36d  HANDLE FAST URGENT DELIVERY
+     638  WLX-7126  screw 92               15    167.98    2,519.70   7%   34d  FRAGILE BACK DELIVERY
+     639  DYP-8872  cable 4                15     78.54    1,178.10  19%    4d  FAST ORDER BACK
+     641  DKU-1689  cable 23               16     75.88    1,214.08  19%   35d  FRAGILE DELIVERY FAST BACK DELIVERY ORDER
+     646  UZB-8042  cable 60               18     25.64      461.52   7%   34d  HANDLE WITH ORDER URGENT
+     649  LVK-8421  nut 77                  1    105.38      105.38   7%   58d  URGENT
+     651  UXU-3502  gadget 25              11      4.13       45.43  19%   33d  CARE
+     652  JQN-4429  cable 69               20     96.19    1,923.80  19%   35d  WITH FAST
+     656  HAB-1597  cable 11                0     61.78        0.00   7%   10d  BACK BACK BACK DELIVERY BACK
+     663  BXY-1761  pipe 89                 6    104.30      625.80  19%   48d  DELIVERY PARTIAL URGENT URGENT
+     667  VFR-3253  sensor 78               7     17.10      119.70  19%   34d  BACK FAST
+     675  VFR-3253  widget 93              15     33.56      503.40  19%    4d  WITH HANDLE CARE
+     678  TMG-7781  pipe 85                 4     12.44       49.76  19%   47d  DELIVERY URGENT URGENT DELIVERY FAST
+     680  JJZ-5973  cable 32                4     88.40      353.60   0%   41d  FRAGILE HANDLE FRAGILE PARTIAL
+     683  SRI-7381  gear 72                 4    167.36      669.44  19%   44d  WITH DELIVERY BACK CARE URGENT WITH
+     684  EYO-3887  switch 34              18     43.61      784.98  19%   35d  BACK DELIVERY HANDLE PARTIAL HANDLE
+     689  lox-1740  gadget 17               2    155.07      310.14   7%   43d  URGENT DELIVERY BACK
+     692  BVQ-7860  sensor 53               3    114.31      342.93  19%   27d  HANDLE FRAGILE FRAGILE
+     693  DIM-8942  valve 23                8     45.22      361.76  19%   26d  FRAGILE ORDER FAST PARTIAL
+     696  OTN-4309  screw 95                5     75.75      378.75  19%   40d  FRAGILE HANDLE WITH DELIVERY WITH
+     698  OAB-3408  pipe 49                 3     53.17      159.51   7%   20d  FRAGILE BACK HANDLE CARE CARE
+     699  JZZ-8666  switch 25              15    161.48    2,422.20   7%   43d  ORDER FRAGILE FRAGILE ORDER DELIVERY
+     702  QWL-4593  switch 30              11    122.46    1,347.06   7%   45d  HANDLE FAST ORDER ORDER
+     703  SGE-3724  valve 43                8     22.80      182.40  19%   39d  URGENT PARTIAL
+     707  OOI-8047  sensor 12               8     87.93      703.44   7%   18d  FAST DELIVERY FAST WITH
+     717  FRQ-4952  panel 61               16    115.99    1,855.84   7%   53d  WITH WITH DELIVERY WITH
+     721  BKY-6524  widget 46               3     24.25       72.75  19%   37d  URGENT WITH BACK URGENT URGENT HANDLE
+     724  KMO-2828  cable 79                6     36.76      220.56   0%   47d  HANDLE FAST URGENT FRAGILE ORDER
+     727  YQV-2214  gear 75                 9     80.87      727.83   7%   50d  BACK
+     736  ZRH-9497  bolt 69                19     83.71    1,590.49  19%    2d  WITH
+     737  TPF-4928  pipe 46                16    103.00    1,648.00   7%  -20d  FRAGILE URGENT PARTIAL CARE FAST
+     738  DLO-8061  panel 32                0    123.94        0.00  19%    2d  URGENT URGENT URGENT CARE FRAGILE DELIVERY
+     743  AWX-7098  screw 48               18     92.62    1,667.16  19%   21d  CARE BACK ORDER FRAGILE BACK DELIVERY
+     748  ZSU-7438  gadget 98               8     43.57      348.56  19%   56d  BACK URGENT
+     759  OKM-0871  gadget 13               4    129.37      517.48  19%   41d  URGENT WITH URGENT
+     765  HDR-8058  gadget 27               9     21.64      194.76  19%    8d  CARE FRAGILE PARTIAL
+     766  ZAU-3666  widget 15              13     20.89      271.57  19%   34d  PARTIAL HANDLE ORDER
+     767  YBF-9687  bolt 36                13     56.78      738.14   7%   23d  URGENT FRAGILE ORDER URGENT CARE
+     770  XZF-6564  pipe 73                 7    148.97    1,042.79   7%   36d  WITH HANDLE
+     771  JOG-1581  gadget 68               6    180.33    1,081.98  19%   37d  URGENT ORDER PARTIAL DELIVERY PARTIAL
+     773  XJV-4060  panel 38                6      9.52       57.12  19%   40d  PARTIAL WITH
+     774  LTP-3092  screw 11               16    118.06    1,888.96   7%    4d  URGENT FRAGILE WITH URGENT
+     776  XOP-2237  panel 56               15     53.20      798.00  19%   54d  URGENT
+     778  URZ-2059  gear 36                20    143.06    2,861.20  19%   20d  FAST FRAGILE DELIVERY
+     788  BVQ-7860  screw 50               12     83.39    1,000.68   7%   38d  DELIVERY
+     790  NTO-5139  pipe 46                 9    184.60    1,661.40  19%    2d  FAST
+     794  ATI-4596  switch 45               1    198.58      198.58  19%   60d  PARTIAL
+     795  lza-0395  bolt 44                 7     17.97      125.79  19%   51d  HANDLE FAST FAST FAST BACK
+     796  KMO-2828  gadget 20               4    110.08      440.32  19%   53d  URGENT PARTIAL FAST ORDER WITH FAST
+     797  CEF-2948  bolt 30                 7     60.86      426.02   7%   23d  URGENT
+     798  XJV-4060  valve 8                 3    190.25      570.75  19%    6d  PARTIAL FAST CARE
+     803  JJZ-5973  switch 15               8    176.62    1,412.96   7%   12d  ORDER PARTIAL BACK WITH
+     804  HJO-7501  gear 53                 8    101.13      809.04   0%  -51d  BACK FRAGILE
+     807  QXU-5032  valve 6                12    185.39    2,224.68  19%    6d  FAST FAST CARE BACK FRAGILE PARTIAL
+     809  CPJ-3762  switch 29               6    120.31      721.86   0%   53d  WITH URGENT FRAGILE FAST PARTIAL
+     810  JQO-9983  widget 58              19     38.22      726.18   7%    1d  WITH FRAGILE
+     813  ZJZ-6409  panel 14                4    198.11      792.44  19%   59d  HANDLE WITH URGENT
+     814  LXV-8499  screw 56                6    142.48      854.88  19%   27d  CARE
+     818  IJT-7494  gadget 95               8     80.64      645.12  19%    8d  CARE WITH
+     820  BKY-6524  cable 37                0    137.06        0.00  19%   53d  BACK DELIVERY FRAGILE FRAGILE
+     824  DBI-3875  panel 80                2     82.65      165.30   7%   39d  PARTIAL DELIVERY
+     827  BFQ-9524  nut 7                   8     42.03      336.24  19%   29d  PARTIAL BACK CARE HANDLE HANDLE
+     828  PSL-5494  gear 19                 8     68.72      549.76   7%    1d  BACK WITH FAST CARE PARTIAL ORDER
+     830  XXI-7310  panel 56                5     92.83      464.15  19%   20d  CARE HANDLE CARE URGENT
+     834  YYK-5445  valve 51               11     84.40      928.40  19%    7d  DELIVERY BACK URGENT BACK HANDLE
+     841  XYI-2335  bolt 80                 7    120.25      841.75  19%   19d  DELIVERY HANDLE
+     842  GTP-5667  bolt 68                 2     63.30      126.60  19%   51d  DELIVERY URGENT
+     843  AAX-6738  sensor 26              20     99.76    1,995.20   7%    6d  PARTIAL HANDLE HANDLE HANDLE
+     845  SVG-9180  gear 5                  1    169.68      169.68   7%    1d  WITH CARE WITH HANDLE
+     850  XTY-0603  widget 70              16     44.20      707.20  19%   17d  URGENT FRAGILE CARE DELIVERY PARTIAL ORDER
+     852  LTP-3092  widget 33               2     41.76       83.52  19%   54d  PARTIAL FAST WITH ORDER URGENT
+     854  EYO-3887  bolt 98                16     62.76    1,004.16  19%   59d  BACK FRAGILE
+     856  AVY-4575  bolt 51                 8    100.04      800.32   7%    1d  DELIVERY BACK URGENT HANDLE WITH ORDER
+     857  HSS-1192  nut 71                  3     81.51      244.53   7%   58d  ORDER CARE BACK CARE
+     858  IUX-2370  switch 96              20    199.40    3,988.00   7%   19d  BACK
+     860  PAA-6061  nut 36                 10     10.70      107.00   7%   16d  WITH
+     862  XXI-7310  switch 28              10     11.82      118.20   7%   11d  WITH HANDLE PARTIAL CARE
+     871  YTR-8897  bolt 99                 1     96.57       96.57   7%   -6d  BACK CARE PARTIAL URGENT
+     872  MZF-0088  gear 48                 7    182.92    1,280.44  19%    2d  CARE DELIVERY DELIVERY URGENT DELIVERY BACK
+     874  OUG-9267  gear 68                18    148.39    2,671.02  19%   30d  FRAGILE WITH BACK URGENT URGENT BACK
+     877  SVG-9180  bolt 55                20     51.33    1,026.60   0%   53d  HANDLE WITH WITH WITH
+     879  YMC-1261  cable 31               12    165.98    1,991.76  19%   29d  CARE FRAGILE
+     881  QIW-4558  nut 31                  8     40.65      325.20  19%   48d  HANDLE URGENT CARE
+     883  AZB-2637  gadget 59               8    183.31    1,466.48  19%    1d  WITH WITH CARE
+     892  QXU-5032  cable 9                16     76.24    1,219.84  19%   51d  FAST
+     895  XXI-7310  panel 60               14     12.41      173.74  19%   52d  CARE
+     896  GKX-5293  pipe 19                11      1.02       11.22  19%   36d  FRAGILE WITH WITH URGENT FAST
+     897  ABC-7583  switch 44              14    176.99    2,477.86  19%    1d  DELIVERY FRAGILE ORDER PARTIAL PARTIAL PARTIAL
+     900  KGG-2758  screw 50                4      7.01       28.04  19%   34d  ORDER URGENT PARTIAL FAST ORDER
+     904  ZFK-7344  valve 45               18    171.61    3,088.98   7%    6d  CARE ORDER FRAGILE URGENT HANDLE
+     910  ADU-7875  panel 48                2    144.97      289.94  19%   59d  WITH BACK PARTIAL WITH
+     911  LYI-6838  screw 72               16    194.69    3,115.04  19%   41d  CARE ORDER
+     921  SUW-5062  bolt 38                12    194.31    2,331.72   0%   42d  BACK ORDER DELIVERY FRAGILE URGENT
+     922  JLI-1585  panel 64               20    197.75    3,955.00  19%   16d  BACK WITH URGENT FAST FAST PARTIAL
+     924  HQW-0283  gadget 50               4    102.53      410.12   7%   46d  CARE DELIVERY BACK
+     929  FRQ-4952  panel 75                9    150.14    1,351.26  19%   14d  ORDER ORDER DELIVERY DELIVERY PARTIAL FRAGILE
+     930  JQN-4429  bolt 5                  7     39.51      276.57   7%   12d  FAST WITH ORDER PARTIAL
+     934  MWE-2521  switch 84              13     60.63      788.19  19%   24d  ORDER
+     935  ZHG-1755  sensor 73               6     78.01      468.06   0%   36d  BACK HANDLE
+     939  UXQ-5534  sensor 86              15    151.47    2,272.05  19%   49d  WITH WITH FRAGILE DELIVERY
+     941  XOP-2237  gear 49                 5     14.52       72.60  19%    5d  WITH FRAGILE
+     942  LTP-3092  panel 51               12     27.15      325.80   7%   35d  ORDER BACK
+     946  AVY-4575  valve 88               11     52.43      576.73  19%   55d  BACK FRAGILE BACK
+     950  LYW-9224  gear 38                11     41.61      457.71  19%   24d  BACK PARTIAL HANDLE CARE HANDLE
+     951  BFQ-9524  panel 60                2    163.03      326.06   7%   34d  CARE ORDER URGENT WITH CARE FRAGILE
+     954  hjo-7501  nut 11                 20    157.11    3,142.20  19%   16d  FRAGILE
+     955  GGQ-6832  nut 48                 18    145.17    2,613.06  19%   50d  PARTIAL BACK DELIVERY ORDER
+     961  GKF-0474  gear 37                 1    193.86      193.86   0%    8d  PARTIAL PARTIAL WITH PARTIAL WITH BACK
+     964  QKB-9077  widget 44              17      6.85      116.45  19%   40d  URGENT PARTIAL FAST URGENT DELIVERY CARE
+     965  SRI-7381  widget 14               9     80.44      723.96  19%   32d  FAST PARTIAL DELIVERY
+     966  JEZ-0096  cable 63               18     55.05      990.90   7%   20d  FAST FRAGILE WITH FAST URGENT
+     968  ZHF-2276  gear 44                 5    168.11      840.55   7%   24d  HANDLE URGENT FAST ORDER ORDER HANDLE
+     969  LUR-4824  valve 26                7    124.29      870.03   7%   54d  PARTIAL CARE BACK DELIVERY FRAGILE
+     971  SGE-3724  gadget 51               7      5.21       36.47  19%   39d  BACK WITH BACK ORDER ORDER CARE
+     973  ERJ-6160  switch 76              14     83.10    1,163.40  19%   10d  FRAGILE DELIVERY
+     974  JOG-1581  bolt 89                 5    168.81      844.05   7%   24d  PARTIAL WITH
+     977  WBQ-4910  gear 77                20     15.20      304.00   0%   12d  PARTIAL FRAGILE URGENT
+     988  MIL-4870  cable 31               11     45.35      498.85  19%   60d  URGENT FRAGILE HANDLE FRAGILE
+     990  UPF-5405  cable 43               16     79.85    1,277.60  19%   54d  FRAGILE BACK ORDER PARTIAL URGENT BACK
+     995  ZVC-1652  panel 93               12     93.82    1,125.84  19%   30d  DELIVERY WITH FAST BACK WITH HANDLE
+     998  PPD-9068  pipe 94                 1    165.91      165.91   7%   53d  FAST HANDLE HANDLE FRAGILE FAST
+     999  OWL-9457  panel 96                8     56.70      453.60  19%   44d  WITH FRAGILE CARE
+  Lines: 313, quantity: 3126, net: 301,943.63
+
+Category C
+      12  CRH-5500  sensor 83               5    188.88      944.40  19%   55d  FRAGILE
+      14  IFA-6093  bolt 16                20    145.91    2,918.20  19%   40d  DELIVERY FRAGILE WITH DELIVERY
+      17  GRX-1155  sensor 67               6    114.55      687.30   7%   49d  DELIVERY DELIVERY ORDER DELIVERY DELIVERY
+      23  TLY-9554  bolt 54                13    144.05    1,872.65   7%   22d  FAST BACK ORDER FRAGILE BACK HANDLE
+      25  QPY-4504  pipe 43                 1    175.39      175.39  19%   15d  FRAGILE
+      26  RSC-7089  panel 50               16     86.45    1,383.20  19%   15d  URGENT
+      27  RPF-9165  panel 57               15    183.63    2,754.45  19%   20d  PARTIAL URGENT URGENT CARE FRAGILE DELIVERY
+      40  HZU-4930  nut 35                 11     81.25      893.75   7%   24d  ORDER HANDLE HANDLE FAST ORDER PARTIAL
+      46  XTY-0603  pipe 56                 6      2.79       16.74   7%    4d  PARTIAL ORDER
+      51  KFL-2934  gadget 95              14    175.03    2,450.42   0%   52d  BACK FRAGILE
+      55  MTZ-5764  widget 44              12     40.50      486.00  19%   44d  BACK ORDER FRAGILE WITH WITH PARTIAL
+      56  KFL-2934  cable 98                2    167.01      334.02  19%   37d  FAST PARTIAL
+      59  PFN-4574  gear 43                17    123.62    2,101.54  19%    4d  ORDER
+      73  GTP-5667  screw 23                2    105.33      210.66   7%    9d  BACK BACK
+      85  LYI-6838  nut 28                  3    171.47      514.41  19%   39d  FRAGILE ORDER
+      88  FZZ-0857  panel 10                7    109.37      765.59  19%   12d  DELIVERY ORDER BACK DELIVERY HANDLE
+      98  HKH-4182  cable 93               20    147.77    2,955.40   7%   45d  WITH URGENT
+     102  VNH-8242  gear 15                 9     92.01      828.09   7%   15d  BACK URGENT CARE FAST
+     109  OWL-9457  valve 66               10    173.31    1,733.10  19%   46d  WITH DELIVERY PARTIAL FAST
+     124  VSF-0109  valve 84               14    104.34    1,460.76  19%   49d  PARTIAL FAST
+     127  CHA-7482  pipe 57                 2    187.46      374.92  19%   27d  DELIVERY WITH ORDER PARTIAL FAST FAST
+     138  LYI-6838  gadget 24              18     76.85    1,383.30   7%   52d  FRAGILE PARTIAL CARE ORDER URGENT
+     142  IPP-1442  panel 15                8    133.34    1,066.72   7%   22d  ORDER BACK
+     146  AYX-3317  gear 22                 3     43.16      129.48   7%   18d  ORDER ORDER ORDER CARE
+     156  XXI-7310  bolt 99                15    136.45    2,046.75  19%   52d  HANDLE HANDLE FRAGILE FRAGILE
+     158  OKM-0871  bolt 71                12    171.34    2,056.08  19%   28d  DELIVERY DELIVERY
+     159  xwd-0211  widget 77               4    167.00      668.00  19%   59d  BACK BACK PARTIAL URGENT
+     166  NMJ-5498  nut 46                  7     67.05      469.35   7%   10d  WITH PARTIAL PARTIAL FRAGILE DELIVERY URGENT
+     171  ZRQ-0768  gadget 61              11    137.97    1,517.67   7%   31d  WITH ORDER CARE
+     176  BDV-2730  bolt 49                13     70.87      921.31   7%   52d  WITH
+     179  HLX-7284  pipe 55                14     98.73    1,382.22   7%   57d  FAST FAST PARTIAL WITH
+     185  GMO-1215  widget 12              14    117.54    1,645.56  19%   26d  WITH DELIVERY PARTIAL DELIVERY ORDER URGENT
+     189  NVT-8471  panel 11               18     44.45      800.10  19%   15d  BACK
+     199  GBG-5893  switch 90              19    120.34    2,286.46  19%   12d  FRAGILE CARE FRAGILE FRAGILE
+     204  ORF-8251  cable 69                5    179.68      898.40  19%   33d  FRAGILE DELIVERY ORDER ORDER ORDER
+     211  PFF-1019  gadget 6               16      5.95       95.20  19%   46d  FAST BACK PARTIAL
+     219  CRH-5500  sensor 47               6    110.03      660.18   7%   36d  URGENT DELIVERY FAST CARE DELIVERY FRAGILE
+     234  NLY-3102  pipe 28                18    104.40    1,879.20  19%   58d  DELIVERY DELIVERY DELIVERY
+     235  NDN-6522  switch 88               1     40.36       40.36   7%   58d  BACK ORDER FRAGILE ORDER BACK
+     240  EWN-0037  cable 75                2     44.15       88.30  19%   59d  WITH URGENT
+     243  LFX-9922  widget 84              16     29.41      470.56   7%   39d  CARE DELIVERY CARE CARE FAST
+     244  XWD-0211  bolt 58                13    111.33    1,447.29   7%   36d  FAST WITH DELIVERY
+     249  IUX-2370  widget 62               5    155.97      779.85  19%   17d  HANDLE HANDLE
+     256  POG-5229  sensor 86               9    173.43    1,560.87   7%   47d  PARTIAL DELIVERY ORDER
+     266  FNF-6001  bolt 46                10     52.63      526.30  19%   50d  BACK HANDLE
+     268  NKZ-5061  valve 82                2     52.51      105.02   7%  -50d  FAST
+     283  VQA-4772  cable 3                 4     98.08      392.32   7%   33d  WITH URGENT DELIVERY URGENT FRAGILE
+     292  TST-6773  panel 58                7     37.81      264.67  19%   12d  URGENT
+     302  BSR-9292  sensor 91              19     10.47      198.93  19%    4d  PARTIAL CARE BACK CARE URGENT FAST
+     307  GMG-4502  bolt 85                 2     57.69      115.38  19%   44d  DELIVERY DELIVERY BACK FRAGILE ORDER CARE
+     310  POY-2978  bolt 82                14     42.07      588.98  19%   46d  ORDER FRAGILE
+     317  AQF-6242  gear 77                 5    147.03      735.15  19%    6d  HANDLE WITH URGENT CARE ORDER
+     319  JQS-0642  panel 9                20    188.14    3,762.80   7%   15d  FRAGILE CARE FAST WITH ORDER PARTIAL
+     324  AAX-6738  pipe 9                 17    197.59    3,359.03   7%   55d  ORDER
+     326  SRC-0707  cable 27                3     83.86      251.58  19%   11d  FRAGILE PARTIAL
+     328  FJZ-4124  switch 48               0    116.47        0.00  19%   24d  WITH PARTIAL URGENT DELIVERY URGENT ORDER
+     333  QXU-5032  switch 36               6     69.22      415.32   7%   46d  PARTIAL
+     345  BXB-4925  screw 45                8    106.97      855.76   0%   48d  DELIVERY
+     353  YHL-2535  screw 24                1    132.21      132.21  19%   34d  FAST FRAGILE DELIVERY
+     354  TMG-7781  nut 57                 14    105.08    1,471.12  19%   14d  FRAGILE FAST ORDER DELIVERY FRAGILE
+     362  AAX-6738  gadget 93              18    186.78    3,362.04  19%   23d  CARE CARE URGENT DELIVERY ORDER DELIVERY
+     366  BRP-9735  panel 67               18      5.93      106.74  19%   13d  HANDLE BACK URGENT ORDER
+     373  DLP-3250  gadget 82              19    159.45    3,029.55  19%   17d  WITH ORDER
+     380  GMO-1215  pipe 31                 1     83.20       83.20  19%   55d  BACK URGENT FAST
+     391  RDN-6308  switch 40              15      2.30       34.50   7%    7d  BACK CARE ORDER DELIVERY HANDLE PARTIAL
+     392  XVX-0663  nut 17                  9     57.84      520.56  19%   22d  URGENT PARTIAL
+     394  MVC-4292  valve 73               16     22.87      365.92  19%   59d  ORDER URGENT
+     397  EPK-4847  bolt 16                 8     47.74      381.92   7%    4d  CARE FRAGILE PARTIAL FAST BACK PARTIAL
+     406  UZB-8042  widget 57              15     16.75      251.25  19%   59d  WITH ORDER FRAGILE HANDLE
+     431  FRV-2227  widget 10               9     39.44      354.96   7%   46d  URGENT ORDER
+     441  SCH-5304  bolt 87                 2     78.17      156.34  19%   52d  PARTIAL WITH CARE BACK CARE ORDER
+     442  HBA-2005  widget 34              11    129.68    1,426.48  19%    3d  HANDLE FAST URGENT ORDER URGENT PARTIAL
+     448  NAS-9911  switch 70               8    159.48    1,275.84  19%    5d  WITH
+     459  WHM-7486  cable 33               14     14.24      199.36  19%   48d  HANDLE PARTIAL WITH FRAGILE
+     474  LWC-0612  widget 36              18     96.82    1,742.76   7%   60d  BACK PARTIAL FAST WITH WITH FAST
+     476  QFM-9574  valve 57               17     52.09      885.53  19%    1d  ORDER ORDER FRAGILE
+     477  mks-9766  valve 40               19     59.76    1,135.44  19%   51d  BACK FAST ORDER
+     481  GJH-9681  sensor 58               2    156.78      313.56   7%   55d  FAST
+     483  WWK-6032  switch 87               9      6.77       60.93   0%   45d  PARTIAL WITH FAST
+     488  FVN-0114  switch 28               5     19.82       99.10   7%   49d  HANDLE ORDER HANDLE HANDLE HANDLE
+     491  EPK-4847  panel 72                7    170.13    1,190.91   0%   20d  CARE PARTIAL BACK URGENT
+     497  HBM-1105  nut 59                  9    197.45    1,777.05   7%    4d  URGENT
+     500  SNG-2741  nut 97                  8     47.19      377.52  19%   54d  CARE DELIVERY ORDER FAST FRAGILE
+     503  VJC-1309  valve 23               14     81.07    1,134.98  19%   58d  WITH
+     504  TLY-9554  screw 94               14     74.03    1,036.42  19%   36d  DELIVERY ORDER ORDER
+     520  BDV-2730  cable 66                5    104.64      523.20  19%   59d  WITH CARE WITH CARE ORDER
+     528  NYM-9087  nut 69                 17    178.82    3,039.94  19%   39d  HANDLE URGENT CARE HANDLE CARE
+     529  NPG-6975  bolt 57                18    168.21    3,027.78  19%   31d  PARTIAL FAST FAST CARE
+     532  LIC-5708  sensor 41               6     81.12      486.72   0%    6d  PARTIAL FAST DELIVERY ORDER WITH
+     535  QIW-4558  bolt 81                15    139.02    2,085.30   0%   39d  HANDLE PARTIAL WITH ORDER
+     549  CXI-1141  panel 31               15    176.33    2,644.95   7%   35d  DELIVERY ORDER HANDLE WITH FAST
+     550  LIC-5708  cable 8                 9    108.55      976.95   0%    7d  BACK FRAGILE HANDLE FAST
+     551  XKP-5656  gadget 42              13    151.42    1,968.46  19%   26d  DELIVERY FAST HANDLE HANDLE DELIVERY
+     572  TLY-9554  cable 68                7     23.54      164.78  19%   54d  FAST HANDLE BACK PARTIAL CARE
+     581  NAS-9911  gadget 94               3    164.40      493.20   7%   11d  PARTIAL PARTIAL WITH
+     584  TZZ-0296  gadget 73              17     66.93    1,137.81   7%   45d  ORDER
+     588  CEF-2948  gadget 53               2    110.55      221.10  19%   42d  CARE PARTIAL HANDLE BACK
+     594  OED-2252  gadget 60              12     89.51    1,074.12  19%   43d  URGENT PARTIAL
+     597  WCR-4597  screw 12                6     87.55      525.30   0%   19d  CARE HANDLE URGENT FRAGILE CARE
+     602  TPF-4928  screw 17               17    109.85    1,867.45  19%   18d  CARE PARTIAL BACK PARTIAL
+     605  SAJ-8913  switch 93               6     65.74      394.44   7%   14d  PARTIAL DELIVERY HANDLE URGENT FRAGILE CARE
+     618  PAA-6061  cable 67               19     79.15    1,503.85   7%   59d  ORDER FRAGILE WITH FAST
+     620  NTE-4995  pipe 98                 1    149.76      149.76   7%   42d  DELIVERY DELIVERY DELIVERY DELIVERY PARTIAL FAST
+     624  KLJ-5617  panel 50               10    113.18    1,131.80   0%   50d  WITH FAST HANDLE
+     629  MIK-1972  screw 31               13     48.91      635.83   7%   35d  FRAGILE WITH PARTIAL FRAGILE
+     636  qah-0107  nut 76                  1     11.66       11.66   7%   13d  FAST PARTIAL FRAGILE CARE HANDLE
+     637  HOV-2353  screw 54                2     16.65       33.30   7%   23d  BACK FAST CARE BACK PARTIAL
+     660  LOX-3972  cable 33               20     85.10    1,702.00  19%   19d  BACK
+     665  VHX-9056  pipe 79                16     78.97    1,263.52  19%    2d  URGENT BACK
+     666  GJH-9681  screw 84                5     50.75      253.75  19%   58d  URGENT FRAGILE
+     669  EYK-4197  sensor 28              16    153.22    2,451.52  19%   22d  URGENT FRAGILE BACK DELIVERY
+     672  WVJ-7686  gadget 75              12     75.52      906.24  19%   52d  FRAGILE FAST
+     677  YRQ-8076  valve 72                1    180.91      180.91   7%   52d  WITH CARE ORDER FAST
+     685  FJJ-7913  gear 93                16    181.87    2,909.92  19%    5d  WITH
+     686  YBF-9687  cable 70               13    188.53    2,450.89   0%   12d  FRAGILE HANDLE
+     688  TPX-8760  widget 77              10     36.83      368.30   7%   38d  HANDLE FAST URGENT WITH
+     690  URZ-2059  cable 11               13    195.43    2,540.59  19%   41d  BACK ORDER FRAGILE
+     701  OKM-0871  widget 8               19    159.92    3,038.48  19%   50d  FRAGILE FAST URGENT URGENT PARTIAL PARTIAL
+     704  VJC-1309  pipe 82                14    164.40    2,301.60   7%   30d  FAST FAST HANDLE URGENT BACK ORDER
+     705  KZB-2694  screw 69               12    170.88    2,050.56  19%    7d  HANDLE FAST FRAGILE WITH URGENT
+     706  AYX-3317  gadget 44              20     77.56    1,551.20   7%   54d  ORDER URGENT FAST
+     711  VTG-0984  switch 55               5    142.85      714.25  19%    4d  HANDLE DELIVERY URGENT
+     713  EHO-9701  screw 34               15     82.68    1,240.20   7%    3d  URGENT PARTIAL CARE ORDER
+     715  ELM-2369  widget 63               1     40.23       40.23  19%   17d  CARE HANDLE URGENT URGENT BACK WITH
+     728  UXU-3502  sensor 93               2     41.48       82.96   7%   27d  DELIVERY
+     729  JEZ-0096  cable 2                13     41.50      539.50  19%    8d  ORDER WITH ORDER ORDER HANDLE FRAGILE
+     730  LWF-3191  widget 48              19     56.78    1,078.82   0%   41d  ORDER BACK BACK CARE
+     731  VHE-6256  cable 75                2      7.88       15.76  19%   29d  FRAGILE URGENT URGENT FAST DELIVERY CARE
+     732  YTR-8897  sensor 17              13    120.24    1,563.12   7%   15d  FRAGILE BACK
+     735  OGO-3653  cable 16                2    185.36      370.72  19%    3d  CARE DELIVERY URGENT WITH
+     744  CJE-3242  switch 23               4    127.77      511.08   7%   46d  CARE
+     747  AZB-2637  bolt 27                17     60.00    1,020.00   7%   60d  WITH PARTIAL BACK URGENT
+     752  LYI-6838  bolt 46                12    101.99    1,223.88  19%   23d  HANDLE WITH
+     756  CVY-7777  panel 65                7     16.15      113.05  19%   45d  URGENT WITH FRAGILE
+     758  LVK-8421  panel 13               13     36.95      480.35  19%   28d  HANDLE PARTIAL FAST
+     761  YUN-5273  pipe 21                 2     79.99      159.98  19%   42d  DELIVERY BACK DELIVERY WITH PARTIAL
+     763  CMA-4468  screw 62               19    147.05    2,793.95  19%    1d  FRAGILE
+     789  GMG-4502  panel 87                8     49.63      397.04  19%    1d  DELIVERY URGENT FAST FAST FRAGILE
+     802  CRH-5500  sensor 68               7     58.10      406.70  19%   28d  PARTIAL DELIVERY BACK
+     808  UPB-5589  panel 84                4    130.66      522.64   7%   29d  PARTIAL FAST HANDLE FAST
+     811  HZU-4930  pipe 26                16     67.37    1,077.92   7%   19d  ORDER PARTIAL WITH HANDLE URGENT HANDLE
+     819  ZJZ-6409  valve 67                7    105.21      736.47   7%   19d  CARE FRAGILE FAST FRAGILE
+     829  LWC-0612  sensor 14              15    124.46    1,866.90   7%   37d  HANDLE FRAGILE PARTIAL URGENT PARTIAL
+     832  YRO-5783  panel 83                1    112.81      112.81  19%   18d  ORDER
+     851  DYP-8872  gear 94                 2     54.34      108.68   0%    1d  FRAGILE
+     853  LTP-3092  gadget 22              12     81.22      974.64   7%   47d  FAST URGENT
+     861  JAR-5504  gadget 89               0     41.71        0.00  19%   20d  DELIVERY
+     864  LFX-9922  switch 91              17    160.46    2,727.82   0%   18d  BACK
+     867  RYJ-1609  bolt 14                14      7.20      100.80  19%    4d  BACK BACK PARTIAL HANDLE CARE DELIVERY
+     876  FLA-8562  bolt 14                20     29.37      587.40   7%    3d  PARTIAL
+     887  VHX-9056  switch 79               7     57.20      400.40   7%   50d  URGENT DELIVERY FRAGILE WITH
+     890  YHL-2535  switch 29              16     10.03      160.48  19%   23d  CARE
+     894  BWO-8977  screw 71               10     24.37      243.70  19%   29d  FRAGILE BACK
+     901  miu-2546  bolt 78                14     69.47      972.58   7%   44d  PARTIAL WITH BACK FAST
+     902  WQU-8773  gadget 62               0     72.77        0.00  19%   10d  FRAGILE HANDLE
+     905  SBA-2981  widget 98              15    170.28    2,554.20  19%   57d  HANDLE URGENT
+     909  VNN-6625  pipe 14                12    196.84    2,362.08   7%   22d  HANDLE URGENT PARTIAL BACK DELIVERY
+     916  BDV-2730  bolt 25                18    126.00    2,268.00   7%   30d  WITH FAST CARE
+     920  GTN-8443  valve 24               13    184.70    2,401.10  19%   28d  FRAGILE
+     923  ZKQ-4282  screw 13               19     47.87      909.53  19%   20d  CARE HANDLE HANDLE
+     925  MRH-6153  pipe 39                 7     24.33      170.31  19%   31d  HANDLE URGENT HANDLE BACK
+     937  YQO-7969  widget 16              20     67.78    1,355.60  19%   34d  WITH ORDER HANDLE PARTIAL CARE FRAGILE
+     943  NEQ-2197  cable 22                0     71.84        0.00   7%   60d  BACK ORDER FAST ORDER
+     944  ELJ-2529  widget 35               6     80.04      480.24   7%   53d  ORDER WITH BACK HANDLE FAST PARTIAL
+     947  IJT-7494  screw 12               15    145.13    2,176.95  19%   36d  ORDER DELIVERY
+     948  NTE-4995  cable 50               10     88.18      881.80  19%   21d  URGENT DELIVERY PARTIAL DELIVERY FAST URGENT
+     953  OGM-8525  sensor 24              14    102.63    1,436.82  19%   36d  ORDER URGENT URGENT HANDLE CARE HANDLE
+     976  DLP-3250  widget 9               12     81.29      975.48  19%    4d  BACK
+     978  WBQ-4910  switch 50               5    169.99      849.95   7%   51d  FRAGILE PARTIAL
+     980  QSQ-2734  gear 84                 5      5.58       27.90  19%   17d  HANDLE ORDER HANDLE FAST FRAGILE CARE
+     991  GTP-5667  pipe 55                 4     52.67      210.68  19%   44d  HANDLE HANDLE
+     992  XPO-7031  valve 33               12     41.28      495.36   7%   11d  HANDLE FRAGILE
+     996  CWW-0432  gear 46                18     55.80    1,004.40   7%   49d  PARTIAL PARTIAL ORDER BACK
+  Lines: 173, quantity: 1791, net: 176,604.04
+
+Total lines: 1000
+Net: 1,002,256.01
+Tax: 132,344.30
+Gross: 1,134,600.31

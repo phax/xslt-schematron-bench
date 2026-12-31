@@ -24,6 +24,8 @@ driver --kind xslt|schematron --program FILE --inputs LIST --result-dir DIR
 
 1. Read all inputs into memory (not timed).
 2. Compile the program once (timed: `compileMs`).
+   The absolute `file:` URI of the program is its base URI: imported and included modules and the documents it reads (`doc()`, `document()`) are local files relative to it, which the driver lets the processor read (also external entities declared in a stylesheet module).
+   The `file:` URI of an input is its document URI.
 3. First pass: run one operation per input (timed together: `firstPassMs`), then write the result of input `i` to `DIR/i.out` as UTF-8.
 4. Unless `--cold`: the warm-up iterations, then the measurement iterations.
    An iteration runs whole rounds of one operation per input until at least `--iteration-ms` have passed and records the milliseconds per operation (elapsed time divided by the number of operations).

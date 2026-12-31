@@ -11,6 +11,34 @@ corpus/xslt
   The stylesheets, the generated input documents and the expected outputs come from the benchmark
   module of phoxtrot (https://github.com/phax/phoxtrot), Apache License, Version 2.0.
 
+corpus/xslt/text-report-*, corpus/xslt/html-page-*
+  Written for this repository, Apache License, Version 2.0.
+
+corpus/docbook/docbook-xsl-1.79.2
+  The DocBook XSL stylesheets 1.79.2 (html, common, lib), unchanged, from
+  https://github.com/docbook/xslt10-stylesheets (release 1.79.2); MIT-style licence with the
+  copyright notices in corpus/docbook/docbook-xsl-1.79.2/COPYING.
+
+corpus/docbook/xslTNG-2.7.1
+  The DocBook xslTNG stylesheets 2.7.1, unchanged, from https://github.com/docbook/xslTNG
+  (release 2.7.1), Copyright (c) 2020 Norman Walsh, MIT License (corpus/docbook/xslTNG-2.7.1/LICENSE).
+
+corpus/docbook/documents
+  Test documents of DocBook xslTNG 2.7.1 (src/test/resources/xml), MIT License.
+
+corpus/hl7/cda-4.1.0-beta.2
+  The HL7 CDA core stylesheet 4.1.0-beta.2 (CDA.xsl, cda_l10n.xml, cda_narrativeblock.xml), unchanged,
+  from https://github.com/HL7/CDA-core-xsl (release v4.1.0-beta.2), Apache License, Version 2.0, as its
+  README.md states.
+
+corpus/hl7/documents
+  C-CDA example documents from https://github.com/HL7/C-CDA-Examples (commit ad5007a), licensed under
+  CC0 1.0 (corpus/hl7/documents/LICENSE); the repository also refers to the HL7 Governance and
+  Operations Manual, section 09 (Intellectual Property).
+
+corpus/docbook/*.xsl, corpus/hl7/cda-html.xsl
+  Wrapper stylesheets written for this repository, Apache License, Version 2.0.
+
 corpus/schematron/en16931-ubl, corpus/schematron/en16931-cii
   The CEN EN 16931 validation rules 1.3.17 (preprocessed Schematron) and their example documents,
   originally from https://github.com/ConnectingEurope/eInvoicing-EN16931 (CEN/TC 434), licensed
