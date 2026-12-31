@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>xslt-schematron-bench 2026-12-31</title>
+<style>body{font:14px/1.45 system-ui,-apple-system,sans-serif;margin:2em auto;max-width:1200px;color:#222;padding:0 1em}table{border-collapse:collapse;margin:1em 0}th,td{padding:4px 9px;border-bottom:1px solid #e4e4e4;text-align:right;white-space:nowrap}th{background:#fafafa}td:first-child,th:first-child{text-align:left}code{font-size:12px}.bar{height:10px;background:#4a78c2;border-radius:2px}.small{color:#666;font-size:12px}.bad{color:#b00020;font-weight:600}.na{color:#aaa}</style></head><body>
+<h1>xslt-schematron-bench: 2026-12-31 (rustic-xslt-only)</h1>
+<p class="small">Apple M5, 10 CPUs, 24 GiB, macOS-27.2.1-arm64-arm-64bit-Mach-O<br>openjdk version &quot;21.0.13.1&quot; 2026-11-17 LTS OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS); go version go1.27.5 darwin/arm64; rustc 1.101.0 (4fe83d837 2026-12-22) (Homebrew)<br>Run 2026-12-31T13:45:42 to 2026-12-31T14:02:56</p>
+<table><tr><th>Implementation</th><th>Language</th><th>Version</th><th>Schematron</th></tr>
+<tr><td>rustic-xslt</td><td>Rust</td><td>0.1.0 (db3565c)</td><td>SchXslt2 XSLT</td></tr>
+</table>
+<h2>Summary</h2><p>Geometric mean of the factor to the fastest implementation over the workloads passed (1.00 = always the fastest). Shorter bars are better.</p>
+<h3>Warm XSLT</h3><table>
+<tr><td>rustic-xslt</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">20/24 passed</td></tr>
+</table>
+<h3>Warm Schematron</h3><table>
+<tr><td>rustic-xslt</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">9/9 passed</td></tr>
+</table>
+<h3>Cold XSLT</h3><table>
+<tr><td>rustic-xslt</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">20/24 passed</td></tr>
+</table>
+<h3>Cold Schematron</h3><table>
+<tr><td>rustic-xslt</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">9/9 passed</td></tr>
+</table>
+<h2>Warm (server case)</h2><p>Milliseconds per operation after the warm-up, mean of the measurement iterations; in brackets the factor to the fastest (1.00 = fastest).</p><table><tr><th>Workload</th><th>Inputs</th><th>rustic-xslt</th></tr>
+<tr><td><code>xslt/identity/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">6.47</td></tr>
+<tr><td><code>xslt/identity/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">68.7</td></tr>
+<tr><td><code>xslt/identity-rule/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">20.1</td></tr>
+<tr><td><code>xslt/identity-rule/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">205</td></tr>
+<tr><td><code>xslt/dispatch/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">608</td></tr>
+<tr><td><code>xslt/dispatch/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">62286</td></tr>
+<tr><td><code>xslt/keys/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">13.5</td></tr>
+<tr><td><code>xslt/keys/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">633</td></tr>
+<tr><td><code>xslt/muenchian/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">34.3</td></tr>
+<tr><td><code>xslt/muenchian/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">3076</td></tr>
+<tr><td><code>xslt/grouping/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">3.74</td></tr>
+<tr><td><code>xslt/grouping/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">36.9</td></tr>
+<tr><td><code>xslt/sort/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.43</td></tr>
+<tr><td><code>xslt/sort/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">25.7</td></tr>
+<tr><td><code>xslt/iterate/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">11.5</td></tr>
+<tr><td><code>xslt/iterate/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">853</td></tr>
+<tr><td><code>xslt/recursion/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">13.0</td></tr>
+<tr><td><code>xslt/recursion/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">139</td></tr>
+<tr><td><code>xslt/serialize-xml/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">5.30</td></tr>
+<tr><td><code>xslt/serialize-xml/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">57.6</td></tr>
+<tr><td><code>xslt/serialize-html/1000</code></td><td>1</td><td class="bad" title="invoice-1000.xml: output differs (83778 against 83793 characters)">WRONG</td></tr>
+<tr><td><code>xslt/serialize-html/10000</code></td><td>1</td><td class="bad" title="invoice-10000.xml: output differs (846178 against 846193 characters)">WRONG</td></tr>
+<tr><td><code>xslt/serialize-json/1000</code></td><td>1</td><td class="bad" title="RUST_XSLT_UNSUPPORTED (0:0): unsupported output method">ERROR</td></tr>
+<tr><td><code>xslt/serialize-json/10000</code></td><td>1</td><td class="bad" title="RUST_XSLT_UNSUPPORTED (0:0): unsupported output method">ERROR</td></tr>
+<tr><td><code>schematron/en16931-ubl/examples</code></td><td>19</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">12.5</td></tr>
+<tr><td><code>schematron/en16931-cii/examples</code></td><td>16</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">14.6</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/examples</code></td><td>10</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">27.2</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-10</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">17.3</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-100</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">117</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1707</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-10</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">51.6</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-100</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">362</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">4177</td></tr>
+</table>
+<h2>Cold start</h2><p>Wall time in milliseconds of a new process that compiles the program and runs every input of the workload once (median of the runs); in brackets the factor to the fastest. &quot;(AOT cache)&quot;: the JVM with a JDK 25 AOT cache, trained once on the Peppol examples.</p><table><tr><th>Workload</th><th>Inputs</th><th>rustic-xslt</th></tr>
+<tr><td><code>xslt/identity/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">16.6</td></tr>
+<tr><td><code>xslt/identity/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">83.1</td></tr>
+<tr><td><code>xslt/identity-rule/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">31.5</td></tr>
+<tr><td><code>xslt/identity-rule/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">215</td></tr>
+<tr><td><code>xslt/dispatch/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">609</td></tr>
+<tr><td><code>xslt/dispatch/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">61817</td></tr>
+<tr><td><code>xslt/keys/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">21.7</td></tr>
+<tr><td><code>xslt/keys/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">675</td></tr>
+<tr><td><code>xslt/muenchian/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">45.1</td></tr>
+<tr><td><code>xslt/muenchian/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">3066</td></tr>
+<tr><td><code>xslt/grouping/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">8.84</td></tr>
+<tr><td><code>xslt/grouping/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">54.0</td></tr>
+<tr><td><code>xslt/sort/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">8.82</td></tr>
+<tr><td><code>xslt/sort/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">77.9</td></tr>
+<tr><td><code>xslt/iterate/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">21.1</td></tr>
+<tr><td><code>xslt/iterate/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">883</td></tr>
+<tr><td><code>xslt/recursion/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">23.9</td></tr>
+<tr><td><code>xslt/recursion/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">150</td></tr>
+<tr><td><code>xslt/serialize-xml/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">14.8</td></tr>
+<tr><td><code>xslt/serialize-xml/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">74.1</td></tr>
+<tr><td><code>xslt/serialize-html/1000</code></td><td>1</td><td class="bad" title="invoice-1000.xml: output differs (83778 against 83793 characters)">WRONG</td></tr>
+<tr><td><code>xslt/serialize-html/10000</code></td><td>1</td><td class="bad" title="invoice-10000.xml: output differs (846178 against 846193 characters)">WRONG</td></tr>
+<tr><td><code>xslt/serialize-json/1000</code></td><td>1</td><td class="bad" title="RUST_XSLT_UNSUPPORTED (0:0): unsupported output method">ERROR</td></tr>
+<tr><td><code>xslt/serialize-json/10000</code></td><td>1</td><td class="bad" title="RUST_XSLT_UNSUPPORTED (0:0): unsupported output method">ERROR</td></tr>
+<tr><td><code>schematron/en16931-ubl/examples</code></td><td>19</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">335</td></tr>
+<tr><td><code>schematron/en16931-cii/examples</code></td><td>16</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">309</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/examples</code></td><td>10</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">308</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-10</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">116</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-100</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">219</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1773</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-10</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">84.2</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-100</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">416</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">4262</td></tr>
+</table>
+<p class="small">Percentages: change of 10 % or more since 2026-12-31 (2026-12-31-phoxtrot-only).</p>
+<p class="small">Hover a WRONG/ERROR cell for the reason. Raw data: results.json.</p></body></html>

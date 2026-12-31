@@ -1,0 +1,485 @@
+{
+  "comment": "The fixed workloads. A changed workload gets a new ID, so results stay comparable over time.",
+  "workloads": [
+    {
+      "id": "xslt/identity/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/identity/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/identity/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/identity/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/identity/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/identity/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/identity-rule/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/identity-rule/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/identity-rule/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/identity-rule/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/identity-rule/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/identity-rule/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/dispatch/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/dispatch/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/dispatch/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/dispatch/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/dispatch/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/dispatch/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/keys/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/keys/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/keys/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/keys/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/keys/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/keys/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/muenchian/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/muenchian/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/muenchian/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/muenchian/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/muenchian/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/muenchian/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/grouping/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/grouping/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/grouping/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/grouping/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/grouping/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/grouping/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/sort/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/sort/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/sort/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/sort/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/sort/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/sort/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/iterate/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/iterate/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/iterate/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/iterate/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/iterate/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/iterate/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/recursion/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/recursion/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/recursion/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/recursion/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/recursion/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/recursion/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/serialize-xml/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/serialize-xml/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/serialize-xml/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/serialize-xml/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/serialize-xml/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/serialize-xml/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/serialize-html/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/serialize-html/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/serialize-html/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/serialize-html/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/serialize-html/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/serialize-html/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "xslt/serialize-json/1000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/serialize-json/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-1000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/serialize-json/expected/invoice-1000.out"
+      ]
+    },
+    {
+      "id": "xslt/serialize-json/10000",
+      "kind": "xslt",
+      "group": "xslt",
+      "program": "corpus/xslt/serialize-json/stylesheet.xsl",
+      "inputs": [
+        "corpus/xslt/inputs/invoice-10000.xml"
+      ],
+      "expected": [
+        "corpus/xslt/serialize-json/expected/invoice-10000.out"
+      ]
+    },
+    {
+      "id": "schematron/en16931-ubl/examples",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/en16931-ubl",
+      "inputs": [
+        "corpus/schematron/en16931-ubl/documents/FT-G2G_TD01.xml",
+        "corpus/schematron/en16931-ubl/documents/guide-example1.xml",
+        "corpus/schematron/en16931-ubl/documents/guide-example2.xml",
+        "corpus/schematron/en16931-ubl/documents/guide-example3.xml",
+        "corpus/schematron/en16931-ubl/documents/issue116.xml",
+        "corpus/schematron/en16931-ubl/documents/sample-discount-price.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-creditnote1-EL.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-creditnote1.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example1-EL.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example1.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example10.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example2.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example3.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example4.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example5.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example6.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example7.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example8.xml",
+        "corpus/schematron/en16931-ubl/documents/ubl-tc434-example9.xml"
+      ],
+      "expected": [
+        "corpus/schematron/en16931-ubl/expected/FT-G2G_TD01.ids",
+        "corpus/schematron/en16931-ubl/expected/guide-example1.ids",
+        "corpus/schematron/en16931-ubl/expected/guide-example2.ids",
+        "corpus/schematron/en16931-ubl/expected/guide-example3.ids",
+        "corpus/schematron/en16931-ubl/expected/issue116.ids",
+        "corpus/schematron/en16931-ubl/expected/sample-discount-price.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-creditnote1-EL.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-creditnote1.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example1-EL.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example1.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example10.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example2.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example3.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example4.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example5.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example6.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example7.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example8.ids",
+        "corpus/schematron/en16931-ubl/expected/ubl-tc434-example9.ids"
+      ]
+    },
+    {
+      "id": "schematron/en16931-cii/examples",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/en16931-cii",
+      "inputs": [
+        "corpus/schematron/en16931-cii/documents/CII-BR-CO-10-RoundingIssue.xml",
+        "corpus/schematron/en16931-cii/documents/CII_business_example_01.xml",
+        "corpus/schematron/en16931-cii/documents/CII_business_example_02.xml",
+        "corpus/schematron/en16931-cii/documents/CII_business_example_Z.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example1-EL.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example1.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example2.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example3.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example4.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example5.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example6.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example7.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example8.xml",
+        "corpus/schematron/en16931-cii/documents/CII_example9.xml",
+        "corpus/schematron/en16931-cii/documents/XRechnung-O.xml",
+        "corpus/schematron/en16931-cii/documents/huf_example_cii.xml"
+      ],
+      "expected": [
+        "corpus/schematron/en16931-cii/expected/CII-BR-CO-10-RoundingIssue.ids",
+        "corpus/schematron/en16931-cii/expected/CII_business_example_01.ids",
+        "corpus/schematron/en16931-cii/expected/CII_business_example_02.ids",
+        "corpus/schematron/en16931-cii/expected/CII_business_example_Z.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example1-EL.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example1.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example2.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example3.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example4.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example5.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example6.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example7.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example8.ids",
+        "corpus/schematron/en16931-cii/expected/CII_example9.ids",
+        "corpus/schematron/en16931-cii/expected/XRechnung-O.ids",
+        "corpus/schematron/en16931-cii/expected/huf_example_cii.ids"
+      ]
+    },
+    {
+      "id": "schematron/peppol-bis-ubl/examples",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/peppol-bis-ubl",
+      "inputs": [
+        "corpus/schematron/peppol-bis-ubl/documents/Allowance-example.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/Vat-category-S.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/base-creditnote-correction.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/base-example.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/base-example_profile02.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/base-negative-inv-correction.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/sales-order-example.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/vat-category-E.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/vat-category-O.xml",
+        "corpus/schematron/peppol-bis-ubl/documents/vat-category-Z.xml"
+      ],
+      "expected": [
+        "corpus/schematron/peppol-bis-ubl/expected/Allowance-example.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/Vat-category-S.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/base-creditnote-correction.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/base-example.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/base-example_profile02.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/base-negative-inv-correction.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/sales-order-example.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/vat-category-E.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/vat-category-O.ids",
+        "corpus/schematron/peppol-bis-ubl/expected/vat-category-Z.ids"
+      ]
+    },
+    {
+      "id": "schematron/en16931-ubl/lines-10",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/en16931-ubl",
+      "inputs": [
+        "corpus/schematron/scaled/ubl-lines-10.xml"
+      ],
+      "expected": [
+        "corpus/schematron/en16931-ubl/expected/ubl-lines-10.ids"
+      ]
+    },
+    {
+      "id": "schematron/en16931-ubl/lines-100",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/en16931-ubl",
+      "inputs": [
+        "corpus/schematron/scaled/ubl-lines-100.xml"
+      ],
+      "expected": [
+        "corpus/schematron/en16931-ubl/expected/ubl-lines-100.ids"
+      ]
+    },
+    {
+      "id": "schematron/en16931-ubl/lines-1000",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/en16931-ubl",
+      "inputs": [
+        "corpus/schematron/scaled/ubl-lines-1000.xml"
+      ],
+      "expected": [
+        "corpus/schematron/en16931-ubl/expected/ubl-lines-1000.ids"
+      ]
+    },
+    {
+      "id": "schematron/peppol-bis-ubl/lines-10",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/peppol-bis-ubl",
+      "inputs": [
+        "corpus/schematron/scaled/ubl-lines-10.xml"
+      ],
+      "expected": [
+        "corpus/schematron/peppol-bis-ubl/expected/ubl-lines-10.ids"
+      ]
+    },
+    {
+      "id": "schematron/peppol-bis-ubl/lines-100",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/peppol-bis-ubl",
+      "inputs": [
+        "corpus/schematron/scaled/ubl-lines-100.xml"
+      ],
+      "expected": [
+        "corpus/schematron/peppol-bis-ubl/expected/ubl-lines-100.ids"
+      ]
+    },
+    {
+      "id": "schematron/peppol-bis-ubl/lines-1000",
+      "kind": "schematron",
+      "group": "schematron",
+      "schema": "corpus/schematron/peppol-bis-ubl",
+      "inputs": [
+        "corpus/schematron/scaled/ubl-lines-1000.xml"
+      ],
+      "expected": [
+        "corpus/schematron/peppol-bis-ubl/expected/ubl-lines-1000.ids"
+      ]
+    }
+  ]
+}

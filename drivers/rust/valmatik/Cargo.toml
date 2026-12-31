@@ -1,0 +1,16 @@
+[package]
+name = "xsbench-driver-valmatik"
+description = "The valmatik driver of xslt-schematron-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "driver-valmatik"
+path = "src/main.rs"
+
+[dependencies]
+xsbench-driver-common = { path = "../common" }
+# Pinned: change the revision (and VALMATIK_VERSION in main.rs) to measure another version
+valmatik = { git = "https://github.com/valmatik/valmatik", rev = "3280471b44c19b57b5db71d85a464a0ed572ed93", default-features = false }

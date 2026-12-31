@@ -1,0 +1,16 @@
+[package]
+name = "xsbench-driver-rustic-xslt"
+description = "The rustic-xslt driver of xslt-schematron-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "driver-rustic-xslt"
+path = "src/main.rs"
+
+[dependencies]
+xsbench-driver-common = { path = "../common" }
+# Pinned: change the revision (and RUSTIC_XSLT_VERSION in main.rs) to measure another version
+rust-xslt = { git = "https://github.com/vivainio/rustic-xslt", rev = "db3565cdfa0d5914ce563c6e164b3666f3a56c68" }

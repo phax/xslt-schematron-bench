@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>xslt-schematron-bench 2026-12-31</title>
+<style>body{font:14px/1.45 system-ui,-apple-system,sans-serif;margin:2em auto;max-width:1200px;color:#222;padding:0 1em}table{border-collapse:collapse;margin:1em 0}th,td{padding:4px 9px;border-bottom:1px solid #e4e4e4;text-align:right;white-space:nowrap}th{background:#fafafa}td:first-child,th:first-child{text-align:left}code{font-size:12px}.bar{height:10px;background:#4a78c2;border-radius:2px}.small{color:#666;font-size:12px}.bad{color:#b00020;font-weight:600}.na{color:#aaa}</style></head><body>
+<h1>xslt-schematron-bench: 2026-12-31 (phoxtrot-only)</h1>
+<p class="small">Apple M5, 10 CPUs, 24 GiB, macOS-27.2.1-arm64-arm-64bit-Mach-O<br>openjdk version &quot;25.0.5.1&quot; 2026-11-17 LTS OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS); go version go1.27.5 darwin/arm64; rustc 1.101.0 (4fe83d837 2026-12-22) (Homebrew)<br>Run 2026-12-31T12:44:24 to 2026-12-31T12:51:55</p>
+<table><tr><th>Implementation</th><th>Language</th><th>Version</th><th>Schematron</th></tr>
+<tr><td>phoxtrot</td><td>Java</td><td>0.6.1</td><td>SchXslt2 XSLT</td></tr>
+</table>
+<h2>Summary</h2><p>Geometric mean of the factor to the fastest implementation over the workloads passed (1.00 = always the fastest). Shorter bars are better.</p>
+<h3>Warm XSLT</h3><table>
+<tr><td>phoxtrot</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">24/24 passed</td></tr>
+</table>
+<h3>Warm Schematron</h3><table>
+<tr><td>phoxtrot</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">9/9 passed</td></tr>
+</table>
+<h3>Cold XSLT</h3><table>
+<tr><td>phoxtrot</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.49</td><td class="small">24/24 passed</td></tr>
+<tr><td>phoxtrot (AOT cache)</td><td style="width:420px;text-align:left"><div class="bar" style="width:268px"></div></td><td>1.00</td><td class="small">24/24 passed</td></tr>
+</table>
+<h3>Cold Schematron</h3><table>
+<tr><td>phoxtrot</td><td style="width:420px;text-align:left"><div class="bar" style="width:399px"></div></td><td>1.36</td><td class="small">9/9 passed</td></tr>
+<tr><td>phoxtrot (AOT cache)</td><td style="width:420px;text-align:left"><div class="bar" style="width:293px"></div></td><td>1.00</td><td class="small">9/9 passed</td></tr>
+</table>
+<h2>Warm (server case)</h2><p>Milliseconds per operation after the warm-up, mean of the measurement iterations; in brackets the factor to the fastest (1.00 = fastest).</p><table><tr><th>Workload</th><th>Inputs</th><th>phoxtrot</th></tr>
+<tr><td><code>xslt/identity/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">3.43</td></tr>
+<tr><td><code>xslt/identity/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">35.4</td></tr>
+<tr><td><code>xslt/identity-rule/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">4.25</td></tr>
+<tr><td><code>xslt/identity-rule/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">42.3</td></tr>
+<tr><td><code>xslt/dispatch/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.80</td></tr>
+<tr><td><code>xslt/dispatch/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">26.2</td></tr>
+<tr><td><code>xslt/keys/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.78</td></tr>
+<tr><td><code>xslt/keys/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">19.5</td></tr>
+<tr><td><code>xslt/muenchian/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.51</td></tr>
+<tr><td><code>xslt/muenchian/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">17.2</td></tr>
+<tr><td><code>xslt/grouping/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.61</td></tr>
+<tr><td><code>xslt/grouping/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">18.2</td></tr>
+<tr><td><code>xslt/sort/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.51</td></tr>
+<tr><td><code>xslt/sort/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">18.5</td></tr>
+<tr><td><code>xslt/iterate/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.69</td></tr>
+<tr><td><code>xslt/iterate/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">15.7</td></tr>
+<tr><td><code>xslt/recursion/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.76</td></tr>
+<tr><td><code>xslt/recursion/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">31.2</td></tr>
+<tr><td><code>xslt/serialize-xml/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.00</td></tr>
+<tr><td><code>xslt/serialize-xml/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">22.0</td></tr>
+<tr><td><code>xslt/serialize-html/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.16</td></tr>
+<tr><td><code>xslt/serialize-html/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">24.0</td></tr>
+<tr><td><code>xslt/serialize-json/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.13</td></tr>
+<tr><td><code>xslt/serialize-json/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">23.6</td></tr>
+<tr><td><code>schematron/en16931-ubl/examples</code></td><td>19</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">0.874</td></tr>
+<tr><td><code>schematron/en16931-cii/examples</code></td><td>16</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.04</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/examples</code></td><td>10</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">0.328</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-10</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">1.09</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-100</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">5.79</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">56.5</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-10</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">0.533</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-100</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">2.95</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">29.1</td></tr>
+</table>
+<h2>Cold start</h2><p>Wall time in milliseconds of a new process that compiles the program and runs every input of the workload once (median of the runs); in brackets the factor to the fastest. &quot;(AOT cache)&quot;: the JVM with a JDK 25 AOT cache, trained once on the Peppol examples.</p><table><tr><th>Workload</th><th>Inputs</th><th>phoxtrot</th><th>phoxtrot (AOT cache)</th></tr>
+<tr><td><code>xslt/identity/1000</code></td><td>1</td><td style="background:rgba(73,139,80,0.25)" title="1.61x">204</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">126</td></tr>
+<tr><td><code>xslt/identity/10000</code></td><td>1</td><td style="background:rgba(50,151,80,0.21)" title="1.21x">291</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">241</td></tr>
+<tr><td><code>xslt/identity-rule/1000</code></td><td>1</td><td style="background:rgba(72,139,80,0.25)" title="1.59x">228</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">143</td></tr>
+<tr><td><code>xslt/identity-rule/10000</code></td><td>1</td><td style="background:rgba(51,150,80,0.21)" title="1.23x">349</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">282</td></tr>
+<tr><td><code>xslt/dispatch/1000</code></td><td>1</td><td style="background:rgba(77,137,80,0.26)" title="1.69x">219</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">130</td></tr>
+<tr><td><code>xslt/dispatch/10000</code></td><td>1</td><td style="background:rgba(62,145,80,0.23)" title="1.40x">342</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">244</td></tr>
+<tr><td><code>xslt/keys/1000</code></td><td>1</td><td style="background:rgba(74,138,80,0.26)" title="1.64x">200</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">122</td></tr>
+<tr><td><code>xslt/keys/10000</code></td><td>1</td><td style="background:rgba(65,143,80,0.24)" title="1.46x">300</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">206</td></tr>
+<tr><td><code>xslt/muenchian/1000</code></td><td>1</td><td style="background:rgba(75,137,80,0.26)" title="1.66x">210</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">126</td></tr>
+<tr><td><code>xslt/muenchian/10000</code></td><td>1</td><td style="background:rgba(63,144,80,0.23)" title="1.42x">292</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">206</td></tr>
+<tr><td><code>xslt/grouping/1000</code></td><td>1</td><td style="background:rgba(77,137,80,0.26)" title="1.69x">202</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">119</td></tr>
+<tr><td><code>xslt/grouping/10000</code></td><td>1</td><td style="background:rgba(63,144,80,0.23)" title="1.43x">294</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">206</td></tr>
+<tr><td><code>xslt/sort/1000</code></td><td>1</td><td style="background:rgba(76,137,80,0.26)" title="1.69x">205</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">122</td></tr>
+<tr><td><code>xslt/sort/10000</code></td><td>1</td><td style="background:rgba(61,145,80,0.23)" title="1.38x">290</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">210</td></tr>
+<tr><td><code>xslt/iterate/1000</code></td><td>1</td><td style="background:rgba(72,139,80,0.25)" title="1.60x">206</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">128</td></tr>
+<tr><td><code>xslt/iterate/10000</code></td><td>1</td><td style="background:rgba(67,142,80,0.24)" title="1.50x">278</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">185</td></tr>
+<tr><td><code>xslt/recursion/1000</code></td><td>1</td><td style="background:rgba(71,140,80,0.25)" title="1.57x">237</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">152</td></tr>
+<tr><td><code>xslt/recursion/10000</code></td><td>1</td><td style="background:rgba(55,149,80,0.22)" title="1.29x">382</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">297</td></tr>
+<tr><td><code>xslt/serialize-xml/1000</code></td><td>1</td><td style="background:rgba(78,136,80,0.26)" title="1.72x">223</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">130</td></tr>
+<tr><td><code>xslt/serialize-xml/10000</code></td><td>1</td><td style="background:rgba(53,150,80,0.21)" title="1.25x">332</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">265</td></tr>
+<tr><td><code>xslt/serialize-html/1000</code></td><td>1</td><td style="background:rgba(70,140,80,0.25)" title="1.55x">230</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">148</td></tr>
+<tr><td><code>xslt/serialize-html/10000</code></td><td>1</td><td style="background:rgba(59,146,80,0.23)" title="1.36x">369</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">270</td></tr>
+<tr><td><code>xslt/serialize-json/1000</code></td><td>1</td><td style="background:rgba(76,137,80,0.26)" title="1.68x">220</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">131</td></tr>
+<tr><td><code>xslt/serialize-json/10000</code></td><td>1</td><td style="background:rgba(55,148,80,0.22)" title="1.29x">326</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">253</td></tr>
+<tr><td><code>schematron/en16931-ubl/examples</code></td><td>19</td><td style="background:rgba(53,149,80,0.22)" title="1.26x">670</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">530</td></tr>
+<tr><td><code>schematron/en16931-cii/examples</code></td><td>16</td><td style="background:rgba(48,152,80,0.20)" title="1.18x">815</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">692</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/examples</code></td><td>10</td><td style="background:rgba(63,144,80,0.23)" title="1.43x">403</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">283</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-10</code></td><td>1</td><td style="background:rgba(61,145,80,0.23)" title="1.40x">548</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">392</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-100</code></td><td>1</td><td style="background:rgba(63,144,80,0.23)" title="1.42x">618</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">435</td></tr>
+<tr><td><code>schematron/en16931-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(56,148,80,0.22)" title="1.31x">895</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">684</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-10</code></td><td>1</td><td style="background:rgba(67,142,80,0.24)" title="1.50x">367</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">244</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-100</code></td><td>1</td><td style="background:rgba(69,141,80,0.25)" title="1.54x">420</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">273</td></tr>
+<tr><td><code>schematron/peppol-bis-ubl/lines-1000</code></td><td>1</td><td style="background:rgba(53,150,80,0.21)" title="1.26x">548</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">435</td></tr>
+</table>
+<p class="small">Hover a WRONG/ERROR cell for the reason. Raw data: results.json.</p></body></html>

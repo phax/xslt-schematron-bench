@@ -1,0 +1,72 @@
+{
+  "comment": "The measured implementations. 'schematron' says how a Schematron workload is run: 'xslt' runs the SchXslt2 output (schema.xsl), 'native' the schema (schema.sch). 'aot' adds a cold-start variant with a JDK AOT cache.",
+  "builds": {
+    "java": {
+      "description": "Maven, Java 25",
+      "command": ["mvn", "-q", "-f", "drivers/java/pom.xml", "clean", "package"]
+    },
+    "go": {
+      "description": "Go toolchain",
+      "command": ["go", "build", "-C", "drivers/go", "-o", "target/driver", "."]
+    },
+    "rust": {
+      "description": "Cargo, release profile",
+      "command": ["cargo", "build", "--release", "--manifest-path", "drivers/rust/Cargo.toml"]
+    }
+  },
+  "implementations": [
+    {
+      "name": "phoxtrot",
+      "language": "Java",
+      "build": "java",
+      "kinds": ["xslt", "schematron"],
+      "schematron": "xslt",
+      "aot": true,
+      "command": ["java", "-Xmx3g", "-Xss8m", "-jar", "drivers/java/phoxtrot/target/driver.jar"]
+    },
+    {
+      "name": "saxon",
+      "label": "Saxon-HE",
+      "language": "Java",
+      "build": "java",
+      "kinds": ["xslt", "schematron"],
+      "schematron": "xslt",
+      "aot": true,
+      "command": ["java", "-Xmx3g", "-Xss8m", "-jar", "drivers/java/saxon/target/driver.jar"]
+    },
+    {
+      "name": "dagny",
+      "label": "Dagný",
+      "language": "Java",
+      "build": "java",
+      "kinds": ["xslt", "schematron"],
+      "schematron": "xslt",
+      "aot": true,
+      "command": ["java", "-Xmx3g", "-Xss8m", "-jar", "drivers/java/dagny/target/driver.jar"]
+    },
+    {
+      "name": "go-xslt",
+      "language": "Go",
+      "build": "go",
+      "kinds": ["xslt", "schematron"],
+      "schematron": "xslt",
+      "command": ["drivers/go/target/driver"]
+    },
+    {
+      "name": "rustic-xslt",
+      "language": "Rust",
+      "build": "rust",
+      "kinds": ["xslt", "schematron"],
+      "schematron": "xslt",
+      "command": ["drivers/rust/target/release/driver-rustic-xslt"]
+    },
+    {
+      "name": "valmatik",
+      "language": "Rust",
+      "build": "rust",
+      "kinds": ["schematron"],
+      "schematron": "native",
+      "command": ["drivers/rust/target/release/driver-valmatik"]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+ "date": "2026-12-31",
+ "started": "2026-12-31T14:02:57",
+ "machine": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpus": 10,
+  "cpu": "Apple M5",
+  "memoryGiB": 24,
+  "java": [
+   "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+   "OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)"
+  ],
+  "go": "go version go1.27.5 darwin/arm64",
+  "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22) (Homebrew)",
+  "python": "3.15.3"
+ },
+ "settings": {
+  "warmup": 5,
+  "iterations": 5,
+  "iterationMs": 1000,
+  "coldRuns": 5
+ },
+ "modes": [
+  "warm",
+  "cold"
+ ],
+ "label": "valmatik-only",
+ "implementations": [
+  {
+   "name": "valmatik",
+   "label": "valmatik",
+   "language": "Rust",
+   "version": "1.1.1 (3280471)",
+   "schematron": "native"
+  }
+ ],
+ "workloads": [
+  {
+   "id": "xslt/identity/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/identity/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/identity-rule/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/identity-rule/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/dispatch/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/dispatch/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/keys/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/keys/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/muenchian/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/muenchian/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/grouping/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/grouping/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/sort/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/sort/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/iterate/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/iterate/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/recursion/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/recursion/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/serialize-xml/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/serialize-xml/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/serialize-html/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/serialize-html/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/serialize-json/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/serialize-json/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "schematron/en16931-ubl/examples",
+   "kind": "schematron",
+   "inputs": 19
+  },
+  {
+   "id": "schematron/en16931-cii/examples",
+   "kind": "schematron",
+   "inputs": 16
+  },
+  {
+   "id": "schematron/peppol-bis-ubl/examples",
+   "kind": "schematron",
+   "inputs": 10
+  },
+  {
+   "id": "schematron/en16931-ubl/lines-10",
+   "kind": "schematron",
+   "inputs": 1
+  },
+  {
+   "id": "schematron/en16931-ubl/lines-100",
+   "kind": "schematron",
+   "inputs": 1
+  },
+  {
+   "id": "schematron/en16931-ubl/lines-1000",
+   "kind": "schematron",
+   "inputs": 1
+  },
+  {
+   "id": "schematron/peppol-bis-ubl/lines-10",
+   "kind": "schematron",
+   "inputs": 1
+  },
+  {
+   "id": "schematron/peppol-bis-ubl/lines-100",
+   "kind": "schematron",
+   "inputs": 1
+  },
+  {
+   "id": "schematron/peppol-bis-ubl/lines-1000",
+   "kind": "schematron",
+   "inputs": 1
+  }
+ ],
+ "results": {
+  "xslt/identity/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/identity/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/identity-rule/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/identity-rule/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/dispatch/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/dispatch/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/keys/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/keys/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/muenchian/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/muenchian/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/grouping/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/grouping/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/sort/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/sort/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/iterate/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/iterate/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/recursion/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/recursion/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/serialize-xml/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/serialize-xml/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/serialize-html/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/serialize-html/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/serialize-json/1000|valmatik": {
+   "status": "unsupported"
+  },
+  "xslt/serialize-json/10000|valmatik": {
+   "status": "unsupported"
+  },
+  "schematron/en16931-ubl/examples|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     30.199875123798847,
+     23.993249982595444,
+     30.02258390188217,
+     23.830417077988386,
+     23.825916927307844
+    ],
+    "compileMs": 3.623084,
+    "firstPassMs": 15.073833
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     0.7420308257968866,
+     0.7485830244625649,
+     0.7531010338345865,
+     0.7518986842105263,
+     0.7563323308270676
+    ],
+    "mean": 0.7503891798263264,
+    "stdev": 0.005433186881222276,
+    "warmupMsPerOp": [
+     0.7463460896960712,
+     0.7637323607932875,
+     0.7456742957746478,
+     0.7438436805040771,
+     0.7414195396590066
+    ],
+    "compileMs": 3.479834,
+    "firstPassMs": 15.600917,
+    "peakRssMiB": 11.7,
+    "reduced": false,
+    "wallSeconds": 10.1
+   }
+  },
+  "schematron/en16931-cii/examples|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     23.299374617636204,
+     16.806916799396276,
+     16.05454133823514,
+     16.614333726465702,
+     16.451125033199787
+    ],
+    "compileMs": 2.632417,
+    "firstPassMs": 6.398792
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     0.3283321335078534,
+     0.35035956424581005,
+     0.3307688078703704,
+     0.33355784574468084,
+     0.32474603303108807
+    ],
+    "mean": 0.33355287687996055,
+    "stdev": 0.00993771182276139,
+    "warmupMsPerOp": [
+     0.33005002730263155,
+     0.3248015705958549,
+     0.32727815477748695,
+     0.34314704303278687,
+     0.3239208089378238
+    ],
+    "compileMs": 2.598083,
+    "firstPassMs": 6.4105,
+    "peakRssMiB": 7.6,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "schematron/peppol-bis-ubl/examples|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     14.261000324040651,
+     14.524917118251324,
+     18.09612475335598,
+     16.32879115641117,
+     16.566582955420017
+    ],
+    "compileMs": 1.959542,
+    "firstPassMs": 3.867042
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     0.3063185905198777,
+     0.30639394770642203,
+     0.2888406219020173,
+     0.3015989081325301,
+     0.2841768821022727
+    ],
+    "mean": 0.29746579007262397,
+    "stdev": 0.010321765115590405,
+    "warmupMsPerOp": [
+     0.2848090318181818,
+     0.2854666547008547,
+     0.28559569088319087,
+     0.28404238668555243,
+     0.2985152901785714
+    ],
+    "compileMs": 1.945958,
+    "firstPassMs": 3.849542,
+    "peakRssMiB": 6.4,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "schematron/en16931-ubl/lines-10|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     17.04449998214841,
+     16.043292358517647,
+     15.94108296558261,
+     9.055207949131727,
+     8.809708058834076
+    ],
+    "compileMs": 3.557375,
+    "firstPassMs": 0.752167
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     0.5551004672586015,
+     0.574160184270953,
+     0.5543619506651885,
+     0.5617263003930376,
+     0.5555989583333333
+    ],
+    "mean": 0.5601895721842227,
+    "stdev": 0.008343761632302472,
+    "warmupMsPerOp": [
+     0.5571495821727019,
+     0.5567713322203673,
+     0.5568607789532294,
+     0.555280515824542,
+     0.5547650676650028
+    ],
+    "compileMs": 3.535041,
+    "firstPassMs": 0.765041,
+    "peakRssMiB": 7.8,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "schematron/en16931-ubl/lines-100|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     14.527750201523304,
+     16.68683299794793,
+     16.216333955526352,
+     16.386582981795073,
+     16.536208800971508
+    ],
+    "compileMs": 3.45925,
+    "firstPassMs": 4.093209
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     3.691173586715867,
+     3.630356731884058,
+     3.6836375625,
+     3.696830568265683,
+     3.617127555956679
+    ],
+    "mean": 3.663825201064457,
+    "stdev": 0.03718409140805343,
+    "warmupMsPerOp": [
+     3.6870690845588237,
+     3.6414974254545456,
+     3.7201454460966543,
+     3.6079401978417267,
+     3.6688626373626376
+    ],
+    "compileMs": 3.466208,
+    "firstPassMs": 4.074542,
+    "peakRssMiB": 8.4,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "schematron/en16931-ubl/lines-1000|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     46.3752499781549,
+     46.747291926294565,
+     44.48812501505017,
+     47.470792196691036,
+     45.513625256717205
+    ],
+    "compileMs": 3.41925,
+    "firstPassMs": 36.478083
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     34.85684051724138,
+     35.061419517241376,
+     34.97652586206897,
+     38.02726851851852,
+     36.31227232142857
+    ],
+    "mean": 35.84686534729976,
+    "stdev": 1.3532670446246542,
+    "warmupMsPerOp": [
+     34.88566951724138,
+     34.888826137931034,
+     34.78087355172414,
+     34.81476579310345,
+     34.80385489655173
+    ],
+    "compileMs": 3.4875,
+    "firstPassMs": 36.453958,
+    "peakRssMiB": 17.3,
+    "reduced": false,
+    "wallSeconds": 10.2
+   }
+  },
+  "schematron/peppol-bis-ubl/lines-10|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     8.94375005736947,
+     8.98504164069891,
+     9.015125222504139,
+     8.481583092361689,
+     6.650916766375303
+    ],
+    "compileMs": 1.927584,
+    "firstPassMs": 0.6515
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     0.4243913695375477,
+     0.4409833734567901,
+     0.42734066638188806,
+     0.42960221563573886,
+     0.43900276207199296
+    ],
+    "mean": 0.4322640774167915,
+    "stdev": 0.007327022042196414,
+    "warmupMsPerOp": [
+     0.42895592109777014,
+     0.4252802223639456,
+     0.42333827041895894,
+     0.4247495401273885,
+     0.42346545977984756
+    ],
+    "compileMs": 1.905459,
+    "firstPassMs": 0.653958,
+    "peakRssMiB": 6.1,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "schematron/peppol-bis-ubl/lines-100|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     9.036541916429996,
+     8.958457969129086,
+     8.720708079636097,
+     8.948375005275011,
+     8.84508341550827
+    ],
+    "compileMs": 1.924375,
+    "firstPassMs": 2.784375
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     2.342206576112412,
+     2.3221182320185614,
+     2.202099268131868,
+     2.2161878694690267,
+     2.26974433106576
+    ],
+    "mean": 2.2704712553595257,
+    "stdev": 0.06211946048072045,
+    "warmupMsPerOp": [
+     2.323858276102088,
+     2.1892615798687087,
+     2.185845613537118,
+     2.2525733873873874,
+     2.2484088943820226
+    ],
+    "compileMs": 1.915375,
+    "firstPassMs": 2.865083,
+    "peakRssMiB": 6.7,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "schematron/peppol-bis-ubl/lines-1000|valmatik": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     31.614625360816717,
+     31.50949999690056,
+     30.927791260182858,
+     28.97870820015669,
+     31.431875191628933
+    ],
+    "compileMs": 1.945708,
+    "firstPassMs": 21.3855
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     20.177319179999998,
+     20.25638666,
+     20.1587675,
+     20.1679625,
+     20.45075936734694
+    ],
+    "mean": 20.24223904146939,
+    "stdev": 0.12286168307827136,
+    "warmupMsPerOp": [
+     20.39099416,
+     20.84680612244898,
+     20.484733857142857,
+     20.18539668,
+     20.09559
+    ],
+    "compileMs": 1.935667,
+    "firstPassMs": 21.546625,
+    "peakRssMiB": 11.6,
+    "reduced": false,
+    "wallSeconds": 10.1
+   }
+  }
+ },
+ "finished": "2026-12-31T14:04:28"
+}
