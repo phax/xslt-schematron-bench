@@ -162,6 +162,9 @@ func measure(kind, programFile, inputList, resultDir string, warmup, iterations 
 		Stylesheet: string(text),
 		BaseDir:    filepath.Dir(absProgram),
 		Security:   engine.Security{AllowAllFiles: true},
+		// XSLT 1.0 behaviour for elements with a version below 2.0, as phoxtrot and Saxon-HE have it
+		// by default (XSLT 3.0 section 3.9); without it, XSLT 1.0 stylesheets are processed as 3.0
+		Features: engine.Features{BackwardsCompatible: true},
 	})
 	compileTime := time.Since(compileStart)
 	if stylesheet == nil {

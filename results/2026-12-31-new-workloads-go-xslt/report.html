@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>xslt-schematron-bench 2026-12-31</title>
+<style>body{font:14px/1.45 system-ui,-apple-system,sans-serif;margin:2em auto;max-width:1200px;color:#222;padding:0 1em}table{border-collapse:collapse;margin:1em 0}th,td{padding:4px 9px;border-bottom:1px solid #e4e4e4;text-align:right;white-space:nowrap}th{background:#fafafa}td:first-child,th:first-child{text-align:left}code{font-size:12px}.bar{height:10px;background:#4a78c2;border-radius:2px}.small{color:#666;font-size:12px}.bad{color:#b00020;font-weight:600}.na{color:#aaa}</style></head><body>
+<h1>xslt-schematron-bench: 2026-12-31 (new-workloads-go-xslt)</h1>
+<p class="small">Apple M5, 10 CPUs, 24 GiB, macOS-27.2.1-arm64-arm-64bit-Mach-O<br>openjdk version &quot;25.0.5.1&quot; 2026-11-17 LTS OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS); go version go1.27.5 darwin/arm64; rustc 1.101.0 (4fe83d837 2026-12-22) (Homebrew)<br>Run 2026-12-31T17:08:40 to 2026-12-31T17:10:29</p>
+<table><tr><th>Implementation</th><th>Language</th><th>Version</th><th>Schematron</th></tr>
+<tr><td>go-xslt</td><td>Go</td><td>v0.6.0</td><td>SchXslt2 XSLT</td></tr>
+</table>
+<h2>Summary</h2><p>Geometric mean of the factor to the fastest implementation over the workloads passed (1.00 = always the fastest). Shorter bars are better.</p>
+<h3>Warm XSLT</h3><table>
+<tr><td>go-xslt</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">9/13 passed</td></tr>
+</table>
+<h3>Cold XSLT</h3><table>
+<tr><td>go-xslt</td><td style="width:420px;text-align:left"><div class="bar" style="width:400px"></div></td><td>1.00</td><td class="small">9/13 passed</td></tr>
+</table>
+<h3>By group</h3><table><tr><th>Implementation</th><th>Warm Invoice XSLT</th><th>Warm DocBook</th><th>Warm HL7 CDA</th><th>Cold Invoice XSLT</th><th>Cold DocBook</th><th>Cold HL7 CDA</th></tr>
+<tr><td>go-xslt</td><td>1.00 (8/8)</td><td>- (0/4)</td><td>1.00 (1/1)</td><td>1.00 (8/8)</td><td>- (0/4)</td><td>1.00 (1/1)</td></tr>
+</table>
+<h2>Warm (server case)</h2><p>Milliseconds per operation after the warm-up, mean of the measurement iterations; in brackets the factor to the fastest (1.00 = fastest).</p><table><tr><th>Workload</th><th>Inputs</th><th>go-xslt</th></tr>
+<tr><td><code>xslt/text-report-v1/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">4.98</td></tr>
+<tr><td><code>xslt/text-report-v1/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">53.0</td></tr>
+<tr><td><code>xslt/text-report-v3/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">11.8</td></tr>
+<tr><td><code>xslt/text-report-v3/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">120</td></tr>
+<tr><td><code>xslt/html-page-v1/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">5.23</td></tr>
+<tr><td><code>xslt/html-page-v1/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">53.4</td></tr>
+<tr><td><code>xslt/html-page-v3/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">6.53</td></tr>
+<tr><td><code>xslt/html-page-v3/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">67.7</td></tr>
+<tr><td><code>docbook/docbook-xsl/documents</code></td><td>6</td><td class="bad" title="book.001.xml: output differs (47830 against 47610 characters)">WRONG</td></tr>
+<tr><td><code>docbook/docbook-xsl/large-table</code></td><td>1</td><td class="bad" title="XPDY0130: err:XPDY0130: evaluation recursion too deep (possible non-terminating stylesheet)">ERROR</td></tr>
+<tr><td><code>docbook/xslTNG/documents</code></td><td>6</td><td class="bad" title="XTDE3160: err:XTDE3160: pi-from-list() has visibility &quot;private&quot; and is not in the static context of xsl:evaluate">ERROR</td></tr>
+<tr><td><code>docbook/xslTNG/large-table</code></td><td>1</td><td class="bad" title="XTDE3160: err:XTDE3160: pi-from-list() has visibility &quot;private&quot; and is not in the static context of xsl:evaluate">ERROR</td></tr>
+<tr><td><code>hl7/cda/documents</code></td><td>7</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">4.44</td></tr>
+</table>
+<h2>Cold start</h2><p>Wall time in milliseconds of a new process that compiles the program and runs every input of the workload once (median of the runs); in brackets the factor to the fastest. &quot;(AOT cache)&quot;: the JVM with a JDK 25 AOT cache, trained once on the Peppol examples.</p><table><tr><th>Workload</th><th>Inputs</th><th>go-xslt</th></tr>
+<tr><td><code>xslt/text-report-v1/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">14.6</td></tr>
+<tr><td><code>xslt/text-report-v1/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">70.5</td></tr>
+<tr><td><code>xslt/text-report-v3/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">27.1</td></tr>
+<tr><td><code>xslt/text-report-v3/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">138</td></tr>
+<tr><td><code>xslt/html-page-v1/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">21.2</td></tr>
+<tr><td><code>xslt/html-page-v1/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">77.5</td></tr>
+<tr><td><code>xslt/html-page-v3/1000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">21.1</td></tr>
+<tr><td><code>xslt/html-page-v3/10000</code></td><td>1</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">87.3</td></tr>
+<tr><td><code>docbook/docbook-xsl/documents</code></td><td>6</td><td class="bad" title="book.001.xml: output differs (47830 against 47610 characters)">WRONG</td></tr>
+<tr><td><code>docbook/docbook-xsl/large-table</code></td><td>1</td><td class="bad" title="XPDY0130: err:XPDY0130: evaluation recursion too deep (possible non-terminating stylesheet)">ERROR</td></tr>
+<tr><td><code>docbook/xslTNG/documents</code></td><td>6</td><td class="bad" title="XTDE3160: err:XTDE3160: pi-from-list() has visibility &quot;private&quot; and is not in the static context of xsl:evaluate">ERROR</td></tr>
+<tr><td><code>docbook/xslTNG/large-table</code></td><td>1</td><td class="bad" title="XTDE3160: err:XTDE3160: pi-from-list() has visibility &quot;private&quot; and is not in the static context of xsl:evaluate">ERROR</td></tr>
+<tr><td><code>hl7/cda/documents</code></td><td>7</td><td style="background:rgba(35,160,80,0.18)" title="1.00x">50.0</td></tr>
+</table>
+<p class="small">Hover a WRONG/ERROR cell for the reason. Raw data: results.json.</p></body></html>

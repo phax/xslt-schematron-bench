@@ -506,33 +506,80 @@ SUMMARY_COLUMNS = [("warm", "xslt", "Warm XSLT"), ("warm", "schematron", "Warm S
                    ("cold", "xslt", "Cold XSLT"), ("cold", "schematron", "Cold Schematron")]
 
 
+GROUP_LABELS = {"xslt": "Invoice XSLT", "docbook": "DocBook", "hl7": "HL7 CDA", "schematron": "Schematron"}
+
+
+def _group_of(workload):
+    """The group of a workload: the first segment of its ID."""
+    return workload["id"].split("/")[0]
+
+
+def _groups_of(data):
+    groups = []
+    for workload in data["workloads"]:
+        if _group_of(workload) not in groups:
+            groups.append(_group_of(workload))
+    return groups
+
+
+def _summarise_over(data, mode, selected):
+    """The geometric mean of the factor to the fastest implementation and the pass counts per
+    implementation, over the workloads for which selected (workload) is true."""
+    impls = [i["name"] for i in _impls_of(data, mode)]
+    per_impl = {name: [] for name in impls}
+    counts = {name: {"ok": 0, "total": 0} for name in impls}
+    for workload in data["workloads"]:
+        if not selected(workload):
+            continue
+        values = {}
+        for name in impls:
+            entry = data["results"].get(workload["id"] + "|" + name, {})
+            if entry.get("status") == STATUS_UNSUPPORTED or mode not in entry:
+                continue
+            counts[name]["total"] += 1
+            value, status = _cell_value(entry, mode)
+            if status == STATUS_OK:
+                counts[name]["ok"] += 1
+                values[name] = value
+        if values:
+            fastest = min(values.values())
+            for name, value in values.items():
+                per_impl[name].append(value / fastest)
+    return {name: {"geomeanFactor": _geomean(per_impl[name]), **counts[name]} for name in impls}
+
+
 def summarise(data):
     """Per mode, kind of workload and implementation: the geometric mean of the factor to the
-    fastest implementation over the workloads it passed, plus pass counts."""
+    fastest implementation over the workloads it passed, plus pass counts; the same per mode and
+    group under the keys ("group", mode, group)."""
     summary = {}
     for mode, kind, _ in SUMMARY_COLUMNS:
-        impls = [i["name"] for i in _impls_of(data, mode)]
-        per_impl = {name: [] for name in impls}
-        counts = {name: {"ok": 0, "total": 0} for name in impls}
-        for workload in data["workloads"]:
-            if workload["kind"] != kind:
-                continue
-            values = {}
-            for name in impls:
-                entry = data["results"].get(workload["id"] + "|" + name, {})
-                if entry.get("status") == STATUS_UNSUPPORTED or mode not in entry:
-                    continue
-                counts[name]["total"] += 1
-                value, status = _cell_value(entry, mode)
-                if status == STATUS_OK:
-                    counts[name]["ok"] += 1
-                    values[name] = value
-            if values:
-                fastest = min(values.values())
-                for name, value in values.items():
-                    per_impl[name].append(value / fastest)
-        summary[(mode, kind)] = {name: {"geomeanFactor": _geomean(per_impl[name]), **counts[name]} for name in impls}
+        summary[(mode, kind)] = _summarise_over(data, mode, lambda w, k=kind: w["kind"] == k)
+    for mode in ("warm", "cold"):
+        for group in _groups_of(data):
+            summary[("group", mode, group)] = _summarise_over(data, mode, lambda w, g=group: _group_of(w) == g)
     return summary
+
+
+def _group_columns(data, summary):
+    """The columns of the summary by group: (key, title) per mode and group with results, only if
+    there is more than one group of a kind."""
+    groups = _groups_of(data)
+    kinds = {}
+    for workload in data["workloads"]:
+        kinds.setdefault(workload["kind"], set()).add(_group_of(workload))
+    if all(len(g) < 2 for g in kinds.values()):
+        return []
+    return [(("group", mode, group), mode.capitalize() + " " + GROUP_LABELS.get(group, group))
+            for mode in ("warm", "cold") for group in groups
+            if any(x["total"] for x in summary[("group", mode, group)].values())]
+
+
+def _summary_cell(x):
+    if not x or not x["total"]:
+        return "-"
+    factor = f"{x['geomeanFactor']:.2f}" if x["geomeanFactor"] else "-"
+    return factor + " (" + str(x["ok"]) + "/" + str(x["total"]) + ")"
 
 
 def _status_mark(status):
@@ -615,18 +662,20 @@ def render_markdown(data, summary, baseline, baseline_dir):
     lines.append("| Implementation | " + " | ".join(c[2] for c in columns) + " |")
     lines.append("|---|" + "---:|" * len(columns))
     for impl in impls:
-        cells = []
-        for column in columns:
-            x = summary[column[:2]].get(impl["name"])
-            if not x or not x["total"]:
-                cells.append("-")
-                continue
-            factor = f"{x['geomeanFactor']:.2f}" if x["geomeanFactor"] else "-"
-            cells.append(factor + " (" + str(x["ok"]) + "/" + str(x["total"]) + ")")
+        cells = [_summary_cell(summary[column[:2]].get(impl["name"])) for column in columns]
         lines.append("| " + impl["label"] + " | " + " | ".join(cells) + " |")
     lines.append("")
     lines.append("A geometric mean only compares implementations over the same workloads where they passed the same ones "
                  "(in brackets: passed of run); the tables below give every workload.")
+    group_columns = _group_columns(data, summary)
+    if group_columns:
+        lines += ["", "### By group", "", "The same geometric means per group of workloads.", ""]
+        lines.append("| Implementation | " + " | ".join(title for _, title in group_columns) + " |")
+        lines.append("|---|" + "---:|" * len(group_columns))
+        for impl in impls:
+            cells = [_summary_cell(summary[key].get(impl["name"])) for key, _ in group_columns]
+            if any(c != "-" for c in cells):
+                lines.append("| " + impl["label"] + " | " + " | ".join(cells) + " |")
     for mode in modes:
         title, text = MODE_TITLES[mode]
         lines += ["", "## " + title, "", text, ""]
@@ -735,6 +784,15 @@ def render_html(data, summary, baseline, baseline_dir):
                        str(width) + "px\"></div></td><td>" + (f"{factor:.2f}" if factor else "-") + "</td><td class=\"small\">" +
                        str(x["ok"]) + "/" + str(x["total"]) + " passed</td></tr>")
         out.append("</table>")
+    group_columns = _group_columns(data, summary)
+    if group_columns:
+        out.append("<h3>By group</h3><table><tr><th>Implementation</th>" +
+                   "".join("<th>" + e(title) + "</th>" for _, title in group_columns) + "</tr>")
+        for impl in impls:
+            cells = [_summary_cell(summary[key].get(impl["name"])) for key, _ in group_columns]
+            if any(c != "-" for c in cells):
+                out.append("<tr><td>" + e(impl["label"]) + "</td>" + "".join("<td>" + e(c) + "</td>" for c in cells) + "</tr>")
+        out.append("</table>")
     for mode in modes:
         title, text = MODE_TITLES[mode]
         out.append("<h2>" + e(title) + "</h2><p>" + e(text) + "</p><table><tr><th>Workload</th><th>Inputs</th>" +
@@ -809,7 +867,8 @@ def expect(args):
 def merge(args):
     """Combine the results directories of separate runs (for example one per implementation) into
     one results directory and write its report. The runs must have the same settings and modes and
-    must not measure the same implementation; the machine of the first run is reported, and a
+    must not measure the same implementation, unless --replace takes an implementation from the last
+    run that has it (a repeated measurement); the machine of the first run is reported, and a
     different one is refused."""
     parts = []
     for name in args.results_dirs:
@@ -835,7 +894,11 @@ def merge(args):
     for directory, part in parts:
         for impl in part["implementations"]:
             if impl["name"] in impls:
-                sys.exit("Implementation " + impl["name"] + " is in more than one run (" + str(directory) + ")")
+                if not args.replace:
+                    sys.exit("Implementation " + impl["name"] + " is in more than one run (" + str(directory) +
+                             "); --replace takes it from the last one")
+                # The repeated measurement replaces every result of the implementation
+                results = {k: v for k, v in results.items() if not k.endswith("|" + impl["name"])}
             impls[impl["name"]] = impl
         for workload in part["workloads"]:
             workloads.setdefault(workload["id"], workload)
@@ -888,6 +951,8 @@ def main():
     p_report.add_argument("--baseline")
     p_merge = sub.add_parser("merge", help="combine the results directories of separate runs into one")
     p_merge.add_argument("results_dirs", nargs="+")
+    p_merge.add_argument("--replace", action="store_true",
+                         help="take an implementation that several runs measured from the last of them")
     p_merge.add_argument("--label", default="merged", help="suffix of the results directory and title (default: merged)")
     p_merge.add_argument("--out", help="results directory (default: results/<date>-<label>)")
     p_merge.add_argument("--baseline", help="results directory to compare with (default: the best of the latest earlier day)")

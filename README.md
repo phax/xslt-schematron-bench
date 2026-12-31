@@ -79,6 +79,7 @@ Fairness notes:
 * The XSLT processors produce an SVRL document per validation; valmatik produces its findings directly.
   This is the difference between the two kinds of Schematron implementation, so it is measured as it is.
 * The JVM drivers run with `-Xmx3g -Xss8m`, without further tuning.
+* Stylesheets with a version below 2.0 run with XSLT 1.0 behaviour (XSLT 3.0 section 3.9) where the processor offers it: phoxtrot and Saxon-HE by default, go-xslt with `Features.BackwardsCompatible` (switched on in its driver on 2026-12-31; the go-xslt results of `muenchian` before that date are without it).
 * rustic-xslt has no API for a parsed document, so every implementation parses in each operation.
 * All drivers write the results of the first pass only; nothing else is written while timing.
 
@@ -99,10 +100,11 @@ python3 bench.py run --mode warm --label after-fix                    # results/
 python3 bench.py report results/<dir>  # write report.md and report.html again
 python3 bench.py run --impl saxon --label saxon-only                  # one implementation at a time ...
 python3 bench.py merge results/<date>-*-only                          # ... and one report: results/<date>-merged/
+python3 bench.py merge --replace --label all results/<a> results/<b>   # <b> measured an implementation of <a> again
 ```
 
 Run on a quiet machine: nothing else should run during a measurement.
-A run of one implementation at a time leaves breaks for using the machine in between; `merge` combines such runs into one results directory, if they have the same settings, modes and machine and no implementation twice.
+A run of one implementation at a time leaves breaks for using the machine in between; `merge` combines such runs into one results directory, if they have the same settings, modes and machine and no implementation twice (with `--replace` the last run that measured an implementation gives all its results).
 The `results` directory keeps the runs (`results.json`, `report.md`, `report.html`), so later runs report their changes.
 The comparison is with the results directory of the latest earlier day that has the most implementations (`--baseline` chooses another one).
 

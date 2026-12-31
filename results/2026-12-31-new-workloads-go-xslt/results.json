@@ -1,0 +1,538 @@
+{
+ "date": "2026-12-31",
+ "started": "2026-12-31T17:08:40",
+ "machine": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpus": 10,
+  "cpu": "Apple M5",
+  "memoryGiB": 24,
+  "java": [
+   "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+   "OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)"
+  ],
+  "go": "go version go1.27.5 darwin/arm64",
+  "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22) (Homebrew)",
+  "python": "3.15.3"
+ },
+ "settings": {
+  "warmup": 5,
+  "iterations": 5,
+  "iterationMs": 1000,
+  "coldRuns": 5
+ },
+ "modes": [
+  "warm",
+  "cold"
+ ],
+ "label": "new-workloads-go-xslt",
+ "implementations": [
+  {
+   "name": "go-xslt",
+   "label": "go-xslt",
+   "language": "Go",
+   "version": "v0.6.0",
+   "schematron": "xslt"
+  }
+ ],
+ "workloads": [
+  {
+   "id": "xslt/text-report-v1/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/text-report-v1/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/text-report-v3/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/text-report-v3/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/html-page-v1/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/html-page-v1/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/html-page-v3/1000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "xslt/html-page-v3/10000",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "docbook/docbook-xsl/documents",
+   "kind": "xslt",
+   "inputs": 6
+  },
+  {
+   "id": "docbook/docbook-xsl/large-table",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "docbook/xslTNG/documents",
+   "kind": "xslt",
+   "inputs": 6
+  },
+  {
+   "id": "docbook/xslTNG/large-table",
+   "kind": "xslt",
+   "inputs": 1
+  },
+  {
+   "id": "hl7/cda/documents",
+   "kind": "xslt",
+   "inputs": 7
+  }
+ ],
+ "results": {
+  "xslt/text-report-v1/1000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     26.478708256036043,
+     15.081332996487617,
+     14.612124767154455,
+     14.179292134940624,
+     14.566666912287474
+    ],
+    "compileMs": 0.401333,
+    "firstPassMs": 5.426875
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     4.971746495049505,
+     5.0004975,
+     4.948673236453201,
+     4.9723201336633664,
+     5.0006403383084574
+    ],
+    "mean": 4.978775540694906,
+    "stdev": 0.02206321244754404,
+    "warmupMsPerOp": [
+     5.015499375,
+     4.975848391089109,
+     4.970323430693069,
+     4.949426315270936,
+     4.943818142857143
+    ],
+    "compileMs": 0.38825,
+    "firstPassMs": 5.586167,
+    "peakRssMiB": 34.3,
+    "reduced": false,
+    "wallSeconds": 10.1
+   }
+  },
+  "xslt/text-report-v1/10000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     72.37970875576138,
+     71.90116681158543,
+     66.57395837828517,
+     69.82658291235566,
+     70.52891701459885
+    ],
+    "compileMs": 0.431167,
+    "firstPassMs": 57.058083
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     53.37747589473685,
+     53.32000215789474,
+     52.926125,
+     52.90163157894737,
+     52.495181249999995
+    ],
+    "mean": 53.004083176315795,
+    "stdev": 0.35874151653993896,
+    "warmupMsPerOp": [
+     52.520218750000005,
+     53.22322589473684,
+     52.55965834999999,
+     52.7411052631579,
+     52.38083955
+    ],
+    "compileMs": 0.426208,
+    "firstPassMs": 56.03075,
+    "peakRssMiB": 133.9,
+    "reduced": false,
+    "wallSeconds": 10.3
+   }
+  },
+  "xslt/text-report-v3/1000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     29.965917114168406,
+     27.147875167429447,
+     27.141582686454058,
+     25.814583990722895,
+     27.08729123696685
+    ],
+    "compileMs": 0.428333,
+    "firstPassMs": 12.850042
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     11.881418623529411,
+     11.814354905882352,
+     11.849464705882353,
+     11.80593922352941,
+     11.794124505882353
+    ],
+    "mean": 11.829060392941177,
+    "stdev": 0.03580878497702738,
+    "warmupMsPerOp": [
+     12.416231481481482,
+     11.807621070588235,
+     11.908751488095238,
+     11.835044611764706,
+     11.841493141176471
+    ],
+    "compileMs": 0.397916,
+    "firstPassMs": 12.864791,
+    "peakRssMiB": 33.2,
+    "reduced": false,
+    "wallSeconds": 10.1
+   }
+  },
+  "xslt/text-report-v3/10000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     139.94879089295864,
+     137.1849998831749,
+     137.64512492343783,
+     140.32729202881455,
+     138.16649978980422
+    ],
+    "compileMs": 0.454125,
+    "firstPassMs": 126.274042
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     121.08297222222222,
+     119.6710138888889,
+     118.95962500000002,
+     119.46976844444445,
+     118.78614355555555
+    ],
+    "mean": 119.59390462222223,
+    "stdev": 0.9073955211204384,
+    "warmupMsPerOp": [
+     168.102713,
+     184.582882,
+     119.19743055555556,
+     118.72317588888889,
+     119.45196755555556
+    ],
+    "compileMs": 0.485167,
+    "firstPassMs": 122.206792,
+    "peakRssMiB": 123.8,
+    "reduced": false,
+    "wallSeconds": 11.4
+   }
+  },
+  "xslt/html-page-v1/1000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     21.350083872675896,
+     20.370374899357557,
+     17.650666646659374,
+     23.509499616920948,
+     21.184250246733427
+    ],
+    "compileMs": 0.435916,
+    "firstPassMs": 5.987208
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     5.121175806122449,
+     5.16423625257732,
+     5.384630602150538,
+     5.240506979057591,
+     5.249105581151833
+    ],
+    "mean": 5.2319310442119455,
+    "stdev": 0.10066649635173355,
+    "warmupMsPerOp": [
+     5.155045963917526,
+     5.123570153061224,
+     5.384784048387097,
+     5.176866623711341,
+     5.094201563451777
+    ],
+    "compileMs": 0.431083,
+    "firstPassMs": 6.171583,
+    "peakRssMiB": 40.8,
+    "reduced": false,
+    "wallSeconds": 10.0
+   }
+  },
+  "xslt/html-page-v1/10000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     84.54929105937481,
+     81.02174988016486,
+     77.45091617107391,
+     76.7693747766316,
+     72.48745812103152
+    ],
+    "compileMs": 0.437917,
+    "firstPassMs": 57.122959
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     53.072100842105264,
+     52.915026315789476,
+     52.98689036842105,
+     54.002412263157886,
+     53.95541663157895
+    ],
+    "mean": 53.386369284210524,
+    "stdev": 0.5440211593313596,
+    "warmupMsPerOp": [
+     53.552923210526316,
+     53.99368421052632,
+     53.22751315789474,
+     54.551193,
+     54.196230263157894
+    ],
+    "compileMs": 0.4805,
+    "firstPassMs": 59.829542,
+    "peakRssMiB": 181.5,
+    "reduced": false,
+    "wallSeconds": 10.3
+   }
+  },
+  "xslt/html-page-v3/1000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     21.72425016760826,
+     21.07129106298089,
+     22.822707891464233,
+     20.63183393329382,
+     20.47870773822069
+    ],
+    "compileMs": 0.492333,
+    "firstPassMs": 7.338916
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     6.530362824675325,
+     6.4743828,
+     6.451771232258064,
+     6.620038651315789,
+     6.56160594117647
+    ],
+    "mean": 6.527632289885129,
+    "stdev": 0.06762212779941781,
+    "warmupMsPerOp": [
+     6.437575051282051,
+     6.489068819354839,
+     6.596883223684211,
+     7.009340034965035,
+     6.854054421768708
+    ],
+    "compileMs": 0.457625,
+    "firstPassMs": 7.331792,
+    "peakRssMiB": 40.5,
+    "reduced": false,
+    "wallSeconds": 10.1
+   }
+  },
+  "xslt/html-page-v3/10000|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     94.6237500756979,
+     85.20841691643,
+     92.27841719985008,
+     87.25429186597466,
+     86.5311250090599
+    ],
+    "compileMs": 0.523667,
+    "firstPassMs": 71.362375
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     68.69821946666666,
+     66.77499726666666,
+     66.70111666666666,
+     67.54805,
+     68.62086386666667
+    ],
+    "mean": 67.66864945333333,
+    "stdev": 0.9638470902415386,
+    "warmupMsPerOp": [
+     67.14663606666666,
+     66.72259446666666,
+     67.31754166666666,
+     66.607421875,
+     67.1679972
+    ],
+    "compileMs": 0.535708,
+    "firstPassMs": 74.33525,
+    "peakRssMiB": 187.9,
+    "reduced": false,
+    "wallSeconds": 10.3
+   }
+  },
+  "docbook/docbook-xsl/documents|go-xslt": {
+   "cold": {
+    "status": "wrong",
+    "detail": "book.001.xml: output differs (47830 against 47610 characters)",
+    "wallMs": [
+     113.72420797124505,
+     107.72720910608768,
+     104.42279186099768,
+     107.78987500816584,
+     105.0140829756856
+    ],
+    "compileMs": 15.273917,
+    "firstPassMs": 75.563167
+   },
+   "warm": {
+    "status": "wrong",
+    "detail": "book.001.xml: output differs (47830 against 47610 characters)",
+    "msPerOp": [
+     11.84431758888889,
+     12.264435023809524,
+     12.065197916666667,
+     11.8876412,
+     11.840145833333334
+    ],
+    "mean": 11.980347512539684,
+    "stdev": 0.18348052792151445,
+    "warmupMsPerOp": [
+     11.91679398888889,
+     11.8446088,
+     11.933154633333334,
+     11.88931388888889,
+     11.820024544444443
+    ],
+    "compileMs": 16.530625,
+    "firstPassMs": 78.292375,
+    "peakRssMiB": 79.5,
+    "reduced": false,
+    "wallSeconds": 10.7
+   }
+  },
+  "docbook/docbook-xsl/large-table|go-xslt": {
+   "cold": {
+    "status": "error",
+    "detail": "XPDY0130: err:XPDY0130: evaluation recursion too deep (possible non-terminating stylesheet)"
+   },
+   "warm": {
+    "status": "error",
+    "detail": "XPDY0130: err:XPDY0130: evaluation recursion too deep (possible non-terminating stylesheet)"
+   }
+  },
+  "docbook/xslTNG/documents|go-xslt": {
+   "cold": {
+    "status": "error",
+    "detail": "XTDE3160: err:XTDE3160: pi-from-list() has visibility \"private\" and is not in the static context of xsl:evaluate"
+   },
+   "warm": {
+    "status": "error",
+    "detail": "XTDE3160: err:XTDE3160: pi-from-list() has visibility \"private\" and is not in the static context of xsl:evaluate"
+   }
+  },
+  "docbook/xslTNG/large-table|go-xslt": {
+   "cold": {
+    "status": "error",
+    "detail": "XTDE3160: err:XTDE3160: pi-from-list() has visibility \"private\" and is not in the static context of xsl:evaluate"
+   },
+   "warm": {
+    "status": "error",
+    "detail": "XTDE3160: err:XTDE3160: pi-from-list() has visibility \"private\" and is not in the static context of xsl:evaluate"
+   }
+  },
+  "hl7/cda/documents|go-xslt": {
+   "cold": {
+    "status": "ok",
+    "detail": "",
+    "wallMs": [
+     49.965458922088146,
+     47.18512482941151,
+     52.70462483167648,
+     51.66845768690109,
+     46.47570801898837
+    ],
+    "compileMs": 3.141416,
+    "firstPassMs": 33.22
+   },
+   "warm": {
+    "status": "ok",
+    "detail": "",
+    "msPerOp": [
+     4.665508834101383,
+     4.361435787878788,
+     4.382560064935065,
+     4.35200306926407,
+     4.454743329004329
+    ],
+    "mean": 4.443250217036727,
+    "stdev": 0.13060811789414206,
+    "warmupMsPerOp": [
+     4.329602764705882,
+     4.3542274545454545,
+     4.6044583348214285,
+     4.411851372294372,
+     4.343157285714286
+    ],
+    "compileMs": 3.085959,
+    "firstPassMs": 32.397416,
+    "peakRssMiB": 46.0,
+    "reduced": false,
+    "wallSeconds": 10.2
+   }
+  }
+ },
+ "finished": "2026-12-31T17:10:29"
+}
